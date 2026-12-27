@@ -14,6 +14,12 @@
       "matnArabic": "وَهُوَ الِاسْمُ الْمَرْفُوعُ، الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ. فَإِنْ كَانَ الْفِعْلُ مَاضِيًا: ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ، وَإِنْ كَانَ مُضَارِعًا: ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ.",
       "translation": "It is the marfūʿ noun whose doer is not mentioned with it. If the verb is past, its first letter takes ḍammah and the letter before its last takes kasrah. If it is present, its first letter takes ḍammah and the letter before its last takes fatḥah.",
       "explanation": "In ضَرَبَ عَمْرٌو زَيْدًا we know who did the striking. If we leave عمرو out, the verb changes its vowels and زيد moves up into the empty place of the doer: ضُرِبَ زَيْدٌ. It was manṣūb as an object, and now it is marfūʿ. The change in the verb is what tells the listener that the noun received the action and did not do it.",
+      "goingDeeper": [
+        {
+          "title": "Two names for two kinds of verb",
+          "body": "A verb whose doer is known is مَبْنِيّ لِلْمَعْلُوم. A verb whose doer is not known is مَبْنِيّ لِلْمَجْهُول. With the second kind the object takes the empty place of the doer, and takes its rafʿ too."
+        }
+      ],
       "keyTerms": [
         {
           "id": "ch6-l1-kt1",
@@ -78,6 +84,14 @@
           ],
           "correctAnswer": "يُكْتَبُ",
           "hint": "In the present, the letter before the last takes fatḥah."
+        },
+        {
+          "id": "ch6-l1-rq4",
+          "lessonId": "ch6-l1",
+          "type": "free",
+          "questionEnglish": "Turn كَتَبَ زَيْدٌ الدَّرْسَ into a sentence whose doer is not named.",
+          "correctAnswer": "كُتِبَ الدَّرْسُ",
+          "hint": "Remove زيد, change the verb, then change one ending."
         }
       ],
       "memorisationSections": [

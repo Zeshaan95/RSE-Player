@@ -14,6 +14,12 @@
       "matnArabic": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ. فَالْمَاضِي: مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ: مَجْزُومٌ أَبَدًا. وَالْمُضَارِعُ: مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ الَّتِي يَجْمَعُهَا قَوْلُكَ: \"أَنَيْتُ\" وَهُوَ مَرْفُوعٌ أَبَدًا، حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.",
       "translation": "Verbs are three: past, present and command, such as: ḍaraba, yaḍribu and iḍrib. The past always ends in fatḥah. The command is always majzūm. The present is that which begins with one of the four added letters gathered in your saying \"anaytu\". It is always marfūʿ, until a nāṣib or a jāzim enters upon it.",
       "explanation": "The past tense ends in a fatḥah, as in ضَرَبَ. When a pronoun changes how the ending sounds, as in ضَرَبْتُ or ضَرَبُوا, commentators say the fatḥah is estimated. The present tense begins with one of the letters of أَنَيْتُ (hamzah, nūn, yāʾ, tāʾ) and stays marfūʿ until a nāṣib or jāzim enters upon it. Grammarians differ about the command. Ibn Ājurrūm calls it majzūm, which is the view of the Kūfan school. The Baṣran school, followed by most textbooks, calls it mabnī (fixed), on the same sign its present tense would take in jazm. Both describe the same form, اِضْرِبْ. Learn the matn as written, and expect to meet the other term elsewhere.",
+      "goingDeeper": [
+        {
+          "title": "The command comes from the present",
+          "body": "Take the \"you\" form, remove the ending, then remove the tāʾ at the front: تَكْتُبُ، تَكْتُبْ، كْتُبْ. A word cannot start with a sukūn, so a hamzah is added: اُكْتُبْ. The Verbs section has practice for this."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-madi",
@@ -90,6 +96,14 @@
           "questionEnglish": "Which four letters can begin a present-tense verb, and which word gathers them?",
           "correctAnswer": "الهمزة، والنون، والياء، والتاء - mnemonic: أَنَيْتُ.",
           "hint": "The word is four letters long and starts with hamzah."
+        },
+        {
+          "id": "ch4-l1-rq4",
+          "lessonId": "ch4-l1",
+          "type": "free",
+          "questionEnglish": "Make the command from تَكْتُبُ.",
+          "correctAnswer": "اُكْتُبْ",
+          "hint": "Cut the end, cut the front, then make it pronounceable."
         }
       ],
       "memorisationSections": [
@@ -190,6 +204,20 @@
       "matnArabic": "فَالنَّوَاصِبُ عَشَرَةٌ، وَهِيَ: أَنْ، وَلَنْ، وَإِذَنْ، وَكَيْ، وَلَامُ كَيْ، وَلَامُ الْجُحُودِ، وَحَتَّى، وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ، وَأَوْ.",
       "translation": "The nawāṣib are ten: an, lan, idhan, kay, the lām of kay, the lām of denial, ḥattā, the answer with fāʾ and with wāw, and aw.",
       "explanation": "A nāṣib puts the present-tense verb into naṣb. The first four do this themselves: أَنْ (that), لَنْ (will not), إِذَنْ (in that case) and كَيْ (so that). For the other six, the Baṣran grammarians say a hidden أَنْ does the work, while Ibn Ājurrūm lists them all together. The lām of kay gives a reason, as in جِئْتُ لِأَتَعَلَّمَ. The lām of denial comes after a negated كان, as in لَمْ يَكُنْ زَيْدٌ لِيَكْذِبَ. The fāʾ and wāw count when they answer a request or a negation, as in اُدْرُسْ فَتَنْجَحَ.",
+      "goingDeeper": [
+        {
+          "title": "Ten or four?",
+          "body": "Ibn Ājurrūm lists ten. The Baṣran grammarians accept only four as acting by themselves: لَنْ، كَيْ، إِذَنْ، أَنْ. In the other six they say a hidden أَنْ does the work."
+        },
+        {
+          "title": "أن and كي turn a verb into a noun",
+          "body": "أَنْ with its verb means the same as the maṣdar: أُرِيدُ أَنْ أَفْهَمَ is أُرِيدُ الْفَهْمَ, \"I want to understand\". كي works the same way after a lām, spoken or understood: جِئْتُ لِكَيْ أَتَعَلَّمَ."
+        },
+        {
+          "title": "The three conditions of إذن",
+          "body": "إِذَنْ means \"in that case\". It gives naṣb only when it begins its sentence, the verb is about the future, and the verb comes directly after it: إِذَنْ أَذْهَبَ إِلَى الْمَدْرَسَةِ. If a condition is missing, the verb stays marfūʿ. Later writers often spell that second kind إِذًا."
+        }
+      ],
       "keyTerms": [
         {
           "id": "ch4-l2-kt1",
@@ -269,6 +297,40 @@
           "questionEnglish": "When is a lām called the lām of denial (لام الجحود)?",
           "correctAnswer": "When it comes after a negated كان, as in لم يكن زيد ليكذب.",
           "hint": "Look for a form of كان before it."
+        },
+        {
+          "id": "ch4-l2-rq4",
+          "lessonId": "ch4-l2",
+          "type": "mcq",
+          "questionEnglish": "Which four do the Baṣrans say give naṣb by themselves?",
+          "options": [
+            "أن، لن، إذن، كي",
+            "لم، لما، لا، لام الأمر",
+            "حتى، أو، الفاء، الواو"
+          ],
+          "correctAnswer": "أن، لن، إذن، كي",
+          "hint": "They are the first four in the matn."
+        },
+        {
+          "id": "ch4-l2-rq5",
+          "lessonId": "ch4-l2",
+          "type": "free",
+          "questionEnglish": "What are the three conditions for إِذَنْ to give naṣb?",
+          "correctAnswer": "It begins its sentence, the verb is about the future, and nothing separates it from the verb.",
+          "hint": "One about its place, one about time, one about what comes next."
+        },
+        {
+          "id": "ch4-l2-rq6",
+          "lessonId": "ch4-l2",
+          "type": "mcq",
+          "questionEnglish": "What means the same as أُرِيدُ أَنْ أَفْهَمَ?",
+          "options": [
+            "أُرِيدُ الْفَهْمَ",
+            "أُرِيدُ الْفَاهِمَ",
+            "فَهِمْتُ"
+          ],
+          "correctAnswer": "أُرِيدُ الْفَهْمَ",
+          "hint": "Replace أن and its verb with the maṣdar."
         }
       ],
       "memorisationSections": [
@@ -353,6 +415,43 @@
               "fullIrab": "الدَّرْسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
             }
           ]
+        },
+        {
+          "id": "ch4-l2-irab3",
+          "lessonId": "ch4-l2",
+          "level": 3,
+          "sentenceArabic": "جَاءَ زَيْدٌ كَيْ يَتَعَلَّمَ",
+          "translation": "Zayd came in order to learn.",
+          "tokens": [
+            {
+              "word": "جَاءَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "كَيْ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "يَتَعَلَّمَ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يَتَعَلَّمَ: فعل مضارع منصوب بـ«كي» وعلامة نصبه الفتحة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            }
+          ]
         }
       ]
     },
@@ -365,6 +464,32 @@
       "matnArabic": "وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ: لَمْ، لَمَّا، أَلَمْ، أَلَمَّا، وَلَامُ الْأَمْرِ وَالدُّعَاءِ، وَ\"لَا\" فِي النَّهْيِ وَالدُّعَاءِ، وَإِنْ، وَمَا، وَمَنْ، وَمَهْمَا، وَإِذْمَا، وَأَيٌّ، وَمَتَى، وَأَيَّانَ، وَأَيْنَ، وَأَنَّى، وَحَيْثُمَا، وَكَيْفَمَا، وَإِذَا فِي الشِّعْرِ خَاصَّةً.",
       "translation": "The jawāzim are eighteen: lam, lammā, alam, alammā, the lām of command and supplication, and \"lā\" in prohibition and supplication; and in, mā, man, mahmā, idhmā, ayy, matā, ayyāna, ayna, annā, ḥaythumā and kayfamā; and idhā, in poetry only.",
       "explanation": "The jawāzim fall into two groups. The first six put one verb into jazm: لم and لمّا with their question forms ألم and ألمّا, then the lām of command and the لا of prohibition. The rest are words of condition, and they put two verbs into jazm: the condition and its answer, as in إِنْ تَدْرُسْ تَنْجَحْ. Counting up to كيفما gives eighteen. إذا stands apart, because it gives jazm only in poetry.",
+      "goingDeeper": [
+        {
+          "title": "لَمْ and لَمَّا",
+          "body": "Both turn the present-tense verb to a past meaning and negate it. لَمْ يَذْهَبْ is \"he did not go\", and says nothing about now. لَمَّا يَذْهَبْ is \"he has not gone yet\": it is still true now, and you expect him to go. The Qurʾān says بَلْ لَمَّا يَذُوقُوا عَذَابِ (Ṣād 38:8), \"they have not yet tasted My punishment\"."
+        },
+        {
+          "title": "Six or four?",
+          "body": "أَلَمْ is لَمْ with the question hamzah in front, as in أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ (al-Sharḥ 94:1), and أَلَمَّا is لَمَّا in the same way. If you count each pair once, four particles act on a single verb: لَمْ، لَمَّا، لام الأمر، لا الناهية."
+        },
+        {
+          "title": "The lām of command",
+          "body": "The command form only speaks to \"you\". To command \"him\" or \"me\", use this lām: لِيَكْتُبْ, \"let him write\". It has a kasrah, but takes a sukūn after وَ، فَ or ثُمَّ. Both appear in the ḥadīth فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ, \"let him say what is good or be silent\"."
+        },
+        {
+          "title": "Command, request or supplication",
+          "body": "The same words have three names, depending on whom you address: amr to someone below you, iltimās to an equal, and duʿāʾ to Allah."
+        },
+        {
+          "title": "Two kinds of lā",
+          "body": "لا الناهية forbids and gives jazm: لَا تَكْتُبْ, \"do not write\". لا النافية only denies and changes nothing: لَا يَكْتُبُ, \"he does not write\". Said to Allah, the first becomes supplication: رَبَّنَا لَا تُؤَاخِذْنَا (al-Baqarah 2:286)."
+        },
+        {
+          "title": "About إذا",
+          "body": "The matn says إذا gives jazm in poetry only. Some teachers do not count it as giving jazm at all, in poetry or prose. Either way, the eighteen are complete without it."
+        }
+      ],
       "keyTerms": [
         {
           "id": "ch4-l3-kt1",
@@ -412,6 +537,22 @@
           "translation": "Whoever works hard succeeds.",
           "irabAnswer": "يَجْتَهِدْ: فعل الشرط، مجزوم بـ«من». يَنْجَحْ: جواب الشرط، مجزوم.",
           "difficulty": 4
+        },
+        {
+          "id": "ch4-l3-ex4",
+          "lessonId": "ch4-l3",
+          "arabicSentence": "لِيَكْتُبْ زَيْدٌ",
+          "translation": "Let Zayd write.",
+          "irabAnswer": "يَكْتُبْ: فعل مضارع مجزوم بلام الأمر وعلامة جزمه السكون.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch4-l3-ex5",
+          "lessonId": "ch4-l3",
+          "arabicSentence": "لَا يَكْتُبُ زَيْدٌ",
+          "translation": "Zayd does not write.",
+          "irabAnswer": "يَكْتُبُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، و«لا» نافية لا عمل لها.",
+          "difficulty": 2
         }
       ],
       "recallQuestions": [
@@ -443,6 +584,48 @@
           "questionEnglish": "Which jāzim works only in poetry?",
           "correctAnswer": "إذا",
           "hint": "It is the last word in the list."
+        },
+        {
+          "id": "ch4-l3-rq4",
+          "lessonId": "ch4-l3",
+          "type": "mcq",
+          "questionEnglish": "Zayd has not gone yet, but you expect him to. What do you say?",
+          "options": [
+            "لَمْ يَذْهَبْ زَيْدٌ",
+            "لَمَّا يَذْهَبْ زَيْدٌ",
+            "لَنْ يَذْهَبَ زَيْدٌ"
+          ],
+          "correctAnswer": "لَمَّا يَذْهَبْ زَيْدٌ",
+          "hint": "It is the longer sister of لم."
+        },
+        {
+          "id": "ch4-l3-rq5",
+          "lessonId": "ch4-l3",
+          "type": "free",
+          "questionEnglish": "What is the difference between لَا in لَا تَكْتُبْ and in لَا يَكْتُبُ?",
+          "correctAnswer": "The first forbids and gives jazm (الناهية); the second only negates and has no effect on the ending (النافية).",
+          "hint": "Look at the endings of the two verbs."
+        },
+        {
+          "id": "ch4-l3-rq6",
+          "lessonId": "ch4-l3",
+          "type": "mcq",
+          "questionEnglish": "Which is correct?",
+          "options": [
+            "فَلِيَكْتُبْ",
+            "فَلْيَكْتُبْ",
+            "فَلْيَكْتُبُ"
+          ],
+          "correctAnswer": "فَلْيَكْتُبْ",
+          "hint": "What happens to the lām after فَ, and to the verb after the lām?"
+        },
+        {
+          "id": "ch4-l3-rq7",
+          "lessonId": "ch4-l3",
+          "type": "free",
+          "questionEnglish": "What do we call a command to someone above you, to an equal, and to someone below you?",
+          "correctAnswer": "دعاء، والتماس، وأمر",
+          "hint": "With Allah it is never called a command."
         }
       ],
       "memorisationSections": [
@@ -542,6 +725,79 @@
               "sign": "الكسرة",
               "reason": "لأنه اسم مفرد",
               "fullIrab": "الِامْتِحَانِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch4-l3-irab3",
+          "lessonId": "ch4-l3",
+          "level": 3,
+          "sentenceArabic": "لَمَّا يَذْهَبْ خَالِدٌ",
+          "translation": "Khālid has not gone yet.",
+          "tokens": [
+            {
+              "word": "لَمَّا",
+              "wordType": "حرف",
+              "role": "حرف جزم"
+            },
+            {
+              "word": "يَذْهَبْ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مجزوم",
+              "sign": "السكون",
+              "reason": "لأنه فعل مضارع صحيح الآخر",
+              "fullIrab": "يَذْهَبْ: فعل مضارع مجزوم بـ«لما» وعلامة جزمه السكون، لأنه فعل مضارع صحيح الآخر."
+            },
+            {
+              "word": "خَالِدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "خَالِدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch4-l3-irab4",
+          "lessonId": "ch4-l3",
+          "level": 4,
+          "sentenceArabic": "لِيَحْفَظْ زَيْدٌ الدَّرْسَ",
+          "translation": "Let Zayd memorise the lesson.",
+          "tokens": [
+            {
+              "word": "لِ",
+              "wordType": "حرف",
+              "role": "حرف جزم"
+            },
+            {
+              "word": "يَحْفَظْ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مجزوم",
+              "sign": "السكون",
+              "reason": "لأنه فعل مضارع صحيح الآخر",
+              "fullIrab": "يَحْفَظْ: فعل مضارع مجزوم بلام الأمر وعلامة جزمه السكون، لأنه فعل مضارع صحيح الآخر."
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الدَّرْسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
             }
           ]
         }

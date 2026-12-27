@@ -1,4 +1,4 @@
-export type ReviewItemType = 'memorisation' | 'recall' | 'irab' | 'explain'
+export type ReviewItemType = 'memorisation' | 'recall' | 'irab' | 'explain' | 'verb'
 
 export type ConfidenceRating = 'again' | 'difficult' | 'good' | 'easy'
 
@@ -8,7 +8,7 @@ export type MasteryStatus = 'new' | 'learning' | 'review' | 'mastered' | 'needs_
 export interface ReviewItem {
   id: string
   itemType: ReviewItemType
-  /** Memorisation section, recall question, lesson (explain) or iʿrāb prompt id. */
+  /** Memorisation section, recall question, lesson (explain), iʿrāb prompt or verb card id. */
   refId: string
   lessonId: string
   chapterId: string

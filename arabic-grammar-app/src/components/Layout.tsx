@@ -11,6 +11,7 @@ const NAV_ITEMS = [
   { to: '/review', label: "Today's review" },
   { to: '/curriculum', label: 'Curriculum' },
   { to: '/irab', label: 'Iʿrāb practice' },
+  { to: '/verbs', label: 'Verbs' },
   { to: '/explain', label: 'Explain it yourself' },
   { to: '/examples', label: 'Example bank' },
   { to: '/bookmarks', label: 'My difficult topics' },

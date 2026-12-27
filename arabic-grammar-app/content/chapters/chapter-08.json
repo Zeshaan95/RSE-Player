@@ -14,6 +14,16 @@
       "matnArabic": "الْمُبْتَدَأُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ. وَالْخَبَرُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ، نَحْوُ قَوْلِكَ: \"زَيْدٌ قَائِمٌ\" وَ\"الزَّيْدَانِ قَائِمَانِ\" وَ\"الزَّيْدُونَ قَائِمُونَ\".",
       "translation": "The mubtadaʾ is the marfūʿ noun that is free of spoken governing factors. The khabar is the marfūʿ noun that is attributed to it, like your saying: Zayd is standing, the two Zayds are standing, the Zayds are standing.",
       "explanation": "A sentence can begin with a noun instead of a verb. That noun is the mubtadaʾ, and what we say about it is the khabar. The mubtadaʾ is \"free of spoken governing factors\" because no word before it gives it rafʿ. Grammarians say that its place at the beginning is what does so. The three examples show the khabar matching the mubtadaʾ in number: singular, dual, plural.",
+      "goingDeeper": [
+        {
+          "title": "A sentence without time",
+          "body": "We translate زَيْدٌ آكِلٌ as \"Zayd is eating\", but the Arabic does not say when, because both words are nouns and nouns carry no time. To say when, you add a verb such as كَانَ."
+        },
+        {
+          "title": "When the khabar comes first",
+          "body": "The mubtadaʾ normally comes first, but sometimes the order may change, and sometimes it must: فِي الدَّارِ رَجُلٌ, \"there is a man in the house\"."
+        }
+      ],
       "keyTerms": [
         {
           "id": "ch7-l1-kt1",
@@ -86,6 +96,26 @@
           ],
           "correctAnswer": "خبر",
           "hint": "It tells you something about the two Zayds."
+        },
+        {
+          "id": "ch7-l1-rq4",
+          "lessonId": "ch7-l1",
+          "type": "free",
+          "questionEnglish": "Why does زَيْدٌ آكِلٌ not tell you when Zayd is eating?",
+          "correctAnswer": "Both words are nouns, and nouns carry no time.",
+          "hint": "What does a verb have that a noun does not?"
+        },
+        {
+          "id": "ch7-l1-rq5",
+          "lessonId": "ch7-l1",
+          "type": "mcq",
+          "questionEnglish": "What kind of sentence is جَاءَ زَيْدٌ?",
+          "options": [
+            "جملة اسمية",
+            "جملة فعلية"
+          ],
+          "correctAnswer": "جملة فعلية",
+          "hint": "What does it begin with?"
         }
       ],
       "memorisationSections": [

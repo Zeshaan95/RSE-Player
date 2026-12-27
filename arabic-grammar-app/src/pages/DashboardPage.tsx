@@ -99,6 +99,12 @@ export function DashboardPage() {
             Practise
           </Link>
         </p>
+        <p className="text-sm text-soft">
+          Verb tables: {stats.tablesKnown ? `${stats.tablesKnown} known` : 'none known yet'} ·{' '}
+          <Link to="/verbs" className="underline">
+            Practise
+          </Link>
+        </p>
       </section>
     </div>
   )

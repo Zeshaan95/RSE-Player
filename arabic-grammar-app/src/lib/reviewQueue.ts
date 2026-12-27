@@ -6,7 +6,7 @@ import { DIFFICULT_LAPSES, isDue } from './srs'
 export type ReviewBucket = keyof ReviewSessionSizes
 
 const bucketOf = (item: ReviewItem): ReviewBucket =>
-  item.itemType === 'memorisation' ? 'memorisation' : item.itemType === 'irab' ? 'irab' : 'grammar'
+  item.itemType === 'memorisation' ? 'memorisation' : item.itemType === 'irab' ? 'irab' : item.itemType === 'verb' ? 'verbs' : 'grammar'
 
 /** Bookmarks can point at an item, at a whole lesson, or at an iʿrāb sentence. */
 export function isBookmarked(item: ReviewItem, bookmarks: Bookmark[]): boolean {
@@ -29,7 +29,7 @@ export const usableItems = (items: Record<string, ReviewItem>) =>
 export function dueByBucket(items: ReviewItem[], now: Date = new Date()) {
   const due = items.filter((i) => isDue(i, now))
   const count = (b: ReviewBucket) => due.filter((i) => bucketOf(i) === b).length
-  return { total: due.length, memorisation: count('memorisation'), grammar: count('grammar'), irab: count('irab') }
+  return { total: due.length, memorisation: count('memorisation'), grammar: count('grammar'), irab: count('irab'), verbs: count('verbs') }
 }
 
 /** A session of a manageable size: difficult and bookmarked items first, then the longest overdue. */
@@ -43,7 +43,7 @@ export function buildReviewSession(
   const due = items
     .filter((i) => isDue(i, now))
     .sort((a, b) => priority(a) - priority(b) || Date.parse(a.dueAt) - Date.parse(b.dueAt))
-  return (['memorisation', 'grammar', 'irab'] as const).flatMap((bucket) =>
+  return (['memorisation', 'grammar', 'irab', 'verbs'] as const).flatMap((bucket) =>
     due
       .filter((i) => bucketOf(i) === bucket)
       .slice(0, sizes[bucket])

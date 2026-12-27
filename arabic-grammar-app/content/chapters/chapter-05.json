@@ -14,6 +14,16 @@
       "matnArabic": "الْمَرْفُوعَاتُ سَبْعَةٌ، وَهِيَ: الْفَاعِلُ، وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالْمُبْتَدَأُ وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
       "translation": "The marfūʿ nouns are seven: the doer, the object whose doer is not named, the mubtadaʾ and its khabar, the noun of kāna and its sisters, the khabar of inna and its sisters, and the follower of a marfūʿ word, which is four things: the adjective, the joined word, the emphasis and the substitute.",
       "explanation": "This short passage is the plan for the next part of the book. A noun is marfūʿ only when it stands in one of these seven positions, so when you see a marfūʿ noun, one of these names must fit it. The seventh position is a group: four kinds of \"follower\" that copy the iʿrāb of the word before them. The same four followers will appear again among the manṣūb and makhfūḍ nouns.",
+      "goingDeeper": [
+        {
+          "title": "Two sentences behind the list",
+          "body": "A verbal sentence (جملة فعلية) begins with a verb and stands on a verb and its doer. A nominal sentence (جملة اسمية) begins with a noun and stands on a mubtadaʾ and a khabar. The first six in the list all come from these two."
+        },
+        {
+          "title": "Which sign will you see?",
+          "body": "In these seven positions the sign can be ḍammah, wāw or alif, depending on the kind of noun. It is never the nūn, because the nūn is a sign of rafʿ in verbs only."
+        }
+      ],
       "keyTerms": [
         {
           "id": "marfuat-l1-kt1",
@@ -78,6 +88,19 @@
           ],
           "correctAnswer": "اسم إن",
           "hint": "إن does something to the noun right after it."
+        },
+        {
+          "id": "marfuat-l1-rq4",
+          "lessonId": "marfuat-l1",
+          "type": "mcq",
+          "questionEnglish": "Which sign of rafʿ can never appear on a marfūʿ noun?",
+          "options": [
+            "الواو",
+            "الألف",
+            "النون"
+          ],
+          "correctAnswer": "النون",
+          "hint": "Which one belongs to the five verbs?"
         }
       ],
       "memorisationSections": [

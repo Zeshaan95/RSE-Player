@@ -3,6 +3,7 @@ import { PageHeader, ProgressBar, Stat } from '@/components/ui'
 import { useItems } from '@/hooks/useItems'
 import { LEVELS, LEVEL_DESCRIPTIONS } from '@/lib/irabPractice'
 import { currentStreak, percent, summarise } from '@/lib/progressStats'
+import { verbs } from '@/lib/verbs'
 import { useProgressStore } from '@/store/progressStore'
 import { useSessionStore } from '@/store/sessionStore'
 
@@ -28,6 +29,8 @@ export function ProgressPage() {
             ['Lessons and concepts studied', stats.lessonsDone, stats.lessonsTotal],
             ['Concepts mastered', stats.conceptsMastered, stats.lessonsTotal],
             ['Matn passages memorised', stats.passagesMemorised, stats.passagesTotal],
+            // Past, present and command for each verb.
+            ['Verb tables known', stats.tablesKnown, verbs.length * 3],
           ] as const
         ).map(([label, value, max]) => (
           <div key={label} className="flex flex-col gap-1.5">

@@ -31,12 +31,20 @@ Each file in `content/chapters` is one chapter and is loaded automatically. The 
 `src/types/content.ts`. When editing, keep existing ids: saved progress refers to them. In each lesson
 the `memorisationSections` joined together must equal `matnArabic`.
 
+A lesson's `goingDeeper` notes hold teaching that goes beyond the matn. They are shown under their own
+heading, so they are never confused with the text or its explanation.
+
+`content/verbs` holds the verb section (ṣarf), which is not part of the matn: `topics.json` has the short
+lessons, and `verbs.json` lists regular three-letter verbs by root and vowel pattern. The tables are not
+stored. `src/lib/verbs.ts` builds every form, so adding a verb takes one line.
+
 ## How the code is organised
 
 - `src/lib/srs.ts`: review intervals, mastery, and how much help an item gets
 - `src/lib/cards.ts`: turns any study item into a question, and limits how a wrong answer can be rated
 - `src/lib/reviewQueue.ts`: chooses today's review
 - `src/lib/irabPractice.ts`: iʿrāb levels and questions
+- `src/lib/verbs.ts`, `verbCards.ts`: conjugation, and the verb questions made from it
 - `src/components/StudyCard.tsx`, `StudyRunner.tsx`: the one question interface used by every mode
 - `src/store`: saved state. `src/lib/storage.ts` is the only file that touches browser storage, and the
   place to connect a backend

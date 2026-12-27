@@ -1,7 +1,9 @@
-import type { ConfidenceRating, IrabLevel, IrabToken, Lesson, ReviewItemType } from '@/types'
+import type { ConfidenceRating, Example, IrabLevel, IrabToken, Lesson, ReviewItemType, Tense, Verb } from '@/types'
 import { getLesson, getQuestion, getSection } from './content'
 import { getPrompt, lessonPrompts, promptQuestion, type IrabPrompt } from './irabPractice'
 import { normaliseText } from './arabic'
+import { buildVerbCard } from './verbCards'
+import { getVerbQuestion, getVerbTopic } from './verbs'
 
 /** Everything needed to ask one question, whatever kind of study item it is. */
 export interface StudyCardData {
@@ -9,7 +11,7 @@ export interface StudyCardData {
   refId: string
   lessonId: string
   chapterId: string
-  kind: 'memorise' | 'choice' | 'write'
+  kind: 'memorise' | 'choice' | 'write' | 'recite'
   title: string
   promptArabic?: string
   promptNote?: string
@@ -18,12 +20,28 @@ export interface StudyCardData {
   question: string
   options?: string[]
   answer: string
+  /** Other options that are correct too. */
+  alsoRight?: string[]
   answerIsArabic: boolean
   /** Shown after answering, to connect the answer to the rule. */
   detail?: string
   hint?: string
   irabLevel?: IrabLevel
   irabToken?: IrabToken
+  table?: { verb: Verb; tense: Tense }
+  /** Quick drill questions count towards statistics but are not scheduled for review. */
+  practiceOnly?: boolean
+}
+
+/** What is being taught, for a card's heading and for going back over the rule. */
+export function getTeaching(lessonId: string): { title: string; explanation: string; examples: Pick<Example, 'arabicSentence' | 'translation'>[]; path: string } | undefined {
+  const lesson = getLesson(lessonId)
+  if (lesson) {
+    const examples = [...lesson.examples].sort((a, b) => a.difficulty - b.difficulty)
+    return { title: lesson.titleEnglish, explanation: lesson.explanation, examples, path: `/lesson/${lesson.id}` }
+  }
+  const topic = getVerbTopic(lessonId)
+  return topic && { title: topic.titleEnglish, explanation: topic.explanation.join(' '), examples: topic.examples, path: `/verbs/learn/${topic.id}` }
 }
 
 function irabCard(p: IrabPrompt, chapterId: string): StudyCardData {
@@ -58,9 +76,11 @@ function irabCard(p: IrabPrompt, chapterId: string): StudyCardData {
 
 /** Builds the card for a study item, or undefined if the content no longer exists. */
 export function buildCard(itemType: ReviewItemType, refId: string): StudyCardData | undefined {
+  if (itemType === 'verb') return buildVerbCard(refId)
+
   const base = (lessonId: string) => {
-    const lesson = getLesson(lessonId)
-    return lesson && { itemType, refId, lessonId, chapterId: lesson.chapterId }
+    const chapterId = getLesson(lessonId)?.chapterId ?? (getVerbTopic(lessonId) && 'verbs')
+    return chapterId ? { itemType, refId, lessonId, chapterId } : undefined
   }
 
   if (itemType === 'memorisation') {
@@ -79,7 +99,7 @@ export function buildCard(itemType: ReviewItemType, refId: string): StudyCardDat
   }
 
   if (itemType === 'recall') {
-    const q = getQuestion(refId)
+    const q = getQuestion(refId) ?? getVerbQuestion(refId)
     const common = q && base(q.lessonId)
     if (!q || !common) return undefined
     return {
@@ -120,7 +140,7 @@ export const isCard = (c: StudyCardData | undefined): c is StudyCardData => c !=
 
 export const memorisationCards = (lesson: Lesson) =>
   lesson.memorisationSections.map((s) => buildCard('memorisation', s.id)).filter(isCard)
-export const recallCards = (lesson: Lesson) => lesson.recallQuestions.map((q) => buildCard('recall', q.id)).filter(isCard)
+export const recallCards = (lesson: Pick<Lesson, 'recallQuestions'>) => lesson.recallQuestions.map((q) => buildCard('recall', q.id)).filter(isCard)
 export const irabCards = (prompts: IrabPrompt[]) => prompts.map((p) => buildCard('irab', p.id)).filter(isCard)
 
 /** All the study items that belong to a lesson. */
@@ -137,11 +157,17 @@ export function lessonItems(lesson: Lesson): { itemType: ReviewItemType; refId: 
  * Limits how highly an answer can be rated, so that a wrong answer cannot be
  * marked "easy". `accuracy` is null when the student recited aloud.
  */
-export function allowedRatings(card: StudyCardData, result: { correct?: boolean; accuracy?: number | null; usedHint: boolean }): ConfidenceRating[] {
+export function allowedRatings(card: StudyCardData, result: { correct?: boolean; accuracy?: number | null; usedHint: boolean; missed?: number; quick?: boolean }): ConfidenceRating[] {
   const all: ConfidenceRating[] = ['again', 'difficult', 'good', 'easy']
   if (card.kind === 'choice') {
     if (!result.correct) return ['again']
     return result.usedHint ? ['difficult', 'good'] : ['difficult', 'good', 'easy']
+  }
+  if (card.kind === 'recite') {
+    const missed = result.missed ?? 0
+    if (missed > 3) return ['again']
+    if (missed > 0) return ['again', 'difficult']
+    return result.quick ? all : all.filter((r) => r !== 'easy')
   }
   if (card.kind === 'memorise' && result.accuracy != null) {
     if (result.accuracy < 0.5) return ['again']

@@ -2,6 +2,7 @@ import { useDeferredValue, useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { PageHeader } from '@/components/ui'
 import { searchContent } from '@/lib/content'
+import { nameOf } from '@/lib/verbs'
 import { useUserContentStore } from '@/store/userContentStore'
 
 interface Result {
@@ -63,6 +64,8 @@ export function SearchPage() {
       <Results title="Chapters" results={r.chapters.map((c) => ({ id: c.id, to: `/lesson/${c.lessons[0].id}`, title: c.titleArabic, note: c.titleEnglish }))} />
       <Results title="Lessons" results={r.lessons.map((l) => ({ id: l.id, to: `/lesson/${l.id}`, title: l.titleArabic, note: l.titleEnglish }))} />
       <Results title="Matn" results={r.sections.map((s) => ({ id: s.id, to: `/lesson/${s.lessonId}`, title: s.arabicText, note: s.translation }))} />
+      <Results title="Verbs" results={r.verbs.map((v) => ({ id: v.id, to: `/verbs/table/${v.id}`, title: nameOf(v), note: v.meaning }))} />
+      <Results title="Verb topics" results={r.verbTopics.map((t) => ({ id: t.id, to: `/verbs/learn/${t.id}`, title: t.titleArabic, note: t.titleEnglish }))} />
       <Results title="Examples" results={r.examples.map((e) => ({ id: e.id, to: `/examples?lesson=${e.lessonId}`, title: e.arabicSentence, note: e.translation }))} />
       <Results title="Practice questions" results={r.questions.map((q) => ({ id: q.id, to: `/lesson/${q.lessonId}/recall`, title: q.questionEnglish }))} />
       <Results title="Iʿrāb sentences" results={r.exercises.map((e) => ({ id: e.id, to: `/lesson/${e.lessonId}`, title: e.sentenceArabic, note: e.translation }))} />
