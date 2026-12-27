@@ -14,6 +14,20 @@
       "matnArabic": "الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ، لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا. وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ.",
       "translation": "Iʿrāb is the changing of the ends of words because of the different governing factors that enter upon them, in pronunciation or by estimation. Its types are four: rafʿ, naṣb, khafḍ and jazm.",
       "explanation": "This is the definition that gives Arabic syntax its name. A single word such as زيد changes its final vowel depending on its grammatical role in the sentence: زيدٌ قائمٌ (Zayd is standing - rafʿ), إنّ زيداً قائمٌ (Indeed Zayd is standing - naṣb), مررتُ بزيدٍ (I passed by Zayd - khafḍ). The cause of each change is called the ʿāmil (governing factor) - here, the absence of any particle, then إنّ, then the preposition بِ. The phrase 'لفظاً أو تقديراً' (apparent or estimated) matters: sometimes the ending cannot physically be pronounced (e.g. on a word ending in alif), so the case is still assigned grammatically even though no sound changes - this is إعراب تقديري, estimated iʿrāb.",
+      "goingDeeper": [
+        {
+          "title": "Only the end of the word",
+          "body": "Iʿrāb is about the last letter. Changes at the beginning or in the middle, such as كَتَبَ becoming كُتِبَ, belong to its sister science, ṣarf. The Verbs section of this app is about ṣarf."
+        },
+        {
+          "title": "A change you cannot hear",
+          "body": "In جَاءَ مُوسَى، رَأَيْتُ مُوسَى، مَرَرْتُ بِمُوسَى the word sounds the same each time, because an alif cannot carry a vowel. The iʿrāb is still there. It is estimated (تقديرا)."
+        },
+        {
+          "title": "Which words change?",
+          "body": "Nouns normally change, with some exceptions. Verbs normally do not, except the present tense. Particles never change. A word that changes is called مُعْرَب, and one that does not is called مَبْنِيّ."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-irab",
@@ -67,6 +81,14 @@
           "translation": "Indeed, Zayd is standing.",
           "irabAnswer": "زَيْدًا: اسم إنّ منصوبٌ وعلامة نصبه الفتحة.",
           "difficulty": 3
+        },
+        {
+          "id": "ch2-l1-ex3",
+          "lessonId": "ch2-l1",
+          "arabicSentence": "جَاءَ مُوسَى",
+          "translation": "Mūsā came.",
+          "irabAnswer": "مُوسَى: فاعل مرفوع وعلامة رفعه الضمة المقدرة على الألف.",
+          "difficulty": 3
         }
       ],
       "recallQuestions": [
@@ -99,6 +121,27 @@
           "questionEnglish": "What is the ʿāmil (governing factor) that causes زيداً to be in naṣb in 'إنّ زيداً قائمٌ'?",
           "correctAnswer": "إنّ - it is the governing particle that puts its noun (اسمها) into the accusative.",
           "hint": "Look at the word before it."
+        },
+        {
+          "id": "ch2-l1-rq4",
+          "lessonId": "ch2-l1",
+          "type": "mcq",
+          "questionEnglish": "In which sentence is the iʿrāb of the noun estimated, not heard?",
+          "options": [
+            "جَاءَ زَيْدٌ",
+            "جَاءَ مُوسَى",
+            "جَاءَ الرَّجُلُ"
+          ],
+          "correctAnswer": "جَاءَ مُوسَى",
+          "hint": "Which noun ends in a letter that cannot carry a vowel?"
+        },
+        {
+          "id": "ch2-l1-rq5",
+          "lessonId": "ch2-l1",
+          "type": "free",
+          "questionEnglish": "What do مُعْرَب and مَبْنِيّ mean?",
+          "correctAnswer": "مُعْرَب is a word whose ending changes; مَبْنِيّ is a word whose ending stays fixed.",
+          "hint": "They are opposites."
         }
       ],
       "memorisationSections": [

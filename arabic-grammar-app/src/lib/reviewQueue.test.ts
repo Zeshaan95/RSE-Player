@@ -10,7 +10,7 @@ const daysAgo = (n: number) => new Date(NOW.getTime() - n * 86_400_000)
 const items = lessons.slice(0, 4).flatMap((l, i) =>
   lessonItems(l).map((x) => createReviewItem(x.itemType, x.refId, l.id, l.chapterId, daysAgo(10 - i))),
 )
-const sizes = { memorisation: 3, grammar: 2, irab: 2 }
+const sizes = { memorisation: 3, grammar: 2, irab: 2, verbs: 2 }
 const bookmark = (itemType: Bookmark['itemType'], refId: string, lessonId: string): Bookmark => ({ id: refId, itemType, refId, lessonId, createdAt: '' })
 
 describe('review session', () => {

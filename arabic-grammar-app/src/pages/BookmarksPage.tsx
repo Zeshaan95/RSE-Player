@@ -13,6 +13,7 @@ const TYPE_LABELS: Record<BookmarkType, string> = {
   recall: 'Question',
   irab: 'Iʿrāb',
   explain: 'Concept',
+  verb: 'Verb',
   example: 'Example',
 }
 
@@ -20,7 +21,6 @@ function Row({ type, refId, note, onRemove }: { type: BookmarkType; refId: strin
   const userExamples = useUserContentStore((s) => s.userExamples)
   const target = describeRef(refId, userExamples)
   if (!target) return null
-  const to = type === 'example' ? `/examples?lesson=${target.lessonId}` : `/lesson/${target.lessonId}`
   return (
     <li className="flex items-center justify-between gap-3 border-t border-line py-2.5">
       <div className="min-w-0">
@@ -28,7 +28,7 @@ function Row({ type, refId, note, onRemove }: { type: BookmarkType; refId: strin
           {TYPE_LABELS[type]}
           {note && ` · ${note}`}
         </span>
-        <Link to={to} dir="auto" className="arabic block text-lg hover:text-accent">
+        <Link to={target.to} dir="auto" className="arabic block text-lg hover:text-accent">
           {target.label}
         </Link>
       </div>

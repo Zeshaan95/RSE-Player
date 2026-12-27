@@ -14,6 +14,16 @@
       "matnArabic": "وَهِيَ ثَلَاثَةُ أَشْيَاءَ: كَانَ وَأَخَوَاتُهَا، وَإِنَّ وَأَخَوَاتُهَا، وَظَنَنْتُ وَأَخَوَاتُهَا. فَأَمَّا كَانَ وَأَخَوَاتُهَا، فَإِنَّهَا تَرْفَعُ الِاسْمَ، وَتَنْصِبُ الْخَبَرَ، وَهِيَ: كَانَ، وَأَمْسَى، وَأَصْبَحَ، وَأَضْحَى، وَظَلَّ، وَبَاتَ، وَصَارَ، وَلَيْسَ، وَمَا زَالَ، وَمَا انْفَكَّ، وَمَا فَتِئَ، وَمَا بَرِحَ، وَمَا دَامَ، وَمَا تَصَرَّفَ مِنْهَا نَحْوُ: كَانَ، وَيَكُونُ، وَكُنْ، وَأَصْبَحَ وَيُصْبِحُ، وَأَصْبِحْ، تَقُولُ: \"كَانَ زَيْدٌ قَائِمًا، وَلَيْسَ عَمْرٌو شَاخِصًا\" وَمَا أَشْبَهَ ذَلِكَ.",
       "translation": "They are three things: kāna and its sisters, inna and its sisters, and ẓanantu and its sisters. Kāna and its sisters give rafʿ to the noun and naṣb to the khabar. They are: kāna, amsā, aṣbaḥa, aḍḥā, ẓalla, bāta, ṣāra, laysa, mā zāla, mā infakka, mā fatiʾa, mā bariḥa and mā dāma, and whatever is formed from them, such as: kāna, yakūnu, kun; aṣbaḥa, yuṣbiḥu, aṣbiḥ. You say: \"Zayd was standing\" and \"ʿAmr is not leaving\", and what resembles that.",
       "explanation": "These verbs enter upon a nominal sentence and change its second half. زيدٌ قائمٌ becomes كان زيدٌ قائمًا. The mubtadaʾ stays marfūʿ and is now called \"the noun of kāna\", while the khabar becomes manṣūb and is called \"the khabar of kāna\". There are thirteen. Several name a time of day (evening, morning, forenoon, day, night), صار means \"became\", ليس negates, and the five with ما express something that continues.",
+      "goingDeeper": [
+        {
+          "title": "What كان is for",
+          "body": "A nominal sentence has no time. كَانَ puts it in the past: زَيْدٌ آكِلٌ becomes كَانَ زَيْدٌ آكِلًا, \"Zayd was eating\"."
+        },
+        {
+          "title": "Why the matn lists only its noun as marfūʿ",
+          "body": "The list of marfūʿ nouns includes the noun of كان and the khabar of إنّ. Each is the half that stays marfūʿ. The other halves, the khabar of كان and the noun of إنّ, are in the list of manṣūb nouns."
+        }
+      ],
       "keyTerms": [
         {
           "id": "awamil-l1-kt1",
@@ -85,6 +95,27 @@
           ],
           "correctAnswer": "كان زيدٌ قائمًا",
           "hint": "The noun keeps its rafʿ."
+        },
+        {
+          "id": "awamil-l1-rq4",
+          "lessonId": "awamil-l1",
+          "type": "free",
+          "questionEnglish": "Put زَيْدٌ آكِلٌ into the past with كان.",
+          "correctAnswer": "كَانَ زَيْدٌ آكِلًا",
+          "hint": "One of the two endings changes."
+        },
+        {
+          "id": "awamil-l1-rq5",
+          "lessonId": "awamil-l1",
+          "type": "mcq",
+          "questionEnglish": "Which half stays marfūʿ after كان, and which after إنّ?",
+          "options": [
+            "The noun after both",
+            "The noun after كان, the khabar after إنّ",
+            "The khabar after كان, the noun after إنّ"
+          ],
+          "correctAnswer": "The noun after كان, the khabar after إنّ",
+          "hint": "They are opposites."
         }
       ],
       "memorisationSections": [
@@ -186,6 +217,12 @@
       "matnArabic": "وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ، وَهِيَ: إِنَّ، وَأَنَّ، وَلَكِنَّ، وَكَأَنَّ، وَلَيْتَ، وَلَعَلَّ، تَقُولُ: إِنَّ زَيْدًا قَائِمٌ، وَلَيْتَ عَمْرًا شَاخِصٌ، وَمَا أَشْبَهَ ذَلِكَ، وَمَعْنَى إِنَّ وَأَنَّ لِلتَّوْكِيدِ، وَلَكِنَّ لِلِاسْتِدْرَاكِ، وَكَأَنَّ لِلتَّشْبِيهِ، وَلَيْتَ لِلتَّمَنِّي، وَلَعَلَّ لِلتَّرَجِّي وَالتَّوَقُّعِ.",
       "translation": "Inna and its sisters give naṣb to the noun and rafʿ to the khabar. They are: inna, anna, lākinna, kaʾanna, layta and laʿalla. You say: \"Indeed Zayd is standing\" and \"If only ʿAmr were leaving\", and what resembles that. Inna and anna are for emphasis, lākinna for correction, kaʾanna for likeness, layta for wishing, and laʿalla for hope and expectation.",
       "explanation": "Inna and its sisters do the exact opposite of kāna. The noun becomes manṣūb and the khabar stays marfūʿ. Unlike kāna, they are particles, not verbs. The matn also gives each one its meaning. ليت is for wishing for something far off or impossible, while لعل is for something you hope for or expect. لكن corrects an impression left by what came before.",
+      "goingDeeper": [
+        {
+          "title": "Using إنّ and كان together",
+          "body": "إنّ comes before the noun, and كان begins the khabar: إِنَّ زَيْدًا كَانَ صَادِقًا, \"Indeed, Zayd was truthful\". Everything from كان onwards is the khabar of إنّ."
+        }
+      ],
       "keyTerms": [
         {
           "id": "awamil-l2-kt1",
@@ -257,6 +294,19 @@
           ],
           "correctAnswer": "كأن",
           "hint": "It contains the kāf of comparison."
+        },
+        {
+          "id": "awamil-l2-rq4",
+          "lessonId": "awamil-l2",
+          "type": "mcq",
+          "questionEnglish": "Which is correct?",
+          "options": [
+            "إِنَّ زَيْدًا كَانَ صَادِقًا",
+            "إِنَّ زَيْدٌ كَانَ صَادِقٌ",
+            "إِنَّ كَانَ زَيْدًا صَادِقٌ"
+          ],
+          "correctAnswer": "إِنَّ زَيْدًا كَانَ صَادِقًا",
+          "hint": "Work out what إنّ does first, then what كان does."
         }
       ],
       "memorisationSections": [
@@ -383,6 +433,57 @@
               "sign": "الفتحة",
               "reason": "لأنه ممنوع من الصرف",
               "fullIrab": "رَمَضَانَ: اسم مجرور وعلامة جره الفتحة الظاهرة، لأنه ممنوع من الصرف."
+            }
+          ]
+        },
+        {
+          "id": "awamil-l2-irab4",
+          "lessonId": "awamil-l2",
+          "level": 5,
+          "sentenceArabic": "إِنَّ زَيْدًا كَانَ صَادِقًا فِي قَوْلِهِ",
+          "translation": "Indeed, Zayd was truthful in what he said.",
+          "tokens": [
+            {
+              "word": "إِنَّ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "زَيْدًا",
+              "wordType": "اسم",
+              "role": "اسم إن",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدًا: اسم إن منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "كَانَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "صَادِقًا",
+              "wordType": "اسم",
+              "role": "خبر كان",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "صَادِقًا: خبر كان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "قَوْلِهِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "قَوْلِهِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
             }
           ]
         }

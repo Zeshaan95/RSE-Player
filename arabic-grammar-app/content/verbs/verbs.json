@@ -1,0 +1,244 @@
+{
+  "patterns": [
+    {
+      "id": "a-u",
+      "titleArabic": "فَتْحُ ضَمٍّ",
+      "past": "a",
+      "present": "u",
+      "note": "Very common."
+    },
+    {
+      "id": "a-i",
+      "titleArabic": "فَتْحُ كَسْرٍ",
+      "past": "a",
+      "present": "i",
+      "note": "Very common."
+    },
+    {
+      "id": "a-a",
+      "titleArabic": "فَتْحَتَانِ",
+      "past": "a",
+      "present": "a",
+      "note": "The second or third root letter is normally one of the throat letters: ء ه ع ح غ خ."
+    },
+    {
+      "id": "i-a",
+      "titleArabic": "كَسْرُ فَتْحٍ",
+      "past": "i",
+      "present": "a",
+      "note": "Common."
+    },
+    {
+      "id": "u-u",
+      "titleArabic": "ضَمُّ ضَمٍّ",
+      "past": "u",
+      "present": "u",
+      "note": "Describes lasting qualities, and never takes an object."
+    },
+    {
+      "id": "i-i",
+      "titleArabic": "كَسْرَتَانِ",
+      "past": "i",
+      "present": "i",
+      "note": "Rare. Most of its verbs begin with wāw and follow extra rules, so only regular ones are listed here."
+    }
+  ],
+  "verbs": [
+    {
+      "id": "nasara",
+      "root": "نصر",
+      "pattern": "a-u",
+      "meaning": "to help"
+    },
+    {
+      "id": "kataba",
+      "root": "كتب",
+      "pattern": "a-u",
+      "meaning": "to write"
+    },
+    {
+      "id": "dakhala",
+      "root": "دخل",
+      "pattern": "a-u",
+      "meaning": "to enter"
+    },
+    {
+      "id": "kharaja",
+      "root": "خرج",
+      "pattern": "a-u",
+      "meaning": "to go out"
+    },
+    {
+      "id": "talaba",
+      "root": "طلب",
+      "pattern": "a-u",
+      "meaning": "to seek"
+    },
+    {
+      "id": "dhakara",
+      "root": "ذكر",
+      "pattern": "a-u",
+      "meaning": "to mention, to remember"
+    },
+    {
+      "id": "daraba",
+      "root": "ضرب",
+      "pattern": "a-i",
+      "meaning": "to strike"
+    },
+    {
+      "id": "jalasa",
+      "root": "جلس",
+      "pattern": "a-i",
+      "meaning": "to sit"
+    },
+    {
+      "id": "ghasala",
+      "root": "غسل",
+      "pattern": "a-i",
+      "meaning": "to wash"
+    },
+    {
+      "id": "sabara",
+      "root": "صبر",
+      "pattern": "a-i",
+      "meaning": "to be patient"
+    },
+    {
+      "id": "rajaa",
+      "root": "رجع",
+      "pattern": "a-i",
+      "meaning": "to return"
+    },
+    {
+      "id": "kasaba",
+      "root": "كسب",
+      "pattern": "a-i",
+      "meaning": "to earn"
+    },
+    {
+      "id": "fataha",
+      "root": "فتح",
+      "pattern": "a-a",
+      "meaning": "to open"
+    },
+    {
+      "id": "dhahaba",
+      "root": "ذهب",
+      "pattern": "a-a",
+      "meaning": "to go"
+    },
+    {
+      "id": "rafaa",
+      "root": "رفع",
+      "pattern": "a-a",
+      "meaning": "to raise"
+    },
+    {
+      "id": "jamaa",
+      "root": "جمع",
+      "pattern": "a-a",
+      "meaning": "to gather"
+    },
+    {
+      "id": "manaa",
+      "root": "منع",
+      "pattern": "a-a",
+      "meaning": "to prevent"
+    },
+    {
+      "id": "sharaha",
+      "root": "شرح",
+      "pattern": "a-a",
+      "meaning": "to explain"
+    },
+    {
+      "id": "alima",
+      "root": "علم",
+      "pattern": "i-a",
+      "meaning": "to know"
+    },
+    {
+      "id": "samia",
+      "root": "سمع",
+      "pattern": "i-a",
+      "meaning": "to hear"
+    },
+    {
+      "id": "fahima",
+      "root": "فهم",
+      "pattern": "i-a",
+      "meaning": "to understand"
+    },
+    {
+      "id": "shariba",
+      "root": "شرب",
+      "pattern": "i-a",
+      "meaning": "to drink"
+    },
+    {
+      "id": "hafiza",
+      "root": "حفظ",
+      "pattern": "i-a",
+      "meaning": "to memorise, to protect"
+    },
+    {
+      "id": "amila",
+      "root": "عمل",
+      "pattern": "i-a",
+      "meaning": "to do, to work"
+    },
+    {
+      "id": "hasuna",
+      "root": "حسن",
+      "pattern": "u-u",
+      "meaning": "to be good"
+    },
+    {
+      "id": "karuma",
+      "root": "كرم",
+      "pattern": "u-u",
+      "meaning": "to be noble"
+    },
+    {
+      "id": "kathura",
+      "root": "كثر",
+      "pattern": "u-u",
+      "meaning": "to be many"
+    },
+    {
+      "id": "qaruba",
+      "root": "قرب",
+      "pattern": "u-u",
+      "meaning": "to be near"
+    },
+    {
+      "id": "azuma",
+      "root": "عظم",
+      "pattern": "u-u",
+      "meaning": "to be great"
+    },
+    {
+      "id": "kabura",
+      "root": "كبر",
+      "pattern": "u-u",
+      "meaning": "to be big"
+    },
+    {
+      "id": "hasiba",
+      "root": "حسب",
+      "pattern": "i-i",
+      "meaning": "to suppose",
+      "note": "Also يَحْسَبُ in the present. Both are correct, and both are recited in the Qurʾān.",
+      "alsoPresent": "a"
+    },
+    {
+      "id": "naima",
+      "root": "نعم",
+      "pattern": "i-i",
+      "meaning": "to live in ease",
+      "note": "Also يَنْعَمُ in the present, which is more common.",
+      "alsoPresent": "a"
+    }
+  ]
+}

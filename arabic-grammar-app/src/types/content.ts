@@ -102,6 +102,8 @@ export interface Lesson {
   matnArabic: string
   translation: string
   explanation: string
+  /** Optional extra teaching, kept apart from the explanation of the matn itself. */
+  goingDeeper?: { title: string; body: string }[]
   keyTerms: KeyTerm[]
   examples: Example[]
   recallQuestions: RecallQuestion[]

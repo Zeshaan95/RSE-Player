@@ -130,3 +130,47 @@ describe('pages', () => {
     expect(matn).toHaveAttribute('lang', 'ar')
   })
 })
+
+describe('verbs', () => {
+  it.each(['/verbs', '/verbs/learn/verb-command', '/verbs/table/nasara', '/verbs/table/nasara?tense=command', '/verbs/practice/form', '/verbs/practice/nothing', '/verbs/table/nothing'])('%s opens', (path) => {
+    open(path)
+    expect(main().getAllByRole('heading').length + main().queryAllByRole('group').length).toBeGreaterThan(0)
+    expect(main().queryByText(/Something went wrong/)).not.toBeInTheDocument()
+  })
+
+  it('shows a new table first, hides it while reciting, and schedules it', () => {
+    open('/verbs/table/kataba?recite=past')
+    expect(main().getByText('كَتَبَتَا')).toBeInTheDocument()
+    click('Hide it and recite')
+    click('Start reciting')
+    expect(main().queryByText('كَتَبَتَا')).not.toBeInTheDocument()
+    click('Finished, show the table')
+    click(/كَتَبَتَا/)
+    expect(main().getByRole('button', { name: /^Good/ })).toBeDisabled()
+    click(/^Difficult/)
+    expect(useReviewStore.getState().items['verb:table:kataba:past'].lastReviewedAt).toBeDefined()
+  })
+
+  it('counts quick drills without filling the review schedule', () => {
+    open('/verbs/practice/person')
+    fireEvent.click(within(main().getByRole('group', { name: 'Options' })).getAllByRole('button')[0])
+    click('Check my answer')
+    click(/^(Next|Continue)$/)
+    expect(Object.keys(useReviewStore.getState().items)).toHaveLength(0)
+    expect(useProgressStore.getState().streakDays).toBe(1)
+  })
+
+  it('never lets a wrong choice be rated as known', () => {
+    open('/verbs/practice/pattern')
+    const word = 'verb:pattern:'
+    for (let i = 0; i < 4; i++) {
+      fireEvent.click(within(main().getByRole('group', { name: 'Options' })).getAllByRole('button')[0])
+      click('Check my answer')
+      if (main().queryByText('Not quite')) {
+        expect(main().queryByRole('button', { name: /^Good/ })).not.toBeInTheDocument()
+        click(/this will come back today/)
+      } else click(/^Good/)
+    }
+    expect(Object.keys(useReviewStore.getState().items).every((id) => id.startsWith(word))).toBe(true)
+  })
+})

@@ -1,14 +1,12 @@
 import { useId, useState } from 'react'
 import { ArabicInline, ArabicText } from './ArabicText'
 import { BookmarkButton } from './BookmarkButton'
-import { allowedRatings, checkFullIrab, type StudyCardData } from '@/lib/cards'
-import { getLesson } from '@/lib/content'
-import { createReviewItem, describeInterval, supportLevel } from '@/lib/srs'
+import { RatingButtons } from './RatingButtons'
+import { allowedRatings, checkFullIrab, getTeaching, type StudyCardData } from '@/lib/cards'
+import { createReviewItem, supportLevel } from '@/lib/srs'
 import { compareRecall, recallAccuracy } from '@/lib/textCompare'
 import { itemId, useReviewStore } from '@/store/reviewStore'
 import type { ConfidenceRating } from '@/types'
-
-const RATINGS: ConfidenceRating[] = ['again', 'difficult', 'good', 'easy']
 
 const LABELS: Record<'memorise' | 'explain' | 'other', Record<ConfidenceRating, string>> = {
   // "Difficult" here means every word was right but it took effort.
@@ -41,10 +39,11 @@ export function StudyCard({ card, readFirst = false, onRate }: Props) {
   const [hintOpen, setHintOpen] = useState(support === 'extra')
   const fieldId = useId()
 
-  const lesson = getLesson(card.lessonId)
+  const teaching = getTeaching(card.lessonId)
   const isExplain = card.itemType === 'explain'
   const arabicInput = card.kind === 'memorise' || card.itemType === 'irab'
-  const correct = card.kind === 'choice' ? attempt === card.answer : undefined
+  const isRight = (option: string) => option === card.answer || (card.alsoRight?.includes(option) ?? false)
+  const correct = card.kind === 'choice' ? isRight(attempt) : undefined
   const accuracy = card.kind === 'memorise' && !aloud ? recallAccuracy(attempt, card.answer) : null
   // Help the app volunteered does not count against the student.
   const ratings = allowedRatings(card, { correct, accuracy, usedHint: hintOpen && support !== 'extra' })
@@ -75,9 +74,9 @@ export function StudyCard({ card, readFirst = false, onRate }: Props) {
       <div className="flex items-start justify-between gap-3">
         <span className="label">
           {card.title}
-          {lesson && ` · ${lesson.titleEnglish}`}
+          {teaching && teaching.title !== card.title && ` · ${teaching.title}`}
         </span>
-        <BookmarkButton itemType={card.itemType} refId={card.refId} lessonId={card.lessonId} />
+        {!card.practiceOnly && <BookmarkButton itemType={card.itemType} refId={card.refId} lessonId={card.lessonId} />}
       </div>
 
       {card.promptArabic && (
@@ -97,7 +96,7 @@ export function StudyCard({ card, readFirst = false, onRate }: Props) {
       {card.kind === 'choice' ? (
         <div role="group" aria-label="Options" className="grid gap-2 sm:grid-cols-2">
           {card.options?.map((option) => {
-            const state = !revealed ? (attempt === option ? 'picked' : 'idle') : option === card.answer ? 'right' : attempt === option ? 'wrong' : 'idle'
+            const state = !revealed ? (attempt === option ? 'picked' : 'idle') : isRight(option) ? 'right' : attempt === option ? 'wrong' : 'idle'
             return (
               <button
                 key={option}
@@ -165,14 +164,14 @@ export function StudyCard({ card, readFirst = false, onRate }: Props) {
         <div className="flex flex-col gap-4 border-t border-line pt-4" aria-live="polite">
           <Feedback card={card} attempt={aloud ? '' : attempt} correct={correct} accuracy={accuracy} />
 
-          {(support === 'extra' || correct === false) && lesson && !isExplain && (
+          {(support === 'extra' || correct === false) && teaching && !isExplain && (
             <details className="rounded-lg bg-tint px-3 py-2 text-sm" open={support === 'extra'}>
               <summary className="cursor-pointer font-medium">Go back over the rule</summary>
-              <p className="mt-2 leading-relaxed">{lesson.explanation}</p>
-              {lesson.examples[0] && (
+              <p className="mt-2 leading-relaxed">{teaching.explanation}</p>
+              {teaching.examples[0] && (
                 <div className="mt-2">
-                  <ArabicText size="sm">{[...lesson.examples].sort((a, b) => a.difficulty - b.difficulty)[0].arabicSentence}</ArabicText>
-                  <p className="text-soft">{[...lesson.examples].sort((a, b) => a.difficulty - b.difficulty)[0].translation}</p>
+                  <ArabicText size="sm">{teaching.examples[0].arabicSentence}</ArabicText>
+                  <p className="text-soft">{teaching.examples[0].translation}</p>
                 </div>
               )}
             </details>
@@ -180,27 +179,18 @@ export function StudyCard({ card, readFirst = false, onRate }: Props) {
 
           {correct === false ? (
             <button type="button" onClick={() => onRate('again', attempt)} className="btn-primary self-start">
-              Continue (this will come back today)
+              {card.practiceOnly ? 'Continue' : 'Continue (this will come back today)'}
+            </button>
+          ) : card.practiceOnly ? (
+            <button type="button" onClick={() => onRate('good', attempt)} className="btn-primary self-start">
+              Next
             </button>
           ) : (
             <div className="flex flex-col gap-2">
               <span className="text-sm font-medium">
                 {isExplain ? 'How confident are you that you could teach this to someone else?' : 'How well did you know it?'}
               </span>
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-                {RATINGS.filter((r) => card.kind !== 'choice' || r !== 'again').map((r) => (
-                  <button
-                    key={r}
-                    type="button"
-                    disabled={!ratings.includes(r)}
-                    onClick={() => onRate(r, attempt)}
-                    className="btn-secondary flex-col gap-0 py-2"
-                  >
-                    {labels[r]}
-                    <span className="text-xs font-normal text-soft">{describeInterval(item, r)}</span>
-                  </button>
-                ))}
-              </div>
+              <RatingButtons item={item} labels={labels} allowed={ratings} hidden={card.kind === 'choice' ? ['again'] : []} onRate={(r) => onRate(r, attempt)} />
               {accuracy !== null && accuracy < 0.85 && (
                 <span className="text-xs text-soft">The higher ratings open up once most of the passage is right.</span>
               )}

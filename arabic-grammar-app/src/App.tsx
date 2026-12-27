@@ -17,6 +17,10 @@ import { SearchPage } from '@/pages/SearchPage'
 import { SettingsPage } from '@/pages/SettingsPage'
 import { StudySessionPage } from '@/pages/StudySessionPage'
 import { TodaysReviewPage } from '@/pages/TodaysReviewPage'
+import { VerbPracticePage } from '@/pages/VerbPracticePage'
+import { VerbTablePage } from '@/pages/VerbTablePage'
+import { VerbTopicPage } from '@/pages/VerbTopicPage'
+import { VerbsPage } from '@/pages/VerbsPage'
 
 export function AppRoutes() {
   useSyncCurriculum()
@@ -35,6 +39,10 @@ export function AppRoutes() {
         <Route path="/explain/:lessonId" element={<LessonPracticePage mode="explain" />} />
         <Route path="/irab" element={<IrabHubPage />} />
         <Route path="/irab/:level" element={<IrabPracticePage />} />
+        <Route path="/verbs" element={<VerbsPage />} />
+        <Route path="/verbs/learn/:topicId" element={<VerbTopicPage />} />
+        <Route path="/verbs/table/:verbId" element={<VerbTablePage />} />
+        <Route path="/verbs/practice/:mode" element={<VerbPracticePage />} />
         <Route path="/examples" element={<ExampleBankPage />} />
         <Route path="/bookmarks" element={<BookmarksPage />} />
         <Route path="/progress" element={<ProgressPage />} />

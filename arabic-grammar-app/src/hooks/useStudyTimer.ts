@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useProgressStore } from '@/store/progressStore'
 
-const STUDY_ROUTES = /^\/(study|review|lesson|irab|explain|examples)(\/|$)/
+const STUDY_ROUTES = /^\/(study|review|lesson|irab|verbs|explain|examples)(\/|$)/
 const TICK_SECONDS = 10
 const IDLE_AFTER_MS = 90_000
 

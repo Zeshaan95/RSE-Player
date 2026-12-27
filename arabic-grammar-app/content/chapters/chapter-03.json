@@ -14,6 +14,16 @@
       "matnArabic": "لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ. فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ فِي الِاسْمِ الْمُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ، وَالْفِعْلِ الْمُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ. وَأَمَّا الْوَاوُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي مَوْضِعَيْنِ: فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ وَفِي الْأَسْمَاءِ الْخَمْسَةِ، وَهِيَ: أَبُوكَ وَأَخُوكَ وَحَمُوكَ وَفُوكَ وَذُو مَالٍ. وَأَمَّا الْأَلِفُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي تَثْنِيَةِ الْأَسْمَاءِ خَاصَّةً. وَأَمَّا النُّونُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي الْفِعْلِ الْمُضَارِعِ، إِذَا اتَّصَلَ بِهِ ضَمِيرُ تَثْنِيَةٍ، أَوْ ضَمِيرُ جَمْعٍ، أَوْ ضَمِيرُ الْمُؤَنَّثَةِ الْمُخَاطَبَةِ.",
       "translation": "Rafʿ has four signs: the ḍammah, the wāw, the alif and the nūn. The ḍammah is a sign of rafʿ in four places: the singular noun, the broken plural, the sound feminine plural, and the present-tense verb with nothing attached to its end. The wāw is a sign of rafʿ in two places: the sound masculine plural and the five nouns, which are: your father, your brother, your father-in-law, your mouth, and possessor of wealth. The alif is a sign of rafʿ in the dual of nouns only. The nūn is a sign of rafʿ in the present-tense verb when the pronoun of the dual, of the plural, or of the feminine addressee is attached to it.",
       "explanation": "This lesson answers a question the previous chapter raised but did not resolve: what does rafʿ actually look like on the page? The ḍammah (ـُ) is the 'default' sign, used in the majority of singular and broken-plural nouns and in most present-tense verbs. But three word-patterns swap the ḍammah for a letter instead: the sound masculine plural and the Five Nouns use a wāw (معلّمونَ, أبوك); the dual uses an alif (الطالبانِ); and five specific present-tense verb forms (تفعلان، يفعلان، تفعلون، يفعلون، تفعلين) use a fixed nūn instead of a vowel at all. Memorising these four signs and their exact locations is the foundation for every iʿrāb exercise that follows.",
+      "goingDeeper": [
+        {
+          "title": "Is the sign the wāw or the nūn?",
+          "body": "مُسْلِمُونَ and يَضْرِبُونَ sound alike at the end, but their signs differ. First ask whether the word is a noun or a verb. In the noun, the nūn is there in every case (مُسْلِمُونَ، مُسْلِمِينَ), so it cannot be the sign. The wāw is what changed. In the verb, the nūn is what disappears (لَنْ يَضْرِبُوا), so the nūn is the sign."
+        },
+        {
+          "title": "More about the five nouns",
+          "body": "فَم keeps ordinary vowels as long as its mīm is there: فَمٌ، فَمًا، فَمٍ. Only without the mīm does it join the five: فُوكَ، فَاكَ، فِيكَ. The word حَم is a man related by marriage, most often a father-in-law."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-damma",
@@ -116,6 +126,32 @@
           "questionEnglish": "Name the Five Nouns (الأسماء الخمسة).",
           "correctAnswer": "أب، أخ، حم، فو، ذو (when in iḍāfah to something other than the speaker's ي).",
           "hint": "Father, brother, father-in-law, and two more."
+        },
+        {
+          "id": "ch3-l1-rq5",
+          "lessonId": "ch3-l1",
+          "type": "mcq",
+          "questionEnglish": "What is the sign of rafʿ in الْمُؤْمِنُونَ?",
+          "options": [
+            "الضمة",
+            "الواو",
+            "النون"
+          ],
+          "correctAnswer": "الواو",
+          "hint": "It is a noun. Compare it with المؤمنين."
+        },
+        {
+          "id": "ch3-l1-rq6",
+          "lessonId": "ch3-l1",
+          "type": "mcq",
+          "questionEnglish": "What is the sign of rafʿ in يُؤْمِنُونَ?",
+          "options": [
+            "الضمة",
+            "الواو",
+            "النون"
+          ],
+          "correctAnswer": "النون",
+          "hint": "It is a verb. Compare it with لن يؤمنوا."
         }
       ],
       "memorisationSections": [
@@ -253,6 +289,42 @@
               "sign": "النون",
               "reason": "لأنه من الأفعال الخمسة",
               "fullIrab": "يَعْمَلُونَ: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة."
+            }
+          ]
+        },
+        {
+          "id": "ch3-l1-irab5",
+          "lessonId": "ch3-l1",
+          "level": 4,
+          "sentenceArabic": "الْمُعَلِّمُونَ يَشْرَحُونَ الدَّرْسَ",
+          "translation": "The teachers explain the lesson.",
+          "tokens": [
+            {
+              "word": "الْمُعَلِّمُونَ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُعَلِّمُونَ: مبتدأ مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "يَشْرَحُونَ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "النون",
+              "reason": "لأنه من الأفعال الخمسة",
+              "fullIrab": "يَشْرَحُونَ: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة."
+            },
+            {
+              "word": "الدَّرْسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
             }
           ]
         }
@@ -482,6 +554,24 @@
       "matnArabic": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ، وَالْيَاءُ، وَالْفَتْحَةُ. فَأَمَّا الْكَسْرَةُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ الْمُنْصَرِفِ، وَجَمْعِ التَّكْسِيرِ الْمُنْصَرِفِ، وَفِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ. وَأَمَّا الْيَاءُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الْأَسْمَاءِ الْخَمْسَةِ، وَفِي التَّثْنِيَةِ، وَالْجَمْعِ. وَأَمَّا الْفَتْحَةُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي الِاسْمِ الَّذِي لَا يَنْصَرِفُ.",
       "translation": "Khafḍ has three signs: the kasrah, the yāʾ and the fatḥah. The kasrah is a sign of khafḍ in three places: the fully declinable singular noun, the fully declinable broken plural, and the sound feminine plural. The yāʾ is a sign of khafḍ in three places: the five nouns, the dual, and the plural. The fatḥah is a sign of khafḍ in the noun that does not fully decline.",
       "explanation": "Khafḍ only ever affects nouns (recall Chapter 2). Its default sign is the kasrah, but the same two word-classes that behaved specially before - the Five Nouns and the dual/sound-masculine-plural - again take a yāʾ instead. The final case, الممنوع من الصرف (the diptote, 'non-declinable' noun - typically proper names and certain patterns), is unusual: it takes a fatḥah for khafḍ instead of a kasrah, and never takes tanwīn. This is why some names like إبراهيم or مساجدَ look like they are in naṣb even when they are actually majrūr.",
+      "goingDeeper": [
+        {
+          "title": "Six reasons a name does not fully decline",
+          "body": "A proper name takes no tanwīn and no kasrah when it is also one of these: feminine (فَاطِمَة، زَيْنَب), of foreign origin (إِبْرَاهِيم), a compound (حَضْرَمَوْت), shaped like a verb (أَحْمَد، يَزِيد), ending in an added alif and nūn, so that it sounds like a dual (عُثْمَان), or altered from another form (عُمَر). The last three also apply to some adjectives, such as أَفْضَل and عَطْشَان."
+        },
+        {
+          "title": "Two reasons that are enough alone",
+          "body": "The \"final plural\" has an alif in the middle with two letters after it, or three with a yāʾ in between: مَسَاجِد، مَصَابِيح. The feminine alif ends a word as ـَاء or ـَى: صَحْرَاء، كُبْرَى. These words do not need to be names."
+        },
+        {
+          "title": "When the kasrah comes back",
+          "body": "With al-, or when it is the first word of an iḍāfah, such a noun takes kasrah again: صَلَّيْتُ فِي مَسَاجِدَ, but صَلَّيْتُ فِي الْمَسَاجِدِ."
+        },
+        {
+          "title": "Naṣb or khafḍ?",
+          "body": "Both are shown by fatḥah in these nouns, so the ending cannot tell you. Look at the word before it."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-kasra",
@@ -546,6 +636,40 @@
           ],
           "correctAnswer": "الفتحة",
           "hint": "It looks like naṣb."
+        },
+        {
+          "id": "ch3-l3-rq3",
+          "lessonId": "ch3-l3",
+          "type": "free",
+          "questionEnglish": "Name the six reasons that stop a proper name from fully declining.",
+          "correctAnswer": "Being feminine, foreign, a compound, shaped like a verb, ending in an added alif and nūn, or altered from another form.",
+          "hint": "Think of فاطمة، إبراهيم، حضرموت، أحمد، عثمان، عمر."
+        },
+        {
+          "id": "ch3-l3-rq4",
+          "lessonId": "ch3-l3",
+          "type": "mcq",
+          "questionEnglish": "Which of these names fully declines?",
+          "options": [
+            "مَكَّة",
+            "مُحَمَّد",
+            "إِبْرَاهِيم"
+          ],
+          "correctAnswer": "مُحَمَّد",
+          "hint": "Which one can take tanwīn?"
+        },
+        {
+          "id": "ch3-l3-rq5",
+          "lessonId": "ch3-l3",
+          "type": "mcq",
+          "questionEnglish": "What is the sign of khafḍ in فِي الْمَسَاجِدِ?",
+          "options": [
+            "الكسرة",
+            "الفتحة",
+            "الياء"
+          ],
+          "correctAnswer": "الكسرة",
+          "hint": "Notice what is at the beginning of the word."
         }
       ],
       "memorisationSections": [
@@ -688,6 +812,71 @@
               "sign": "الياء",
               "reason": "لأنه جمع مذكر سالم",
               "fullIrab": "الْمُسَافِرِينَ: اسم مجرور وعلامة جره الياء، لأنه جمع مذكر سالم."
+            }
+          ]
+        },
+        {
+          "id": "ch3-l3-irab5",
+          "lessonId": "ch3-l3",
+          "level": 3,
+          "sentenceArabic": "سَافَرَ زَيْدٌ إِلَى مَكَّةَ",
+          "translation": "Zayd travelled to Makkah.",
+          "tokens": [
+            {
+              "word": "سَافَرَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "إِلَى",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "مَكَّةَ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الفتحة",
+              "reason": "لأنه ممنوع من الصرف",
+              "fullIrab": "مَكَّةَ: اسم مجرور وعلامة جره الفتحة الظاهرة، لأنه ممنوع من الصرف."
+            }
+          ]
+        },
+        {
+          "id": "ch3-l3-irab6",
+          "lessonId": "ch3-l3",
+          "level": 4,
+          "sentenceArabic": "صَلَّيْتُ فِي الْمَسَاجِدِ",
+          "translation": "I prayed in the mosques.",
+          "tokens": [
+            {
+              "word": "صَلَّيْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْمَسَاجِدِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه جمع تكسير دخلت عليه الألف واللام",
+              "fullIrab": "الْمَسَاجِدِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه جمع تكسير دخلت عليه الألف واللام."
             }
           ]
         }
@@ -899,6 +1088,16 @@
       "matnArabic": "الْمُعْرَبَاتُ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ. فَالَّذِي يُعْرَبُ بِالْحَرَكَاتِ أَرْبَعَةُ أَنْوَاعٍ: الِاسْمُ الْمُفْرَدُ، وَجَمْعُ التَّكْسِيرِ، وَجَمْعُ الْمُؤَنَّثِ السَّالِمُ، وَالْفِعْلُ الْمُضَارِعُ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ. وَكُلُّهَا تُرْفَعُ بِالضَّمَّةِ، وَتُنْصَبُ بِالْفَتْحَةِ، وَتُخْفَضُ بِالْكَسْرَةِ، وَتُجْزَمُ بِالسُّكُونِ. وَخَرَجَ عَنْ ذَلِكَ ثَلَاثَةُ أَشْيَاءَ: جَمْعُ الْمُؤَنَّثِ السَّالِمُ يُنْصَبُ بِالْكَسْرَةِ، وَالِاسْمُ الَّذِي لَا يَنْصَرِفُ يُخْفَضُ بِالْفَتْحَةِ، وَالْفِعْلُ الْمُضَارِعُ الْمُعْتَلُّ الْآخِرِ يُجْزَمُ بِحَذْفِ آخِرِهِ.",
       "translation": "Inflected words are of two kinds: a kind inflected with vowels and a kind inflected with letters. Those inflected with vowels are four types: the singular noun, the broken plural, the sound feminine plural, and the present-tense verb with nothing attached to its end. All of them take rafʿ with ḍammah, naṣb with fatḥah, khafḍ with kasrah and jazm with sukūn. Three things depart from that: the sound feminine plural takes naṣb with kasrah, the noun that does not fully decline takes khafḍ with fatḥah, and the present-tense verb with a weak ending takes jazm by dropping its last letter.",
       "explanation": "This section reorganises everything from the last four lessons. Instead of asking \"where does the ḍammah appear?\", it asks \"how does this kind of word behave?\". Four kinds of word follow the simple pattern: ḍammah, fatḥah, kasrah, sukūn. You then only need to remember three exceptions. If you can recite those three, you can predict the ending of any word inflected with vowels.",
+      "goingDeeper": [
+        {
+          "title": "Three groups of present-tense verb",
+          "body": "Verbs with nothing attached (أَكْتُبُ، نَكْتُبُ، يَكْتُبُ، تَكْتُبُ) change their vowel: ḍammah, fatḥah, sukūn. The five verbs keep or drop their nūn. The third group, with the nūn of women (يَكْتُبْنَ، تَكْتُبْنَ), never changes at all."
+        },
+        {
+          "title": "When the last letter is weak",
+          "body": "A verb ending in alif, wāw or yāʾ drops that letter in jazm: يَدْعُو becomes لَمْ يَدْعُ."
+        }
+      ],
       "keyTerms": [
         {
           "id": "ch3-l5-kt1",
@@ -977,6 +1176,19 @@
           ],
           "correctAnswer": "الفتحة",
           "hint": "أحمد does not fully decline."
+        },
+        {
+          "id": "ch3-l5-rq4",
+          "lessonId": "ch3-l5",
+          "type": "mcq",
+          "questionEnglish": "What happens to يَكْتُبْنَ after لَمْ?",
+          "options": [
+            "It loses its nūn",
+            "It takes sukūn on the nūn",
+            "Nothing changes"
+          ],
+          "correctAnswer": "Nothing changes",
+          "hint": "This nūn stands for the women. It is not a sign of iʿrāb."
         }
       ],
       "memorisationSections": [

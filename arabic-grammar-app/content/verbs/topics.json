@@ -1,0 +1,405 @@
+[
+  {
+    "id": "verb-time",
+    "titleArabic": "الْمَاضِي وَالْمُضَارِعُ وَالْأَمْرُ",
+    "titleEnglish": "Past, Present and Command",
+    "explanation": [
+      "Arabic divides verbs by when the action happens, measured from the moment you speak. The past (ماضٍ) happened before you spoke. The present (مضارع) happens while you speak or after it, so one form covers both present and future.",
+      "The command (أمر) also concerns the future, but the action is meant to happen because you spoke. It is made from the present, and it is only used with \"you\"."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "كَتَبَ",
+        "translation": "He wrote."
+      },
+      {
+        "arabicSentence": "يَكْتُبُ",
+        "translation": "He writes, he is writing, he will write."
+      },
+      {
+        "arabicSentence": "اُكْتُبْ",
+        "translation": "Write!"
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-time-rq1",
+        "lessonId": "verb-time",
+        "type": "free",
+        "questionEnglish": "What times does the Arabic present tense (المضارع) cover?",
+        "correctAnswer": "The present and the future.",
+        "hint": "One form does the work of two English tenses."
+      },
+      {
+        "id": "verb-time-rq2",
+        "lessonId": "verb-time",
+        "type": "mcq",
+        "questionEnglish": "From which form is the command made?",
+        "options": [
+          "الماضي",
+          "المضارع",
+          "المصدر"
+        ],
+        "correctAnswer": "المضارع",
+        "hint": "It keeps the same middle vowel."
+      }
+    ]
+  },
+  {
+    "id": "verb-root",
+    "titleArabic": "الْجَذْرُ وَالْوَزْنُ",
+    "titleEnglish": "Root and Pattern",
+    "explanation": [
+      "Almost every Arabic verb is built on three root letters. The root carries the basic meaning, and the vowels and added letters around it (the pattern) say who, when and how. From كَتَبَ, \"he wrote\", changing only the vowels gives كُتِبَ, \"it was written\".",
+      "To talk about patterns, grammarians use the letters ف ع ل. The first root letter is called the fāʾ, the second the ʿayn, and the third the lām. So كَتَبَ is on the pattern فَعَلَ, and its ʿayn is the tāʾ.",
+      "Verbs are always named by the form for \"he\" in the past, because it shows the three root letters with nothing added. This section uses regular verbs only: no alif, wāw or yāʾ in the root, and no repeated letter."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "كَتَبَ ← فَعَلَ",
+        "translation": "ك is the fāʾ, ت is the ʿayn, ب is the lām."
+      },
+      {
+        "arabicSentence": "يَكْتُبُ ← يَفْعُلُ",
+        "translation": "The same root in the present."
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-root-rq1",
+        "lessonId": "verb-root",
+        "type": "free",
+        "questionEnglish": "Which letter is the ʿayn of the verb نَصَرَ?",
+        "correctAnswer": "The ṣād (ص), its second root letter.",
+        "hint": "Fāʾ, ʿayn, lām: first, second, third."
+      },
+      {
+        "id": "verb-root-rq2",
+        "lessonId": "verb-root",
+        "type": "free",
+        "questionEnglish": "Why is a verb named by its past form for \"he\"?",
+        "correctAnswer": "It shows the three root letters with nothing added.",
+        "hint": "Compare نَصَرَ with يَنْصُرُونَ."
+      }
+    ]
+  },
+  {
+    "id": "verb-patterns",
+    "titleArabic": "أَبْوَابُ الْفِعْلِ الثُّلَاثِيِّ",
+    "titleEnglish": "The Six Vowel Patterns",
+    "explanation": [
+      "In a basic three-letter verb, only one thing cannot be guessed: the vowel on the ʿayn. It can be fatḥah, kasrah or ḍammah in the past, and again in the present. That would make nine combinations, but Arabic uses six.",
+      "The patterns are named by those two vowels, past first: فَتْحُ ضَمٍّ means fatḥah in the past and ḍammah in the present. Students traditionally learn them in this line: فَتْحُ ضَمٍّ، فَتْحُ كَسْرٍ، فَتْحَتَانِ، كَسْرُ فَتْحٍ، ضَمُّ ضَمٍّ، كَسْرَتَانِ.",
+      "Once you know the pattern of a verb, every form in its table keeps the same ʿayn vowel. This is why you learn a verb as a pair: نَصَرَ يَنْصُرُ."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "نَصَرَ يَنْصُرُ",
+        "translation": "fatḥah, ḍammah"
+      },
+      {
+        "arabicSentence": "ضَرَبَ يَضْرِبُ",
+        "translation": "fatḥah, kasrah"
+      },
+      {
+        "arabicSentence": "فَتَحَ يَفْتَحُ",
+        "translation": "fatḥah, fatḥah"
+      },
+      {
+        "arabicSentence": "عَلِمَ يَعْلَمُ",
+        "translation": "kasrah, fatḥah"
+      },
+      {
+        "arabicSentence": "حَسُنَ يَحْسُنُ",
+        "translation": "ḍammah, ḍammah"
+      },
+      {
+        "arabicSentence": "حَسِبَ يَحْسِبُ",
+        "translation": "kasrah, kasrah"
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-patterns-rq1",
+        "lessonId": "verb-patterns",
+        "type": "free",
+        "questionEnglish": "Recite the names of the six patterns in order.",
+        "correctAnswer": "فتح ضم، فتح كسر، فتحتان، كسر فتح، ضم ضم، كسرتان",
+        "hint": "Three begin with fatḥah."
+      },
+      {
+        "id": "verb-patterns-rq2",
+        "lessonId": "verb-patterns",
+        "type": "mcq",
+        "questionEnglish": "Which pattern is عَلِمَ يَعْلَمُ?",
+        "options": [
+          "فتح كسر",
+          "كسر فتح",
+          "كسرتان"
+        ],
+        "correctAnswer": "كسر فتح",
+        "hint": "Name the vowel of the past first."
+      },
+      {
+        "id": "verb-patterns-rq3",
+        "lessonId": "verb-patterns",
+        "type": "free",
+        "questionEnglish": "Which letter of the verb carries the vowel that you cannot guess?",
+        "correctAnswer": "The ʿayn, the middle root letter.",
+        "hint": "ف ع ل"
+      }
+    ],
+    "practise": {
+      "mode": "pattern"
+    }
+  },
+  {
+    "id": "verb-past",
+    "titleArabic": "تَصْرِيفُ الْمَاضِي",
+    "titleEnglish": "The Past Table",
+    "explanation": [
+      "To conjugate a verb is to say it for every person: I, we, you, he, she, they. In the past, only the end changes. The table has eighteen places: three persons, each in the singular, dual and plural, each for masculine and feminine.",
+      "Some places share the same word. Say them anyway, so that you always know who you mean. This table begins with the speaker, then the person spoken to, then the person spoken about. Some teachers start from \"he\" instead, and that is fine too.",
+      "These endings are the pronouns you met in the chapter of the doer: the تُ in كَتَبْتُ is the doer."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "كَتَبْتُ",
+        "translation": "I wrote."
+      },
+      {
+        "arabicSentence": "كَتَبْتُمْ",
+        "translation": "You (m. pl.) wrote."
+      },
+      {
+        "arabicSentence": "كَتَبُوا",
+        "translation": "They (m.) wrote."
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-past-rq1",
+        "lessonId": "verb-past",
+        "type": "free",
+        "questionEnglish": "What are the three persons called in Arabic?",
+        "correctAnswer": "المتكلم (the speaker), المخاطب (the one spoken to), الغائب (the one absent).",
+        "hint": "I, you, he."
+      },
+      {
+        "id": "verb-past-rq2",
+        "lessonId": "verb-past",
+        "type": "mcq",
+        "questionEnglish": "In the past tense, where do the changes for each person appear?",
+        "options": [
+          "At the beginning",
+          "In the middle",
+          "At the end"
+        ],
+        "correctAnswer": "At the end",
+        "hint": "Compare كتبتُ and كتبتَ."
+      }
+    ],
+    "practise": {
+      "tense": "past"
+    }
+  },
+  {
+    "id": "verb-present",
+    "titleArabic": "تَصْرِيفُ الْمُضَارِعِ",
+    "titleEnglish": "The Present Table",
+    "explanation": [
+      "The present always begins with one of four letters, gathered in أَنَيْتُ: hamzah for \"I\", nūn for \"we\", yāʾ for \"he\", and tāʾ for \"you\" and \"she\". Some forms also add an ending: ـَانِ for two, ـُونَ for men, ـِينَ for \"you\" (f.), and ـْنَ for women.",
+      "تَكْتُبُ can mean \"you write\" or \"she writes\", and تَكْتُبَانِ can mean \"you two\" or \"they two\" (f.). The sentence tells you which."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "أَكْتُبُ",
+        "translation": "I write."
+      },
+      {
+        "arabicSentence": "تَكْتُبِينَ",
+        "translation": "You (f.) write."
+      },
+      {
+        "arabicSentence": "يَكْتُبْنَ",
+        "translation": "They (f.) write."
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-present-rq1",
+        "lessonId": "verb-present",
+        "type": "free",
+        "questionEnglish": "Which four letters can begin a present-tense verb?",
+        "correctAnswer": "The hamzah, nūn, yāʾ and tāʾ, gathered in أنيت.",
+        "hint": "You learned the word that gathers them in the matn."
+      },
+      {
+        "id": "verb-present-rq2",
+        "lessonId": "verb-present",
+        "type": "mcq",
+        "questionEnglish": "Which two meanings can تَكْتُبُ have?",
+        "options": [
+          "\"You (m.) write\" or \"she writes\"",
+          "\"I write\" or \"you write\"",
+          "\"He writes\" or \"she writes\""
+        ],
+        "correctAnswer": "\"You (m.) write\" or \"she writes\"",
+        "hint": "The tāʾ is shared."
+      }
+    ],
+    "practise": {
+      "tense": "present"
+    }
+  },
+  {
+    "id": "verb-moods",
+    "titleArabic": "الْمُضَارِعُ مَنْصُوبًا وَمَجْزُومًا",
+    "titleEnglish": "The Present after لن and لم",
+    "explanation": [
+      "This is where the verb tables meet the matn. After a nāṣib or a jāzim, the forms fall into three groups. Forms with nothing attached change their last vowel: يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ. The five verbs drop their nūn in both: لَنْ يَكْتُبُوا، لَمْ يَكْتُبُوا.",
+      "The two forms with the nūn of women never change: لَمْ يَكْتُبْنَ. That nūn is a pronoun, not a sign of iʿrāb."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "لَنْ يَكْتُبَ",
+        "translation": "He will not write."
+      },
+      {
+        "arabicSentence": "لَمْ يَكْتُبُوا",
+        "translation": "They (m.) did not write."
+      },
+      {
+        "arabicSentence": "لَمْ يَكْتُبْنَ",
+        "translation": "They (f.) did not write."
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-moods-rq1",
+        "lessonId": "verb-moods",
+        "type": "free",
+        "questionEnglish": "What are the three groups of present-tense forms, and how does each change?",
+        "correctAnswer": "Nothing attached: the last vowel changes. The five verbs: the nūn is dropped. The nūn of women: nothing changes.",
+        "hint": "A vowel, a letter, and nothing."
+      },
+      {
+        "id": "verb-moods-rq2",
+        "lessonId": "verb-moods",
+        "type": "mcq",
+        "questionEnglish": "Which is correct?",
+        "options": [
+          "لَمْ يَكْتُبُونَ",
+          "لَمْ يَكْتُبُوا",
+          "لَمْ يَكْتُبْ هُمْ"
+        ],
+        "correctAnswer": "لَمْ يَكْتُبُوا",
+        "hint": "It is one of the five verbs."
+      }
+    ],
+    "practise": {
+      "tense": "jussive"
+    }
+  },
+  {
+    "id": "verb-dictionary",
+    "titleArabic": "الْمُعْجَمُ",
+    "titleEnglish": "Finding a Verb in the Dictionary",
+    "explanation": [
+      "Arabic dictionaries are arranged by root, so to find مَدْرَسَة you look under د ر س. In Hans Wehr, the verb is then written in English letters. That shows the vowel of the ʿayn in the past: kataba has \"a\" in the middle.",
+      "Right after it comes a single letter, a, i or u. That is the vowel of the ʿayn in the present. So \"kataba u\" means كَتَبَ يَكْتُبُ. Together they give you the pattern.",
+      "After that you will find the verbal noun (maṣdar) in brackets, then the meanings. A semicolon separates different senses. Roman numerals mark the derived forms, which come later in your studies."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "ضرب: daraba i",
+        "translation": "ضَرَبَ يَضْرِبُ"
+      },
+      {
+        "arabicSentence": "علم: ʿalima a",
+        "translation": "عَلِمَ يَعْلَمُ"
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-dictionary-rq1",
+        "lessonId": "verb-dictionary",
+        "type": "free",
+        "questionEnglish": "In Hans Wehr, what does the single letter after the verb tell you?",
+        "correctAnswer": "The vowel of the ʿayn in the present tense.",
+        "hint": "You already know the past vowel from the spelling."
+      },
+      {
+        "id": "verb-dictionary-rq2",
+        "lessonId": "verb-dictionary",
+        "type": "mcq",
+        "questionEnglish": "A dictionary has \"jalasa i\" for جلس. What is the present?",
+        "options": [
+          "يَجْلُسُ",
+          "يَجْلِسُ",
+          "يَجْلَسُ"
+        ],
+        "correctAnswer": "يَجْلِسُ",
+        "hint": "a is fatḥah, i is kasrah, u is ḍammah."
+      }
+    ]
+  },
+  {
+    "id": "verb-command",
+    "titleArabic": "صِيَاغَةُ الْأَمْرِ",
+    "titleEnglish": "Forming the Command",
+    "explanation": [
+      "Start from the present form for \"you\": تَكْتُبُ. First cut the ending, as in jazm: تَكْتُبْ. Then remove the tāʾ at the front: كْتُبْ. Now the word begins with a sukūn, which cannot be pronounced, so a hamzah is added: اُكْتُبْ.",
+      "The added hamzah is hamzat al-waṣl. If the ʿayn has ḍammah in the present, the hamzah takes ḍammah: اُكْتُبْ. If the ʿayn has fatḥah or kasrah, the hamzah takes kasrah: اِسْمَعْ، اِجْلِسْ. It never takes fatḥah here.",
+      "Hamzat al-waṣl is only a help for starting the word. When another word comes before it, it is not pronounced: وَاكْتُبْ. Hamzat al-qaṭʿ, as in سَأَلَ or بَدَأَ, is a real letter. It can be anywhere in the word and is always pronounced."
+    ],
+    "examples": [
+      {
+        "arabicSentence": "اُكْتُبْ",
+        "translation": "Write! (ʿayn with ḍammah)"
+      },
+      {
+        "arabicSentence": "اِسْمَعْ",
+        "translation": "Listen! (ʿayn with fatḥah)"
+      },
+      {
+        "arabicSentence": "اِجْلِسْ",
+        "translation": "Sit! (ʿayn with kasrah)"
+      }
+    ],
+    "recallQuestions": [
+      {
+        "id": "verb-command-rq1",
+        "lessonId": "verb-command",
+        "type": "free",
+        "questionEnglish": "What are the steps for making a command from تَسْمَعُ?",
+        "correctAnswer": "Cut the ending: تَسْمَعْ. Remove the tāʾ: سْمَعْ. Add hamzat al-waṣl: اِسْمَعْ.",
+        "hint": "The end, then the front, then make it pronounceable."
+      },
+      {
+        "id": "verb-command-rq2",
+        "lessonId": "verb-command",
+        "type": "mcq",
+        "questionEnglish": "When does the added hamzah take ḍammah?",
+        "options": [
+          "When the ʿayn has ḍammah in the present",
+          "When the ʿayn has kasrah in the present",
+          "Always"
+        ],
+        "correctAnswer": "When the ʿayn has ḍammah in the present",
+        "hint": "Compare اُكْتُبْ with اِجْلِسْ."
+      },
+      {
+        "id": "verb-command-rq3",
+        "lessonId": "verb-command",
+        "type": "free",
+        "questionEnglish": "What is the difference between hamzat al-waṣl and hamzat al-qaṭʿ?",
+        "correctAnswer": "Hamzat al-waṣl only helps to begin a word and is dropped when joined to the word before; hamzat al-qaṭʿ is always pronounced and can be anywhere in the word.",
+        "hint": "One connects, the other cuts."
+      }
+    ],
+    "practise": {
+      "mode": "command"
+    }
+  }
+]

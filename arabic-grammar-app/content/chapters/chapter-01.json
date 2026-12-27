@@ -14,6 +14,20 @@
       "matnArabic": "الْكَلَامُ: هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ. وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى.",
       "translation": "Speech is the composed utterance that conveys a complete meaning, by convention. Its parts are three: noun, verb, and particle that comes for a meaning.",
       "explanation": "Ibn Ājurrūm opens the matn by defining the very subject of the book: kalām, i.e. meaningful Arabic speech. Four conditions are packed into the definition. It must be an 'utterance' (لفظ) - actual sound, not merely an idea. It must be 'composed' (مركّب) - made of at least two words. It must be 'meaningful' (مفيد) - the listener can stop at it and it makes complete sense on its own, unlike 'in the house' alone. And it must be 'by convention' (بالوضع) - Arabic words, not random noises or a foreign language a listener does not know. Every word in Arabic falls into exactly one of three categories: اسم (a word denoting a person, place, thing or idea, with no notion of time), فعل (a word denoting an action tied to a time), and حرف (a particle that only has meaning when linked to a noun or verb, such as 'in', 'from', or 'and').",
+      "goingDeeper": [
+        {
+          "title": "When one word is enough",
+          "body": "Kalām needs at least two words, but they can be understood instead of spoken. If someone asks \"Who is in the masjid?\" and you answer مُحَمَّدٌ, that is kalām, because the rest of the sentence is understood. Said out of nowhere, the same word leaves the listener waiting, and it is not kalām. A command such as اِجْلِسْ also counts, because \"you\" is hidden inside it."
+        },
+        {
+          "title": "How to test for a complete meaning",
+          "body": "\"Go to\" has two words but leaves you asking \"where?\", so it is not مُفِيد. \"Go to the shop\" leaves nothing to ask. The test is whether you could put a full stop after it."
+        },
+        {
+          "title": "Spoken, not written",
+          "body": "For grammarians, لَفْظ means sound from the mouth. Writing, gestures and thoughts can carry meaning, but they are not kalām in this technical sense."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-kalam",
@@ -116,6 +130,27 @@
           "questionEnglish": "Why must kalām be 'مركّب' (composed)?",
           "correctAnswer": "Because a single isolated word, on its own, is not called kalām in the technical sense - it must be composed of at least two words.",
           "hint": "Think of saying \"the weather\" and then going silent."
+        },
+        {
+          "id": "ch1-l1-rq4",
+          "lessonId": "ch1-l1",
+          "type": "mcq",
+          "questionEnglish": "Which of these is kalām?",
+          "options": [
+            "إِنْ جَاءَ زَيْدٌ",
+            "جَاءَ زَيْدٌ",
+            "فِي الْبَيْتِ"
+          ],
+          "correctAnswer": "جَاءَ زَيْدٌ",
+          "hint": "Which one could end with a full stop?"
+        },
+        {
+          "id": "ch1-l1-rq5",
+          "lessonId": "ch1-l1",
+          "type": "free",
+          "questionEnglish": "Someone asks \"Who is in the masjid?\" and you answer \"Muḥammad\". Why does one word count as kalām here?",
+          "correctAnswer": "The rest of the sentence is understood from the question, so the meaning is complete.",
+          "hint": "Think about what is left unsaid."
         }
       ],
       "memorisationSections": [
@@ -206,6 +241,20 @@
       "matnArabic": "فَالِاسْمُ يُعْرَفُ: بِالْخَفْضِ، وَالتَّنْوِينِ، وَدُخُولِ الْأَلِفِ وَاللَّامِ، وَحُرُوفِ الْخَفْضِ، وَهِيَ: مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءُ، وَالْكَافُ، وَاللَّامُ، وَحُرُوفِ الْقَسَمِ وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ.",
       "translation": "The noun is recognised by khafḍ, by tanwīn, by accepting alif-lām, and by the particles of khafḍ, which are: min, ilā, ʿan, ʿalā, fī, rubba, bāʾ, kāf and lām, and the particles of oath, which are: wāw, bāʾ and tāʾ.",
       "explanation": "Rather than defining the noun by its meaning alone, Ibn Ājurrūm gives four practical tests any student can apply to a word to check whether it is an ism. If a word can take khafḍ (a kasrah-type genitive ending, e.g. after a preposition), can take tanwīn (the two-sound ending -un/-an/-in), can have الـ prefixed to it, or can follow one of the genitive-causing particles listed, then it is a noun. Verbs and particles cannot take any of these. This is one of the most-quoted lines of the whole matn, because it turns 'what is a noun?' from an abstract question into a simple, repeatable test.",
+      "goingDeeper": [
+        {
+          "title": "Al- and tanwīn never meet",
+          "body": "كِتَابٌ is \"a book\" and الْكِتَابُ is \"the book\". A noun can have one or the other, never both."
+        },
+        {
+          "title": "Tāʾ marbūṭah",
+          "body": "The closed tāʾ (ة) appears only at the end of nouns, so a word that has it is a noun. When you stop on it, you pronounce it as hāʾ. When you continue, you pronounce it as tāʾ."
+        },
+        {
+          "title": "The three oath particles",
+          "body": "The wāw and the bāʾ can be used with different words. The tāʾ is used with the name of Allah: تَاللَّهِ."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-khafd",
@@ -294,6 +343,32 @@
           "questionEnglish": "Why can 'من' (min) never itself be a noun, no matter how it is used?",
           "correctAnswer": "Because it is one of the fixed particles of khafḍ - it never takes tanwīn, khafḍ, or al-, and it never has meaning except attached to a following noun.",
           "hint": "Try adding الـ or tanwīn to it."
+        },
+        {
+          "id": "ch1-l2-rq4",
+          "lessonId": "ch1-l2",
+          "type": "mcq",
+          "questionEnglish": "Which of these cannot be right?",
+          "options": [
+            "كِتَابٌ",
+            "الْكِتَابُ",
+            "الْكِتَابٌ"
+          ],
+          "correctAnswer": "الْكِتَابٌ",
+          "hint": "Two of the signs never appear together."
+        },
+        {
+          "id": "ch1-l2-rq5",
+          "lessonId": "ch1-l2",
+          "type": "mcq",
+          "questionEnglish": "Which oath particle is used with the name of Allah and not with other words?",
+          "options": [
+            "الواو",
+            "الباء",
+            "التاء"
+          ],
+          "correctAnswer": "التاء",
+          "hint": "You hear it in تالله."
         }
       ],
       "memorisationSections": [
@@ -400,13 +475,27 @@
       "matnArabic": "وَالْفِعْلُ يُعْرَفُ بِقَدْ، وَالسِّينِ، وَسَوْفَ، وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ.",
       "translation": "The verb is recognised by qad, the sīn, sawfa, and the silent tāʾ of femininity.",
       "explanation": "Just as the noun had four tests, the verb has four tests of its own - though in practice they apply mainly to identifying the past and present tense. قَدْ can precede a past or present verb (قد قامَ، قد يقومُ). السين and سوف only precede present-tense verbs and give them a future sense (سيقوم، سوف يقوم). The 'silent tāʾ of the feminine' (تاء التأنيث الساكنة) attaches to the end of a past-tense verb to show the doer is feminine (قامَتْ - 'she stood'). No noun or particle can ever accept any of these four markers, which is what makes them reliable tests.",
+      "goingDeeper": [
+        {
+          "title": "What \"time\" means",
+          "body": "A verb is tied to time as measured from the moment of speaking. جَلَسْتُ happened before I spoke. أَجْلِسُ happens while I speak or after it. اِجْلِسْ asks for something that has not happened yet."
+        },
+        {
+          "title": "The meanings of قد",
+          "body": "Before a past verb, قد gives emphasis: قَدْ أَفْلَحَ الْمُؤْمِنُونَ (al-Muʾminūn 23:1). Before a present verb it can mean \"sometimes\" or \"perhaps\", or it can give emphasis: قَدْ نَرَى تَقَلُّبَ وَجْهِكَ (al-Baqarah 2:144). The context decides."
+        },
+        {
+          "title": "Two kinds of tāʾ",
+          "body": "The closed tāʾ (ة) always belongs to a noun. The open tāʾ (ت) can be the sign of a verb, as in قَامَتْ, but it can also be part of a noun, as in بَيْت."
+        }
+      ],
       "keyTerms": [
         {
           "id": "kt-qad",
           "arabic": "قَدْ",
           "transliteration": "qad",
           "english": "Qad",
-          "definition": "A particle placed before a verb; with the past tense it means 'certainly/already', with the present it means 'sometimes/perhaps'."
+          "definition": "A particle placed before a verb. With the past tense it gives emphasis (\"certainly\", \"already\"). With the present it can mean \"sometimes\" or \"perhaps\", or give emphasis."
         },
         {
           "id": "kt-sawfa",
@@ -469,6 +558,27 @@
           ],
           "correctAnswer": "Present only",
           "hint": "Both sīn and sawfa give a future meaning."
+        },
+        {
+          "id": "ch1-l3-rq3",
+          "lessonId": "ch1-l3",
+          "type": "free",
+          "questionEnglish": "What does قد add in قَدْ أَفْلَحَ الْمُؤْمِنُونَ?",
+          "correctAnswer": "Emphasis: the believers have certainly succeeded.",
+          "hint": "It comes before a past-tense verb."
+        },
+        {
+          "id": "ch1-l3-rq4",
+          "lessonId": "ch1-l3",
+          "type": "mcq",
+          "questionEnglish": "Which of these must be a noun?",
+          "options": [
+            "رَحْمَة",
+            "ذَهَبَتْ",
+            "يَكْتُبُ"
+          ],
+          "correctAnswer": "رَحْمَة",
+          "hint": "Look at the last letter."
         }
       ],
       "memorisationSections": [

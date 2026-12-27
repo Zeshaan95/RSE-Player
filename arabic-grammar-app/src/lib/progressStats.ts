@@ -32,6 +32,7 @@ export function summarise(progress: UserProgress, items: ReviewItem[]) {
     passagesMemorised: memorised,
     passagesTotal: allSections.length,
     conceptsMastered,
+    tablesKnown: items.filter((i) => /^table:.*:(past|present|command)$/.test(i.refId) && (i.status === 'review' || i.status === 'mastered')).length,
     difficult: items.filter(isDifficult),
     forgotten: items.filter((i) => i.status === 'needs_review'),
     totalMinutes: Math.floor(Object.values(progress.studyMinutesByDate).reduce((a, b) => a + b, 0)),

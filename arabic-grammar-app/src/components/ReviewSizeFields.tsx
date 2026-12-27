@@ -4,6 +4,7 @@ const BUCKETS: [keyof ReviewSessionSizes, string][] = [
   ['memorisation', 'Matn passages'],
   ['grammar', 'Grammar questions'],
   ['irab', 'Iʿrāb questions'],
+  ['verbs', 'Verbs'],
 ]
 
 export function ReviewSizeFields({ due }: { due?: Record<keyof ReviewSessionSizes, number> }) {

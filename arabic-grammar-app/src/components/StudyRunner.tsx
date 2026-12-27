@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { StudyCard } from './StudyCard'
+import { TableCard } from './TableCard'
 import { useGrade } from '@/hooks/useGrade'
 import type { StudyCardData } from '@/lib/cards'
 
@@ -24,13 +25,14 @@ export function StudyRunner({ cards, readFirst, onAnswer, done }: Props) {
   const current = queue[index]
   if (!current) return done({ asked: cards.length, correct: correctFirst })
 
+  const Card = current.card.kind === 'recite' ? TableCard : StudyCard
   return (
     <div className="flex flex-col gap-3">
       <span className="text-xs text-soft tabular-nums">
         {index + 1} of {queue.length}
         {current.tries > 1 && ' · another try'}
       </span>
-      <StudyCard
+      <Card
         key={index}
         card={current.card}
         readFirst={readFirst}

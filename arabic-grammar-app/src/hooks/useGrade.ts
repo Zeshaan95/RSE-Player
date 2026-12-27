@@ -13,7 +13,7 @@ export function useGrade() {
     (card: StudyCardData, rating: ConfidenceRating, userAnswer?: string) => {
       const last = useReviewStore.getState().items[itemId(card)]?.lastReviewedAt
       const correct = rating !== 'again'
-      rate(card, rating, userAnswer)
+      if (!card.practiceOnly) rate(card, rating, userAnswer)
       recordAnswer({
         correct,
         irabLevel: card.irabLevel,
