@@ -1,92 +1,71 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { ArabicText, ArabicInline } from '@/components/ArabicText'
+import { useDeferredValue, useMemo } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { PageHeader } from '@/components/ui'
 import { searchContent } from '@/lib/content'
+import { useUserContentStore } from '@/store/userContentStore'
+
+interface Result {
+  id: string
+  to: string
+  title: string
+  note?: string
+}
+
+const MAX_SHOWN = 12
+
+function Results({ title, results }: { title: string; results: Result[] }) {
+  if (results.length === 0) return null
+  return (
+    <section className="card">
+      <h2 className="pb-2 font-medium">
+        {title} <span className="font-normal text-soft">({results.length})</span>
+      </h2>
+      <ul>
+        {results.slice(0, MAX_SHOWN).map((r) => (
+          <li key={r.id} className="border-t border-line">
+            <Link to={r.to} className="block py-2.5 hover:text-accent">
+              <span dir="auto" className="arabic line-clamp-2 text-lg">
+                {r.title}
+              </span>
+              {r.note && <span className="line-clamp-2 text-sm text-soft">{r.note}</span>}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {results.length > MAX_SHOWN && <p className="text-xs text-soft">Showing the first {MAX_SHOWN}. Add a word to narrow it down.</p>}
+    </section>
+  )
+}
 
 export function SearchPage() {
-  const [query, setQuery] = useState('')
-  const results = searchContent(query)
-  const hasResults = results.lessons.length + results.examples.length + results.keyTerms.length > 0
+  const [params, setParams] = useSearchParams()
+  const query = params.get('q') ?? ''
+  const deferred = useDeferredValue(query)
+  const userExamples = useUserContentStore((s) => s.userExamples)
+  const r = useMemo(() => searchContent(deferred, userExamples), [deferred, userExamples])
+  const found = Object.values(r).some((list) => list.length > 0)
 
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Search</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Search Arabic or English terms, grammar concepts, matn passages, and examples across the whole
-          curriculum.
-        </p>
-      </div>
-
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Search">Search in Arabic or English. Vowel marks and hamzas make no difference.</PageHeader>
       <input
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        placeholder="e.g. فاعل, or 'nominative'..."
-        dir="auto"
-        className="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 text-lg focus:border-[var(--color-accent)] focus:outline-none"
+        type="search"
+        aria-label="Search"
         autoFocus
+        dir="auto"
+        value={query}
+        onChange={(e) => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })}
+        placeholder="فاعل, nominative, kana…"
+        className="field text-lg"
       />
-
-      {query.trim() && !hasResults && (
-        <p className="text-sm text-[var(--color-ink-soft)]">No results for "{query}".</p>
-      )}
-
-      {results.keyTerms.length > 0 && (
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Key terms</h2>
-          <ul className="flex flex-col divide-y divide-[var(--color-border)]">
-            {results.keyTerms.map(({ term, lesson }) => (
-              <li key={term.id} className="py-2">
-                <Link to={`/lesson/${lesson.id}`} className="flex flex-col gap-0.5 hover:underline">
-                  <span className="font-arabic text-lg">{term.arabic}</span>
-                  <span className="text-sm text-[var(--color-ink-soft)]">
-                    {term.english} — {term.definition}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Card>
-      )}
-
-      {results.lessons.length > 0 && (
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Lessons</h2>
-          <ul className="flex flex-col divide-y divide-[var(--color-border)]">
-            {results.lessons.map((lesson) => (
-              <li key={lesson.id} className="py-2">
-                <Link to={`/lesson/${lesson.id}`} className="flex flex-col gap-0.5 hover:underline">
-                  <span className="font-arabic text-lg">{lesson.titleArabic}</span>
-                  <span className="text-sm text-[var(--color-ink-soft)]">{lesson.titleEnglish}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Card>
-      )}
-
-      {results.examples.length > 0 && (
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Examples</h2>
-          <ul className="flex flex-col divide-y divide-[var(--color-border)]">
-            {results.examples.map((ex) => (
-              <li key={ex.id} className="py-2">
-                <Link to={`/examples?lesson=${ex.lessonId}`} className="flex flex-col gap-0.5 hover:underline">
-                  <ArabicText size="base">{ex.arabicSentence}</ArabicText>
-                  <span className="text-sm text-[var(--color-ink-soft)]">{ex.translation}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Card>
-      )}
-
-      {!query.trim() && (
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Try searching for a term like <ArabicInline>فاعل</ArabicInline> or "nominative".
-        </p>
-      )}
+      {query.trim() && !found && <p className="text-sm text-soft">Nothing found for “{query}”.</p>}
+      <Results title="Key terms" results={r.keyTerms.map(({ term, lesson }) => ({ id: term.id, to: `/lesson/${lesson.id}`, title: term.arabic, note: `${term.english}. ${term.definition}` }))} />
+      <Results title="Chapters" results={r.chapters.map((c) => ({ id: c.id, to: `/lesson/${c.lessons[0].id}`, title: c.titleArabic, note: c.titleEnglish }))} />
+      <Results title="Lessons" results={r.lessons.map((l) => ({ id: l.id, to: `/lesson/${l.id}`, title: l.titleArabic, note: l.titleEnglish }))} />
+      <Results title="Matn" results={r.sections.map((s) => ({ id: s.id, to: `/lesson/${s.lessonId}`, title: s.arabicText, note: s.translation }))} />
+      <Results title="Examples" results={r.examples.map((e) => ({ id: e.id, to: `/examples?lesson=${e.lessonId}`, title: e.arabicSentence, note: e.translation }))} />
+      <Results title="Practice questions" results={r.questions.map((q) => ({ id: q.id, to: `/lesson/${q.lessonId}/recall`, title: q.questionEnglish }))} />
+      <Results title="Iʿrāb sentences" results={r.exercises.map((e) => ({ id: e.id, to: `/lesson/${e.lessonId}`, title: e.sentenceArabic, note: e.translation }))} />
     </div>
   )
 }

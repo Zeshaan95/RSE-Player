@@ -1,0 +1,189 @@
+{
+  "id": "atf",
+  "number": 11,
+  "titleArabic": "بَابُ الْعَطْفِ",
+  "titleEnglish": "Joining (al-ʿAṭf)",
+  "description": "The second follower: words joined by one of the ten particles.",
+  "lessons": [
+    {
+      "id": "atf-l1",
+      "chapterId": "atf",
+      "order": 1,
+      "titleArabic": "حروف العطف",
+      "titleEnglish": "The Ten Joining Particles",
+      "matnArabic": "وَحُرُوفُ الْعَطْفِ عَشَرَةٌ، وَهِيَ: الْوَاوُ، وَالْفَاءُ، وَثُمَّ، وَأَوْ، وَأَمْ، وَإِمَّا، وَبَلْ، وَلَا، وَلَكِنْ، وَحَتَّى فِي بَعْضِ الْمَوَاضِعِ. فَإِنْ عَطَفْتَ بِهَا عَلَى مَرْفُوعٍ رَفَعْتَ، أَوْ عَلَى مَنْصُوبٍ نَصَبْتَ، أَوْ عَلَى مَخْفُوضٍ خَفَضْتَ، أَوْ عَلَى مَجْزُومٍ جَزَمْتَ، تَقُولُ: \"قَامَ زَيْدٌ وَعَمْرٌو، وَرَأَيْتُ زَيْدًا وَعَمْرًا، وَمَرَرْتُ بِزَيْدٍ وَعَمْرٍو، وَزَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ\".",
+      "translation": "The joining particles are ten: wāw, fāʾ, thumma, aw, am, immā, bal, lā, lākin, and ḥattā in some places. If you join with them to a marfūʿ word, you give rafʿ; to a manṣūb word, naṣb; to a makhfūḍ word, khafḍ; to a majzūm word, jazm. You say: \"Zayd and ʿAmr stood\", \"I saw Zayd and ʿAmr\", \"I passed by Zayd and ʿAmr\", and \"Zayd neither stood nor sat\".",
+      "explanation": "A word after a joining particle takes the same iʿrāb as the word before it. The particles differ in meaning, not in effect. الواو simply joins, الفاء means \"and right after\", and ثم means \"and later\". أو and إما give a choice, أم belongs in questions, بل turns away from what was said, and لا and لكن separate the two. Verbs can be joined too, which is why this chapter mentions jazm. For حتى the matn says \"in some places\", because حتى can also be a preposition or a nāṣib.",
+      "keyTerms": [
+        {
+          "id": "atf-l1-kt1",
+          "arabic": "حَرْفُ الْعَطْفِ",
+          "transliteration": "ḥarf al-ʿaṭf",
+          "english": "Joining particle",
+          "definition": "A particle that joins a word to one before it, in the same iʿrāb."
+        },
+        {
+          "id": "atf-l1-kt2",
+          "arabic": "الْمَعْطُوفُ",
+          "transliteration": "al-maʿṭūf",
+          "english": "The joined word",
+          "definition": "The word that comes after the joining particle."
+        }
+      ],
+      "examples": [
+        {
+          "id": "atf-l1-ex1",
+          "lessonId": "atf-l1",
+          "arabicSentence": "جَاءَ زَيْدٌ ثُمَّ خَالِدٌ",
+          "translation": "Zayd came, then Khālid.",
+          "irabAnswer": "خَالِدٌ: معطوف مرفوع وعلامة رفعه الضمة الظاهرة، لأنه تابع لمرفوع.",
+          "difficulty": 1
+        },
+        {
+          "id": "atf-l1-ex2",
+          "lessonId": "atf-l1",
+          "arabicSentence": "اشْتَرَيْتُ قَلَمًا وَكِتَابًا",
+          "translation": "I bought a pen and a book.",
+          "irabAnswer": "كِتَابًا: معطوف منصوب وعلامة نصبه الفتحة الظاهرة، لأنه تابع لمنصوب.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "atf-l1-rq1",
+          "lessonId": "atf-l1",
+          "type": "free",
+          "questionEnglish": "List the ten joining particles.",
+          "questionArabic": "ما حروف العطف؟",
+          "correctAnswer": "الواو، والفاء، وثم، وأو، وأم، وإما، وبل، ولا، ولكن، وحتى في بعض المواضع",
+          "hint": "Three for \"and\", three for \"or\", and four more."
+        },
+        {
+          "id": "atf-l1-rq2",
+          "lessonId": "atf-l1",
+          "type": "free",
+          "questionEnglish": "What iʿrāb does a joined word take?",
+          "correctAnswer": "The same as the word it is joined to.",
+          "hint": "It is one of the followers."
+        },
+        {
+          "id": "atf-l1-rq3",
+          "lessonId": "atf-l1",
+          "type": "mcq",
+          "questionEnglish": "Which particle means \"then, after some time\"?",
+          "options": [
+            "الفاء",
+            "ثم",
+            "الواو"
+          ],
+          "correctAnswer": "ثم",
+          "hint": "الفاء is for what follows at once."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "atf-l1-mem1",
+          "lessonId": "atf-l1",
+          "order": 1,
+          "arabicText": "وَحُرُوفُ الْعَطْفِ عَشَرَةٌ، وَهِيَ: الْوَاوُ، وَالْفَاءُ، وَثُمَّ، وَأَوْ، وَأَمْ، وَإِمَّا، وَبَلْ، وَلَا، وَلَكِنْ، وَحَتَّى فِي بَعْضِ الْمَوَاضِعِ.",
+          "translation": "The joining particles are ten: wāw, fāʾ, thumma, aw, am, immā, bal, lā, lākin, and ḥattā in some places."
+        },
+        {
+          "id": "atf-l1-mem2",
+          "lessonId": "atf-l1",
+          "order": 2,
+          "arabicText": "فَإِنْ عَطَفْتَ بِهَا عَلَى مَرْفُوعٍ رَفَعْتَ، أَوْ عَلَى مَنْصُوبٍ نَصَبْتَ، أَوْ عَلَى مَخْفُوضٍ خَفَضْتَ، أَوْ عَلَى مَجْزُومٍ جَزَمْتَ،",
+          "translation": "If you join with them to a marfūʿ word, you give rafʿ; to a manṣūb word, naṣb; to a makhfūḍ word, khafḍ; to a majzūm word, jazm."
+        },
+        {
+          "id": "atf-l1-mem3",
+          "lessonId": "atf-l1",
+          "order": 3,
+          "arabicText": "تَقُولُ: \"قَامَ زَيْدٌ وَعَمْرٌو، وَرَأَيْتُ زَيْدًا وَعَمْرًا، وَمَرَرْتُ بِزَيْدٍ وَعَمْرٍو، وَزَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ\".",
+          "translation": "You say: \"Zayd and ʿAmr stood\", \"I saw Zayd and ʿAmr\", \"I passed by Zayd and ʿAmr\", and \"Zayd neither stood nor sat\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "atf-l1-irab1",
+          "lessonId": "atf-l1",
+          "level": 3,
+          "sentenceArabic": "حَضَرَ زَيْدٌ وَخَالِدٌ",
+          "translation": "Zayd and Khālid attended.",
+          "tokens": [
+            {
+              "word": "حَضَرَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "وَ",
+              "wordType": "حرف",
+              "role": "حرف عطف"
+            },
+            {
+              "word": "خَالِدٌ",
+              "wordType": "اسم",
+              "role": "معطوف",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "خَالِدٌ: معطوف مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "atf-l1-irab2",
+          "lessonId": "atf-l1",
+          "level": 4,
+          "sentenceArabic": "سَلَّمْتُ عَلَى أَبِيكَ وَأَخِيكَ",
+          "translation": "I greeted your father and your brother.",
+          "tokens": [
+            {
+              "word": "سَلَّمْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "عَلَى",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "أَبِيكَ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الياء",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَبِيكَ: اسم مجرور وعلامة جره الياء، لأنه من الأسماء الخمسة."
+            },
+            {
+              "word": "وَ",
+              "wordType": "حرف",
+              "role": "حرف عطف"
+            },
+            {
+              "word": "أَخِيكَ",
+              "wordType": "اسم",
+              "role": "معطوف",
+              "grammaticalCase": "مجرور",
+              "sign": "الياء",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَخِيكَ: معطوف مجرور وعلامة جره الياء، لأنه من الأسماء الخمسة."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,31 +1,18 @@
 import { useBookmarksStore } from '@/store/bookmarksStore'
-import type { ReviewItemType } from '@/types'
+import type { BookmarkType } from '@/types'
 
-export function BookmarkButton({
-  itemType,
-  refId,
-  lessonId,
-}: {
-  itemType: ReviewItemType | 'example'
-  refId: string
-  lessonId: string
-}) {
-  const isBookmarked = useBookmarksStore((s) => s.isBookmarked(itemType, refId))
+export function BookmarkButton({ itemType, refId, lessonId }: { itemType: BookmarkType; refId: string; lessonId: string }) {
+  const marked = useBookmarksStore((s) => s.bookmarks.some((b) => b.itemType === itemType && b.refId === refId))
   const toggle = useBookmarksStore((s) => s.toggle)
-
   return (
     <button
       type="button"
       onClick={() => toggle(itemType, refId, lessonId)}
-      aria-pressed={isBookmarked}
-      title={isBookmarked ? 'Remove from difficult topics' : 'Mark as a difficult topic'}
-      className={`rounded-md border px-2 py-1 text-xs font-medium transition-colors ${
-        isBookmarked
-          ? 'border-amber-500 bg-amber-100 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300'
-          : 'border-[var(--color-border)] text-[var(--color-ink-soft)] hover:border-amber-400'
-      }`}
+      aria-pressed={marked}
+      title={marked ? 'Remove from difficult topics' : 'Mark as difficult, so it is reviewed first'}
+      className={`shrink-0 rounded-md border px-2.5 py-1.5 text-xs font-medium ${marked ? 'border-accent bg-tint text-accent' : 'border-line text-soft hover:border-accent'}`}
     >
-      {isBookmarked ? '★ Bookmarked' : '☆ Bookmark'}
+      {marked ? '★ Difficult' : '☆ Mark difficult'}
     </button>
   )
 }

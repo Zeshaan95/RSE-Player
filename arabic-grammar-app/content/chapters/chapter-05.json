@@ -1,62 +1,150 @@
 {
-  "id": "ch5",
+  "id": "marfuat",
   "number": 5,
-  "titleArabic": "بَابُ الْفَاعِلِ",
-  "titleEnglish": "The Chapter of al-Fāʿil (The Subject)",
-  "description": "The first of the marfūʿ (nominative) noun categories: the fāʿil, the doer of the verb's action.",
+  "titleArabic": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ",
+  "titleEnglish": "The Nouns That Take Rafʿ",
+  "description": "A map of the seven positions in which a noun is marfūʿ. The next chapters take them one by one.",
   "lessons": [
     {
-      "id": "ch5-l1",
-      "chapterId": "ch5",
+      "id": "marfuat-l1",
+      "chapterId": "marfuat",
       "order": 1,
-      "titleArabic": "تعريف الفاعل وأقسامه",
-      "titleEnglish": "The Definition of al-Fāʿil and Its Two Kinds",
-      "matnArabic": "الْفَاعِلُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ، وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ وَمُضْمَرٌ.",
-      "translation": "The fāʿil is the noun in the nominative case that is mentioned [in a sentence] after its verb [comes before it]. It is of two kinds: apparent (ẓāhir) and hidden/pronominal (muḍmar).",
-      "explanation": "This opens the long section of al-Ājurrūmiyyah dealing one by one with every category of marfūʿ noun (مرفوعات الأسماء) - the fāʿil is the first and most fundamental. Three things are packed into the definition: it must be an ism (never a verb or particle), it must be marfūʿ, and the normal Arabic sentence order places the verb first and the fāʿil after it (unlike English, where the subject usually comes first). A فاعل ظاهر is an explicit noun like زيد in قامَ زيدٌ; a فاعل مضمر is a hidden pronoun folded into the verb itself, as in قُمْتُ ('I stood'), where the doer 'I' is not a separate word but the تُ attached to the verb.",
+      "titleArabic": "المرفوعات السبعة",
+      "titleEnglish": "The Seven Marfūʿ Nouns",
+      "matnArabic": "الْمَرْفُوعَاتُ سَبْعَةٌ، وَهِيَ: الْفَاعِلُ، وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالْمُبْتَدَأُ وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+      "translation": "The marfūʿ nouns are seven: the doer, the object whose doer is not named, the mubtadaʾ and its khabar, the noun of kāna and its sisters, the khabar of inna and its sisters, and the follower of a marfūʿ word, which is four things: the adjective, the joined word, the emphasis and the substitute.",
+      "explanation": "This short passage is the plan for the next part of the book. A noun is marfūʿ only when it stands in one of these seven positions, so when you see a marfūʿ noun, one of these names must fit it. The seventh position is a group: four kinds of \"follower\" that copy the iʿrāb of the word before them. The same four followers will appear again among the manṣūb and makhfūḍ nouns.",
       "keyTerms": [
-        { "id": "kt-fail", "arabic": "الْفَاعِلُ", "transliteration": "al-fāʿil", "english": "The subject / doer", "definition": "The marfūʿ noun that performs the action of the verb preceding it." },
-        { "id": "kt-dhahir", "arabic": "ظَاهِرٌ", "transliteration": "ẓāhir", "english": "Apparent", "definition": "An explicit, separately-written noun functioning as the fāʿil." },
-        { "id": "kt-mudmar", "arabic": "مُضْمَرٌ", "transliteration": "muḍmar", "english": "Hidden / pronominal", "definition": "A pronoun attached to or embedded within the verb itself, functioning as the fāʿil." }
+        {
+          "id": "marfuat-l1-kt1",
+          "arabic": "الْمَرْفُوعَاتُ",
+          "transliteration": "al-marfūʿāt",
+          "english": "The marfūʿ nouns",
+          "definition": "The positions in which a noun takes rafʿ."
+        },
+        {
+          "id": "marfuat-l1-kt2",
+          "arabic": "التَّابِعُ",
+          "transliteration": "al-tābiʿ",
+          "english": "Follower",
+          "definition": "A word that takes the same iʿrāb as the word before it."
+        }
       ],
       "examples": [
-        { "id": "ch5-l1-ex1", "lessonId": "ch5-l1", "arabicSentence": "قَامَ زَيْدٌ", "translation": "Zayd stood.", "componentBreakdown": [{ "word": "قَامَ", "role": "فعل ماضٍ" }, { "word": "زَيْدٌ", "role": "فاعل ظاهر", "grammaticalCase": "مرفوع", "sign": "الضمة" }], "irabAnswer": "زَيْدٌ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة على آخره.", "difficulty": 1 },
-        { "id": "ch5-l1-ex2", "lessonId": "ch5-l1", "arabicSentence": "قُمْتُ", "translation": "I stood (the fāʿil here is the hidden pronoun تُ, 'I', fused into the verb).", "irabAnswer": "التاء: ضمير متصل مبني في محل رفع فاعل.", "difficulty": 3 },
-        { "id": "ch5-l1-ex3", "lessonId": "ch5-l1", "arabicSentence": "قَامَتْ هِنْدٌ", "translation": "Hind stood.", "irabAnswer": "هِنْدٌ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة، والتاءُ في «قامتْ» علامة تأنيثٍ ساكنة لا محل لها من الإعراب.", "difficulty": 2 }
+        {
+          "id": "marfuat-l1-ex1",
+          "lessonId": "marfuat-l1",
+          "arabicSentence": "قَامَ زَيْدٌ",
+          "translation": "Zayd stood. (the doer)",
+          "irabAnswer": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "marfuat-l1-ex2",
+          "lessonId": "marfuat-l1",
+          "arabicSentence": "زَيْدٌ قَائِمٌ",
+          "translation": "Zayd is standing. (mubtadaʾ and khabar)",
+          "irabAnswer": "زَيْدٌ: مبتدأ مرفوع. قَائِمٌ: خبر مرفوع.",
+          "difficulty": 1
+        }
       ],
       "recallQuestions": [
-        { "id": "ch5-l1-rq1", "lessonId": "ch5-l1", "type": "free", "questionEnglish": "What is the definition of الفاعل?", "correctAnswer": "الاسم المرفوع المذكور قبله فعله (the noun in the nominative case, mentioned with its verb coming before it)." },
-        { "id": "ch5-l1-rq2", "lessonId": "ch5-l1", "type": "free", "questionEnglish": "What are the two kinds of fāʿil, and how do they differ?", "correctAnswer": "ظاهر (apparent) - an explicit separate noun; ومضمر (hidden) - a pronoun embedded in or attached to the verb itself." },
-        { "id": "ch5-l1-rq3", "lessonId": "ch5-l1", "type": "mcq", "questionEnglish": "In the sentence «قامَ زيدٌ», what is the grammatical role of زيدٌ?", "options": ["مبتدأ", "فاعل", "مفعول به", "خبر"], "correctAnswer": "فاعل" },
-        { "id": "ch5-l1-rq4", "lessonId": "ch5-l1", "type": "free", "questionEnglish": "In Arabic word order, does the fāʿil normally come before or after its verb?", "correctAnswer": "After - the verb is normally mentioned first, then the fāʿil." }
+        {
+          "id": "marfuat-l1-rq1",
+          "lessonId": "marfuat-l1",
+          "type": "free",
+          "questionEnglish": "Name the seven marfūʿ nouns.",
+          "questionArabic": "ما المرفوعات؟",
+          "correctAnswer": "الفاعل، والمفعول الذي لم يسم فاعله، والمبتدأ، وخبره، واسم كان وأخواتها، وخبر إن وأخواتها، والتابع للمرفوع",
+          "hint": "Two go with a verb, two make a nominal sentence, two come from كان and إن, and one follows."
+        },
+        {
+          "id": "marfuat-l1-rq2",
+          "lessonId": "marfuat-l1",
+          "type": "free",
+          "questionEnglish": "What are the four followers (التوابع)?",
+          "correctAnswer": "النعت، والعطف، والتوكيد، والبدل",
+          "hint": "Describing, joining, emphasising, replacing."
+        },
+        {
+          "id": "marfuat-l1-rq3",
+          "lessonId": "marfuat-l1",
+          "type": "mcq",
+          "questionEnglish": "Which of these is NOT one of the marfūʿ nouns?",
+          "options": [
+            "خبر إن",
+            "اسم كان",
+            "اسم إن"
+          ],
+          "correctAnswer": "اسم إن",
+          "hint": "إن does something to the noun right after it."
+        }
       ],
       "memorisationSections": [
-        { "id": "ch5-l1-mem1", "lessonId": "ch5-l1", "order": 1, "arabicText": "الْفَاعِلُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ، وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ وَمُضْمَرٌ.", "translation": "The fāʿil is the noun in the nominative that is mentioned after its verb. It is of two kinds: apparent and hidden." }
+        {
+          "id": "marfuat-l1-mem1",
+          "lessonId": "marfuat-l1",
+          "order": 1,
+          "arabicText": "الْمَرْفُوعَاتُ سَبْعَةٌ، وَهِيَ: الْفَاعِلُ، وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالْمُبْتَدَأُ وَخَبَرُهُ،",
+          "translation": "The marfūʿ nouns are seven: the doer, the object whose doer is not named, the mubtadaʾ and its khabar,"
+        },
+        {
+          "id": "marfuat-l1-mem2",
+          "lessonId": "marfuat-l1",
+          "order": 2,
+          "arabicText": "وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+          "translation": "the noun of kāna and its sisters, the khabar of inna and its sisters, and the follower of a marfūʿ word, which is four things: the adjective, the joined word, the emphasis and the substitute."
+        }
       ],
       "irabExercises": [
         {
-          "id": "ch5-l1-irab1",
-          "lessonId": "ch5-l1",
-          "level": 4,
-          "sentenceArabic": "جَاءَ زَيْدٌ",
-          "translation": "Zayd came.",
+          "id": "marfuat-l1-irab1",
+          "lessonId": "marfuat-l1",
+          "level": 3,
+          "sentenceArabic": "الْبَيْتُ كَبِيرٌ",
+          "translation": "The house is big.",
           "tokens": [
-            { "word": "جَاءَ", "wordType": "فعل", "role": "فعل ماضٍ مبني على الفتح" },
-            { "word": "زَيْدٌ", "wordType": "اسم", "role": "فاعل", "grammaticalCase": "مرفوع", "sign": "الضمة الظاهرة", "reason": "لأنه اسم مفرد", "fullIrab": "زَيْدٌ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة على آخره." }
+            {
+              "word": "الْبَيْتُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْبَيْتُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "كَبِيرٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كَبِيرٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
           ]
         },
         {
-          "id": "ch5-l1-irab2",
-          "lessonId": "ch5-l1",
-          "level": 5,
-          "sentenceArabic": "يَجْتَهِدُ الطَّالِبَاتُ فِي دُرُوسِهِنَّ",
-          "translation": "The [female] students work hard at their lessons.",
+          "id": "marfuat-l1-irab2",
+          "lessonId": "marfuat-l1",
+          "level": 3,
+          "sentenceArabic": "نَامَ الطِّفْلُ",
+          "translation": "The child slept.",
           "tokens": [
-            { "word": "يَجْتَهِدُ", "wordType": "فعل", "role": "فعل مضارع", "grammaticalCase": "مرفوع", "sign": "الضمة", "reason": "لأنه لم يتصل بآخره شيء ولم يسبقه ناصب أو جازم" },
-            { "word": "الطَّالِبَاتُ", "wordType": "اسم", "role": "فاعل", "grammaticalCase": "مرفوع", "sign": "الضمة الظاهرة", "reason": "لأنه جمع مؤنث سالم", "fullIrab": "الطَّالِبَاتُ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة لأنه جمعُ مؤنثٍ سالمٍ." },
-            { "word": "فِي", "wordType": "حرف", "role": "حرف جر" },
-            { "word": "دُرُوسِ", "wordType": "اسم", "role": "اسم مجرور", "grammaticalCase": "مجرور", "sign": "الكسرة", "reason": "لأنه جمع تكسير منصرف" },
-            { "word": "هِنَّ", "wordType": "اسم", "role": "ضمير متصل مضاف إليه" }
+            {
+              "word": "نَامَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الطِّفْلُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الطِّفْلُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
           ]
         }
       ]

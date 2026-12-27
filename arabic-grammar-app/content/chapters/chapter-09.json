@@ -1,0 +1,551 @@
+{
+  "id": "awamil",
+  "number": 9,
+  "titleArabic": "بَابُ الْعَوَامِلِ الدَّاخِلَةِ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ",
+  "titleEnglish": "What Enters upon the Mubtadaʾ and Khabar",
+  "description": "Kāna, inna and ẓanantu with their sisters, and how each group changes the nominal sentence.",
+  "lessons": [
+    {
+      "id": "awamil-l1",
+      "chapterId": "awamil",
+      "order": 1,
+      "titleArabic": "كان وأخواتها",
+      "titleEnglish": "Kāna and Its Sisters",
+      "matnArabic": "وَهِيَ ثَلَاثَةُ أَشْيَاءَ: كَانَ وَأَخَوَاتُهَا، وَإِنَّ وَأَخَوَاتُهَا، وَظَنَنْتُ وَأَخَوَاتُهَا. فَأَمَّا كَانَ وَأَخَوَاتُهَا، فَإِنَّهَا تَرْفَعُ الِاسْمَ، وَتَنْصِبُ الْخَبَرَ، وَهِيَ: كَانَ، وَأَمْسَى، وَأَصْبَحَ، وَأَضْحَى، وَظَلَّ، وَبَاتَ، وَصَارَ، وَلَيْسَ، وَمَا زَالَ، وَمَا انْفَكَّ، وَمَا فَتِئَ، وَمَا بَرِحَ، وَمَا دَامَ، وَمَا تَصَرَّفَ مِنْهَا نَحْوُ: كَانَ، وَيَكُونُ، وَكُنْ، وَأَصْبَحَ وَيُصْبِحُ، وَأَصْبِحْ، تَقُولُ: \"كَانَ زَيْدٌ قَائِمًا، وَلَيْسَ عَمْرٌو شَاخِصًا\" وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "They are three things: kāna and its sisters, inna and its sisters, and ẓanantu and its sisters. Kāna and its sisters give rafʿ to the noun and naṣb to the khabar. They are: kāna, amsā, aṣbaḥa, aḍḥā, ẓalla, bāta, ṣāra, laysa, mā zāla, mā infakka, mā fatiʾa, mā bariḥa and mā dāma, and whatever is formed from them, such as: kāna, yakūnu, kun; aṣbaḥa, yuṣbiḥu, aṣbiḥ. You say: \"Zayd was standing\" and \"ʿAmr is not leaving\", and what resembles that.",
+      "explanation": "These verbs enter upon a nominal sentence and change its second half. زيدٌ قائمٌ becomes كان زيدٌ قائمًا. The mubtadaʾ stays marfūʿ and is now called \"the noun of kāna\", while the khabar becomes manṣūb and is called \"the khabar of kāna\". There are thirteen. Several name a time of day (evening, morning, forenoon, day, night), صار means \"became\", ليس negates, and the five with ما express something that continues.",
+      "keyTerms": [
+        {
+          "id": "awamil-l1-kt1",
+          "arabic": "اسْمُ كَانَ",
+          "transliteration": "ism kāna",
+          "english": "The noun of kāna",
+          "definition": "The old mubtadaʾ, which stays marfūʿ."
+        },
+        {
+          "id": "awamil-l1-kt2",
+          "arabic": "خَبَرُ كَانَ",
+          "transliteration": "khabar kāna",
+          "english": "The khabar of kāna",
+          "definition": "The old khabar, which becomes manṣūb."
+        },
+        {
+          "id": "awamil-l1-kt3",
+          "arabic": "شَاخِصٌ",
+          "transliteration": "shākhiṣ",
+          "english": "Leaving, setting out",
+          "definition": "The word used in the example of the matn."
+        }
+      ],
+      "examples": [
+        {
+          "id": "awamil-l1-ex1",
+          "lessonId": "awamil-l1",
+          "arabicSentence": "كَانَ الْجَوُّ بَارِدًا",
+          "translation": "The weather was cold.",
+          "irabAnswer": "الْجَوُّ: اسم كان مرفوع وعلامة رفعه الضمة الظاهرة. بَارِدًا: خبر كان منصوب وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "awamil-l1-ex2",
+          "lessonId": "awamil-l1",
+          "arabicSentence": "أَصْبَحَ الْمُسَافِرُونَ مُتْعَبِينَ",
+          "translation": "The travellers became tired.",
+          "irabAnswer": "الْمُسَافِرُونَ: اسم أصبح مرفوع وعلامة رفعه الواو. مُتْعَبِينَ: خبر أصبح منصوب وعلامة نصبه الياء.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "awamil-l1-rq1",
+          "lessonId": "awamil-l1",
+          "type": "free",
+          "questionEnglish": "What do kāna and its sisters do to the mubtadaʾ and the khabar?",
+          "questionArabic": "ما عمل كان وأخواتها؟",
+          "correctAnswer": "They give rafʿ to the noun and naṣb to the khabar.",
+          "hint": "Only the second half changes."
+        },
+        {
+          "id": "awamil-l1-rq2",
+          "lessonId": "awamil-l1",
+          "type": "free",
+          "questionEnglish": "List the thirteen: kāna and its sisters.",
+          "correctAnswer": "كان، وأمسى، وأصبح، وأضحى، وظل، وبات، وصار، وليس، وما زال، وما انفك، وما فتئ، وما برح، وما دام",
+          "hint": "Being, five times of day, becoming, not being, and five with ما."
+        },
+        {
+          "id": "awamil-l1-rq3",
+          "lessonId": "awamil-l1",
+          "type": "mcq",
+          "questionEnglish": "Which is correct?",
+          "options": [
+            "كان زيدًا قائمٌ",
+            "كان زيدٌ قائمًا",
+            "كان زيدٌ قائمٌ"
+          ],
+          "correctAnswer": "كان زيدٌ قائمًا",
+          "hint": "The noun keeps its rafʿ."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "awamil-l1-mem1",
+          "lessonId": "awamil-l1",
+          "order": 1,
+          "arabicText": "وَهِيَ ثَلَاثَةُ أَشْيَاءَ: كَانَ وَأَخَوَاتُهَا، وَإِنَّ وَأَخَوَاتُهَا، وَظَنَنْتُ وَأَخَوَاتُهَا.",
+          "translation": "They are three things: kāna and its sisters, inna and its sisters, and ẓanantu and its sisters."
+        },
+        {
+          "id": "awamil-l1-mem2",
+          "lessonId": "awamil-l1",
+          "order": 2,
+          "arabicText": "فَأَمَّا كَانَ وَأَخَوَاتُهَا، فَإِنَّهَا تَرْفَعُ الِاسْمَ، وَتَنْصِبُ الْخَبَرَ، وَهِيَ: كَانَ، وَأَمْسَى، وَأَصْبَحَ، وَأَضْحَى، وَظَلَّ، وَبَاتَ، وَصَارَ، وَلَيْسَ، وَمَا زَالَ، وَمَا انْفَكَّ، وَمَا فَتِئَ، وَمَا بَرِحَ، وَمَا دَامَ،",
+          "translation": "Kāna and its sisters give rafʿ to the noun and naṣb to the khabar. They are: kāna, amsā, aṣbaḥa, aḍḥā, ẓalla, bāta, ṣāra, laysa, mā zāla, mā infakka, mā fatiʾa, mā bariḥa and mā dāma,"
+        },
+        {
+          "id": "awamil-l1-mem3",
+          "lessonId": "awamil-l1",
+          "order": 3,
+          "arabicText": "وَمَا تَصَرَّفَ مِنْهَا نَحْوُ: كَانَ، وَيَكُونُ، وَكُنْ، وَأَصْبَحَ وَيُصْبِحُ، وَأَصْبِحْ، تَقُولُ: \"كَانَ زَيْدٌ قَائِمًا، وَلَيْسَ عَمْرٌو شَاخِصًا\" وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "and whatever is formed from them, such as: kāna, yakūnu, kun; aṣbaḥa, yuṣbiḥu, aṣbiḥ. You say: \"Zayd was standing\" and \"ʿAmr is not leaving\", and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "awamil-l1-irab1",
+          "lessonId": "awamil-l1",
+          "level": 3,
+          "sentenceArabic": "كَانَ زَيْدٌ مُجْتَهِدًا",
+          "translation": "Zayd was hard-working.",
+          "tokens": [
+            {
+              "word": "كَانَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "اسم كان",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: اسم كان مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "مُجْتَهِدًا",
+              "wordType": "اسم",
+              "role": "خبر كان",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "مُجْتَهِدًا: خبر كان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "awamil-l1-irab2",
+          "lessonId": "awamil-l1",
+          "level": 4,
+          "sentenceArabic": "لَيْسَ الْمُؤْمِنُونَ كَاذِبِينَ",
+          "translation": "The believers are not liars.",
+          "tokens": [
+            {
+              "word": "لَيْسَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْمُؤْمِنُونَ",
+              "wordType": "اسم",
+              "role": "اسم كان",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُؤْمِنُونَ: اسم ليس مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "كَاذِبِينَ",
+              "wordType": "اسم",
+              "role": "خبر كان",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "كَاذِبِينَ: خبر ليس منصوب وعلامة نصبه الياء، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awamil-l2",
+      "chapterId": "awamil",
+      "order": 2,
+      "titleArabic": "إن وأخواتها",
+      "titleEnglish": "Inna and Its Sisters",
+      "matnArabic": "وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ، وَهِيَ: إِنَّ، وَأَنَّ، وَلَكِنَّ، وَكَأَنَّ، وَلَيْتَ، وَلَعَلَّ، تَقُولُ: إِنَّ زَيْدًا قَائِمٌ، وَلَيْتَ عَمْرًا شَاخِصٌ، وَمَا أَشْبَهَ ذَلِكَ، وَمَعْنَى إِنَّ وَأَنَّ لِلتَّوْكِيدِ، وَلَكِنَّ لِلِاسْتِدْرَاكِ، وَكَأَنَّ لِلتَّشْبِيهِ، وَلَيْتَ لِلتَّمَنِّي، وَلَعَلَّ لِلتَّرَجِّي وَالتَّوَقُّعِ.",
+      "translation": "Inna and its sisters give naṣb to the noun and rafʿ to the khabar. They are: inna, anna, lākinna, kaʾanna, layta and laʿalla. You say: \"Indeed Zayd is standing\" and \"If only ʿAmr were leaving\", and what resembles that. Inna and anna are for emphasis, lākinna for correction, kaʾanna for likeness, layta for wishing, and laʿalla for hope and expectation.",
+      "explanation": "Inna and its sisters do the exact opposite of kāna. The noun becomes manṣūb and the khabar stays marfūʿ. Unlike kāna, they are particles, not verbs. The matn also gives each one its meaning. ليت is for wishing for something far off or impossible, while لعل is for something you hope for or expect. لكن corrects an impression left by what came before.",
+      "keyTerms": [
+        {
+          "id": "awamil-l2-kt1",
+          "arabic": "اسْمُ إِنَّ",
+          "transliteration": "ism inna",
+          "english": "The noun of inna",
+          "definition": "The old mubtadaʾ, which becomes manṣūb."
+        },
+        {
+          "id": "awamil-l2-kt2",
+          "arabic": "خَبَرُ إِنَّ",
+          "transliteration": "khabar inna",
+          "english": "The khabar of inna",
+          "definition": "The old khabar, which stays marfūʿ."
+        },
+        {
+          "id": "awamil-l2-kt3",
+          "arabic": "الِاسْتِدْرَاكُ",
+          "transliteration": "al-istidrāk",
+          "english": "Correction",
+          "definition": "Following a statement with \"but\" to remove a wrong impression."
+        }
+      ],
+      "examples": [
+        {
+          "id": "awamil-l2-ex1",
+          "lessonId": "awamil-l2",
+          "arabicSentence": "إِنَّ الْعِلْمَ نُورٌ",
+          "translation": "Indeed, knowledge is light.",
+          "irabAnswer": "الْعِلْمَ: اسم إن منصوب وعلامة نصبه الفتحة الظاهرة. نُورٌ: خبر إن مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "awamil-l2-ex2",
+          "lessonId": "awamil-l2",
+          "arabicSentence": "لَعَلَّ الطَّالِبَيْنِ نَاجِحَانِ",
+          "translation": "Perhaps the two students have passed.",
+          "irabAnswer": "الطَّالِبَيْنِ: اسم لعل منصوب وعلامة نصبه الياء. نَاجِحَانِ: خبر لعل مرفوع وعلامة رفعه الألف.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "awamil-l2-rq1",
+          "lessonId": "awamil-l2",
+          "type": "free",
+          "questionEnglish": "What do inna and its sisters do to the mubtadaʾ and the khabar?",
+          "questionArabic": "ما عمل إن وأخواتها؟",
+          "correctAnswer": "They give naṣb to the noun and rafʿ to the khabar.",
+          "hint": "It is the reverse of kāna."
+        },
+        {
+          "id": "awamil-l2-rq2",
+          "lessonId": "awamil-l2",
+          "type": "free",
+          "questionEnglish": "List inna and its sisters with the meaning of each.",
+          "correctAnswer": "إن وأن للتوكيد، ولكن للاستدراك، وكأن للتشبيه، وليت للتمني، ولعل للترجي والتوقع",
+          "hint": "Emphasis, correction, likeness, wishing, hoping."
+        },
+        {
+          "id": "awamil-l2-rq3",
+          "lessonId": "awamil-l2",
+          "type": "mcq",
+          "questionEnglish": "Which one is used for likeness (التشبيه)?",
+          "options": [
+            "لكن",
+            "كأن",
+            "ليت"
+          ],
+          "correctAnswer": "كأن",
+          "hint": "It contains the kāf of comparison."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "awamil-l2-mem1",
+          "lessonId": "awamil-l2",
+          "order": 1,
+          "arabicText": "وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ، وَهِيَ: إِنَّ، وَأَنَّ، وَلَكِنَّ، وَكَأَنَّ، وَلَيْتَ، وَلَعَلَّ، تَقُولُ: إِنَّ زَيْدًا قَائِمٌ، وَلَيْتَ عَمْرًا شَاخِصٌ، وَمَا أَشْبَهَ ذَلِكَ،",
+          "translation": "Inna and its sisters give naṣb to the noun and rafʿ to the khabar. They are: inna, anna, lākinna, kaʾanna, layta and laʿalla. You say: \"Indeed Zayd is standing\" and \"If only ʿAmr were leaving\", and what resembles that."
+        },
+        {
+          "id": "awamil-l2-mem2",
+          "lessonId": "awamil-l2",
+          "order": 2,
+          "arabicText": "وَمَعْنَى إِنَّ وَأَنَّ لِلتَّوْكِيدِ، وَلَكِنَّ لِلِاسْتِدْرَاكِ، وَكَأَنَّ لِلتَّشْبِيهِ، وَلَيْتَ لِلتَّمَنِّي، وَلَعَلَّ لِلتَّرَجِّي وَالتَّوَقُّعِ.",
+          "translation": "Inna and anna are for emphasis, lākinna for correction, kaʾanna for likeness, layta for wishing, and laʿalla for hope and expectation."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "awamil-l2-irab1",
+          "lessonId": "awamil-l2",
+          "level": 3,
+          "sentenceArabic": "إِنَّ الصَّبْرَ جَمِيلٌ",
+          "translation": "Indeed, patience is beautiful.",
+          "tokens": [
+            {
+              "word": "إِنَّ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "الصَّبْرَ",
+              "wordType": "اسم",
+              "role": "اسم إن",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الصَّبْرَ: اسم إن منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "جَمِيلٌ",
+              "wordType": "اسم",
+              "role": "خبر إن",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "جَمِيلٌ: خبر إن مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "awamil-l2-irab2",
+          "lessonId": "awamil-l2",
+          "level": 4,
+          "sentenceArabic": "إِنَّ أَبَاكَ كَرِيمٌ",
+          "translation": "Indeed, your father is generous.",
+          "tokens": [
+            {
+              "word": "إِنَّ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "أَبَاكَ",
+              "wordType": "اسم",
+              "role": "اسم إن",
+              "grammaticalCase": "منصوب",
+              "sign": "الألف",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَبَاكَ: اسم إن منصوب وعلامة نصبه الألف، لأنه من الأسماء الخمسة."
+            },
+            {
+              "word": "كَرِيمٌ",
+              "wordType": "اسم",
+              "role": "خبر إن",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كَرِيمٌ: خبر إن مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "awamil-l2-irab3",
+          "lessonId": "awamil-l2",
+          "level": 5,
+          "sentenceArabic": "إِنَّ الْمُسْلِمِينَ صَائِمُونَ فِي رَمَضَانَ",
+          "translation": "Indeed, the Muslims are fasting in Ramaḍān.",
+          "tokens": [
+            {
+              "word": "إِنَّ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "الْمُسْلِمِينَ",
+              "wordType": "اسم",
+              "role": "اسم إن",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُسْلِمِينَ: اسم إن منصوب وعلامة نصبه الياء، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "صَائِمُونَ",
+              "wordType": "اسم",
+              "role": "خبر إن",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "صَائِمُونَ: خبر إن مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "رَمَضَانَ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الفتحة",
+              "reason": "لأنه ممنوع من الصرف",
+              "fullIrab": "رَمَضَانَ: اسم مجرور وعلامة جره الفتحة الظاهرة، لأنه ممنوع من الصرف."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awamil-l3",
+      "chapterId": "awamil",
+      "order": 3,
+      "titleArabic": "ظننت وأخواتها",
+      "titleEnglish": "Ẓanantu and Its Sisters",
+      "matnArabic": "وَأَمَّا ظَنَنْتُ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الْمُبْتَدَأَ وَالْخَبَرَ عَلَى أَنَّهُمَا مَفْعُولَانِ لَهَا، وَهِيَ: ظَنَنْتُ، وَحَسِبْتُ، وَخِلْتُ، وَزَعَمْتُ، وَرَأَيْتُ، وَعَلِمْتُ، وَوَجَدْتُ، وَاتَّخَذْتُ، وَجَعَلْتُ، وَسَمِعْتُ؛ تَقُولُ: ظَنَنْتُ زَيْدًا قَائِمًا، وَرَأَيْتُ عَمْرًا شَاخِصًا، وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "Ẓanantu and its sisters give naṣb to both the mubtadaʾ and the khabar, as two objects of theirs. They are: I thought, I supposed, I imagined, I claimed, I saw, I knew, I found, I took, I made and I heard. You say: \"I thought Zayd to be standing\" and \"I saw ʿAmr leaving\", and what resembles that.",
+      "explanation": "The third group changes both halves. ظننتُ already has its doer, the tāʾ, so the mubtadaʾ and khabar become its first and second objects. Most of these verbs are about what happens in the mind: thinking, supposing, knowing. When رأيت means simply \"I saw with my eyes\" it takes one object, but when it means \"I considered\" it takes two. You can now compare all three groups: kāna changes the khabar, inna changes the noun, and ẓanantu changes both.",
+      "keyTerms": [
+        {
+          "id": "awamil-l3-kt1",
+          "arabic": "مَفْعُولَانِ",
+          "transliteration": "mafʿūlān",
+          "english": "Two objects",
+          "definition": "The mubtadaʾ and khabar after ẓanantu and its sisters."
+        },
+        {
+          "id": "awamil-l3-kt2",
+          "arabic": "خِلْتُ",
+          "transliteration": "khiltu",
+          "english": "I imagined",
+          "definition": "From خال يخال, to imagine or suppose."
+        }
+      ],
+      "examples": [
+        {
+          "id": "awamil-l3-ex1",
+          "lessonId": "awamil-l3",
+          "arabicSentence": "ظَنَنْتُ الِامْتِحَانَ سَهْلًا",
+          "translation": "I thought the exam was easy.",
+          "irabAnswer": "الِامْتِحَانَ: مفعول به أول منصوب. سَهْلًا: مفعول به ثان منصوب.",
+          "difficulty": 2
+        },
+        {
+          "id": "awamil-l3-ex2",
+          "lessonId": "awamil-l3",
+          "arabicSentence": "وَجَدْتُ الْعِلْمَ نَافِعًا",
+          "translation": "I found knowledge beneficial.",
+          "irabAnswer": "الْعِلْمَ: مفعول به أول منصوب. نَافِعًا: مفعول به ثان منصوب.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "awamil-l3-rq1",
+          "lessonId": "awamil-l3",
+          "type": "free",
+          "questionEnglish": "What do ẓanantu and its sisters do to the mubtadaʾ and the khabar?",
+          "questionArabic": "ما عمل ظننت وأخواتها؟",
+          "correctAnswer": "They give naṣb to both, as two objects.",
+          "hint": "This group changes both halves."
+        },
+        {
+          "id": "awamil-l3-rq2",
+          "lessonId": "awamil-l3",
+          "type": "free",
+          "questionEnglish": "List ẓanantu and its sisters.",
+          "correctAnswer": "ظننت، وحسبت، وخلت، وزعمت، ورأيت، وعلمت، ووجدت، واتخذت، وجعلت، وسمعت",
+          "hint": "Four about supposing, three about knowing, two about making, one about hearing."
+        },
+        {
+          "id": "awamil-l3-rq3",
+          "lessonId": "awamil-l3",
+          "type": "mcq",
+          "questionEnglish": "Turn زيدٌ قائمٌ into a sentence with ظننت.",
+          "options": [
+            "ظننت زيدٌ قائمًا",
+            "ظننت زيدًا قائمٌ",
+            "ظننت زيدًا قائمًا"
+          ],
+          "correctAnswer": "ظننت زيدًا قائمًا",
+          "hint": "Both become objects."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "awamil-l3-mem1",
+          "lessonId": "awamil-l3",
+          "order": 1,
+          "arabicText": "وَأَمَّا ظَنَنْتُ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الْمُبْتَدَأَ وَالْخَبَرَ عَلَى أَنَّهُمَا مَفْعُولَانِ لَهَا،",
+          "translation": "Ẓanantu and its sisters give naṣb to both the mubtadaʾ and the khabar, as two objects of theirs."
+        },
+        {
+          "id": "awamil-l3-mem2",
+          "lessonId": "awamil-l3",
+          "order": 2,
+          "arabicText": "وَهِيَ: ظَنَنْتُ، وَحَسِبْتُ، وَخِلْتُ، وَزَعَمْتُ، وَرَأَيْتُ، وَعَلِمْتُ، وَوَجَدْتُ، وَاتَّخَذْتُ، وَجَعَلْتُ، وَسَمِعْتُ؛ تَقُولُ: ظَنَنْتُ زَيْدًا قَائِمًا، وَرَأَيْتُ عَمْرًا شَاخِصًا، وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "They are: I thought, I supposed, I imagined, I claimed, I saw, I knew, I found, I took, I made and I heard. You say: \"I thought Zayd to be standing\" and \"I saw ʿAmr leaving\", and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "awamil-l3-irab1",
+          "lessonId": "awamil-l3",
+          "level": 4,
+          "sentenceArabic": "ظَنَنْتُ زَيْدًا صَادِقًا",
+          "translation": "I thought Zayd truthful.",
+          "tokens": [
+            {
+              "word": "ظَنَنْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض",
+              "fullIrab": "ظَنَنْتُ: فعل ماض، والتاء ضمير متصل في محل رفع فاعل."
+            },
+            {
+              "word": "زَيْدًا",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدًا: مفعول به أول منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "صَادِقًا",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "صَادِقًا: مفعول به ثان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "awamil-l3-irab2",
+          "lessonId": "awamil-l3",
+          "level": 3,
+          "sentenceArabic": "عَلِمْتُ أَخَاكَ كَرِيمًا",
+          "translation": "I knew your brother to be generous.",
+          "tokens": [
+            {
+              "word": "عَلِمْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "أَخَاكَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الألف",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَخَاكَ: مفعول به منصوب وعلامة نصبه الألف، لأنه من الأسماء الخمسة."
+            },
+            {
+              "word": "كَرِيمًا",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كَرِيمًا: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

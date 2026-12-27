@@ -1,87 +1,98 @@
-import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { StatTile } from '@/components/StatTile'
-import { ProgressBar } from '@/components/ProgressBar'
+import { PageHeader, ProgressBar, Stat } from '@/components/ui'
+import { useItems } from '@/hooks/useItems'
+import { LEVELS, LEVEL_DESCRIPTIONS } from '@/lib/irabPractice'
+import { currentStreak, percent, summarise } from '@/lib/progressStats'
 import { useProgressStore } from '@/store/progressStore'
-import { useReviewStore } from '@/store/reviewStore'
-import { chapters, lessons } from '@/lib/content'
-import type { IrabLevel } from '@/types'
+import { useSessionStore } from '@/store/sessionStore'
 
-const LEVELS: IrabLevel[] = [1, 2, 3, 4, 5]
+const formatMinutes = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`)
 
 export function ProgressPage() {
   const progress = useProgressStore()
-  const itemsMap = useReviewStore((s) => s.items)
-  const items = useMemo(() => Object.values(itemsMap), [itemsMap])
-  const realLessons = lessons.filter((l) => !l.isPlaceholder)
-
-  const memItems = items.filter((i) => i.itemType === 'memorisation')
-  const memMastered = memItems.filter((i) => i.status === 'mastered').length
-
-  const reviewAcc = progress.reviewAccuracy
-  const reviewPct = reviewAcc.attempts ? Math.round((reviewAcc.correct / reviewAcc.attempts) * 100) : null
+  const stats = summarise(progress, useItems())
+  const history = useSessionStore((s) => s.history)
+  const { reviewAccuracy } = progress
+  const streak = currentStreak(progress)
 
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Progress</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          A record of retention, not a scoreboard - the point is what you remember, not points collected.
-        </p>
-      </div>
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Progress">
+        Something counts as mastered after three successful reviews in a row and a gap of at least 30 days.
+      </PageHeader>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        <StatTile label="Current streak" value={`${progress.streakDays} day${progress.streakDays === 1 ? '' : 's'}`} />
-        <StatTile label="Total study time" value={`${progress.totalStudyMinutes} min`} />
-        <StatTile label="Chapters completed" value={`${progress.chaptersCompleted.length}/${chapters.length}`} />
-        <StatTile label="Lessons completed" value={`${progress.lessonsCompleted.length}/${realLessons.length}`} />
-        <StatTile label="Concepts mastered" value={progress.conceptsMastered.length} />
-        <StatTile label="Review accuracy" value={reviewPct === null ? '—' : `${reviewPct}%`} />
-        <StatTile label="Difficult topics" value={progress.difficultTopics.length} />
-        <StatTile label="Longest retention" value={`${progress.longestRetentionDays}d`} />
-      </div>
+      <section className="card flex flex-col gap-4">
+        {(
+          [
+            ['Chapters completed', stats.chaptersDone, stats.chaptersTotal],
+            ['Lessons and concepts studied', stats.lessonsDone, stats.lessonsTotal],
+            ['Concepts mastered', stats.conceptsMastered, stats.lessonsTotal],
+            ['Matn passages memorised', stats.passagesMemorised, stats.passagesTotal],
+          ] as const
+        ).map(([label, value, max]) => (
+          <div key={label} className="flex flex-col gap-1.5">
+            <div className="flex justify-between text-sm">
+              <span>{label}</span>
+              <span className="text-soft tabular-nums">
+                {value} of {max} ({percent(value, max)}%)
+              </span>
+            </div>
+            <ProgressBar value={value} max={max} label={label} />
+          </div>
+        ))}
+      </section>
 
-      <Card className="flex flex-col gap-3">
-        <h2 className="font-medium">Matn memorisation</h2>
-        <ProgressBar
-          value={memMastered}
-          max={memItems.length || 1}
-          label={`${memMastered} of ${memItems.length} passages mastered`}
+      <section className="grid grid-cols-2 gap-3 lg:grid-cols-3">
+        <Stat
+          label="Answers correct"
+          value={reviewAccuracy.attempts ? `${percent(reviewAccuracy.correct, reviewAccuracy.attempts)}%` : 'None yet'}
+          note={reviewAccuracy.attempts ? `of ${reviewAccuracy.attempts}` : undefined}
         />
-      </Card>
+        <Stat label="Longest time remembered" value={`${progress.longestRetentionDays} days`} />
+        <Stat label="Total study time" value={formatMinutes(stats.totalMinutes)} />
+        <Stat label="Study streak" value={`${streak} day${streak === 1 ? '' : 's'}`} />
+        <Stat label="Difficult topics" value={stats.difficult.length} note={<Link to="/bookmarks" className="underline">See them</Link>} />
+        <Stat label="Forgotten, being relearned" value={stats.forgotten.length} />
+      </section>
 
-      <Card className="flex flex-col gap-3">
-        <h2 className="font-medium">Iʿrāb accuracy by level</h2>
-        <div className="flex flex-col gap-2">
-          {LEVELS.map((level) => {
-            const s = progress.irabSkillProgress[level]
-            return (
-              <div key={level} className="flex items-center gap-3">
-                <span className="w-16 text-xs text-[var(--color-ink-soft)]">Level {level}</span>
-                <ProgressBar value={s.correct} max={s.attempts || 1} className="flex-1" />
-                <span className="w-20 text-right text-xs text-[var(--color-ink-soft)]">
-                  {s.attempts ? `${Math.round((s.correct / s.attempts) * 100)}%` : '—'}
+      <section className="card flex flex-col gap-3">
+        <h2 className="font-medium">Iʿrāb accuracy</h2>
+        {LEVELS.map((level) => {
+          const { attempts, correct } = progress.irabSkillProgress[level]
+          return (
+            <div key={level} className="flex flex-col gap-1.5 text-sm">
+              <div className="flex justify-between">
+                <span>
+                  {level}. {LEVEL_DESCRIPTIONS[level].title}
                 </span>
+                <span className="text-soft tabular-nums">{attempts ? `${percent(correct, attempts)}% of ${attempts}` : 'Not started'}</span>
               </div>
-            )
-          })}
-        </div>
-      </Card>
+              <ProgressBar value={correct} max={attempts} label={`Level ${level} accuracy`} />
+            </div>
+          )
+        })}
+      </section>
 
-      {progress.forgottenTopics.length > 0 && (
-        <Card className="flex flex-col gap-2">
-          <h2 className="font-medium">Recently forgotten</h2>
-          <p className="text-sm text-[var(--color-ink-soft)]">
-            {progress.forgottenTopics.length} item{progress.forgottenTopics.length === 1 ? '' : 's'} lapsed back to
-            "needs review" after being learned. These are prioritised in your review sessions.
-          </p>
-        </Card>
-      )}
-
-      <Link to="/bookmarks" className="self-start text-sm text-[var(--color-accent)] hover:underline">
-        View My Difficult Topics →
-      </Link>
+      <section className="card flex flex-col">
+        <h2 className="pb-2 font-medium">Your study sessions</h2>
+        {history.length === 0 && <p className="text-sm text-soft">Your finished sessions and reflections will appear here.</p>}
+        {history
+          .slice(-20)
+          .reverse()
+          .map((s) => (
+            <div key={s.id} className="border-t border-line py-2.5 text-sm">
+              <span className="text-soft">
+                {new Date(s.completedAt).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' })} · {s.itemsCorrect} of{' '}
+                {s.itemsReviewed} correct
+              </span>
+              {s.reflectionNote && (
+                <p dir="auto" className="whitespace-pre-wrap">
+                  {s.reflectionNote}
+                </p>
+              )}
+            </div>
+          ))}
+      </section>
     </div>
   )
 }

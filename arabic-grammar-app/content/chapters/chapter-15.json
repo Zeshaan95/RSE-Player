@@ -1,0 +1,184 @@
+{
+  "id": "mafulbih",
+  "number": 15,
+  "titleArabic": "بَابُ الْمَفْعُولِ بِهِ",
+  "titleEnglish": "The Direct Object",
+  "description": "The noun that receives the action, as an explicit noun or as a pronoun.",
+  "lessons": [
+    {
+      "id": "mafulbih-l1",
+      "chapterId": "mafulbih",
+      "order": 1,
+      "titleArabic": "المفعول به",
+      "titleEnglish": "The Object, Explicit and Pronoun",
+      "matnArabic": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ، نَحْوُ: ضَرَبْتُ زَيْدًا، وَرَكِبْتُ الْفَرَسَ. وَهُوَ قِسْمَانِ: ظَاهِرٌ، وَمُضْمَرٌ. فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ. وَالْمُضْمَرُ قِسْمَانِ: مُتَّصِلٌ، وَمُنْفَصِلٌ. فَالْمُتَّصِلُ اثْنَا عَشَرَ، وَهِيَ: ضَرَبَنِي، وَضَرَبَنَا، وَضَرَبَكَ، وَضَرَبَكِ، وَضَرَبَكُمَا، وَضَرَبَكُمْ، وَضَرَبَكُنَّ، وَضَرَبَهُ، وَضَرَبَهَا، وَضَرَبَهُمَا، وَضَرَبَهُمْ، وَضَرَبَهُنَّ. وَالْمُنْفَصِلُ اثْنَا عَشَرَ، وَهِيَ: إِيَّايَ، وَإِيَّانَا، وَإِيَّاكَ، وَإِيَّاكِ، وَإِيَّاكُمَا، وَإِيَّاكُمْ، وَإِيَّاكُنَّ، وَإِيَّاهُ، وَإِيَّاهَا، وَإِيَّاهُمَا، وَإِيَّاهُمْ، وَإِيَّاهُنَّ.",
+      "translation": "It is the manṣūb noun on which the action falls, such as \"I struck Zayd\" and \"I rode the horse\". It is of two kinds: explicit and pronoun. The explicit is what has already been mentioned. The pronoun is of two kinds: attached and separate. The attached is twelve: he struck me, us, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), him, her, them two, them (m.), them (f.). The separate is twelve: me, us, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), him, her, them two, them (m.), them (f.), each built on iyyā.",
+      "explanation": "The fāʿil does the action and the mafʿūl bihi receives it. Compare ضربتُ, where the tāʾ is the doer, with ضربني, where the yāʾ is the object: the same verb, but a different kind of pronoun. The separate forms built on إيّا are used when the object comes before the verb or stands alone. The most familiar example is إِيَّاكَ نَعْبُدُ in al-Fātiḥah, where putting the object first gives the meaning \"You alone\".",
+      "keyTerms": [
+        {
+          "id": "mafulbih-l1-kt1",
+          "arabic": "الْمَفْعُولُ بِهِ",
+          "transliteration": "al-mafʿūl bihi",
+          "english": "Direct object",
+          "definition": "The manṣūb noun that receives the action."
+        },
+        {
+          "id": "mafulbih-l1-kt2",
+          "arabic": "الْمُتَّصِلُ",
+          "transliteration": "al-muttaṣil",
+          "english": "Attached pronoun",
+          "definition": "A pronoun joined to the end of a word."
+        },
+        {
+          "id": "mafulbih-l1-kt3",
+          "arabic": "الْمُنْفَصِلُ",
+          "transliteration": "al-munfaṣil",
+          "english": "Separate pronoun",
+          "definition": "A pronoun that stands alone, such as إياك."
+        }
+      ],
+      "examples": [
+        {
+          "id": "mafulbih-l1-ex1",
+          "lessonId": "mafulbih-l1",
+          "arabicSentence": "شَرِبْتُ الْمَاءَ",
+          "translation": "I drank the water.",
+          "irabAnswer": "الْمَاءَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "mafulbih-l1-ex2",
+          "lessonId": "mafulbih-l1",
+          "arabicSentence": "إِيَّاكَ نَعْبُدُ",
+          "translation": "You alone we worship. (al-Fātiḥah 1:5)",
+          "irabAnswer": "إِيَّاكَ: ضمير منفصل مبني في محل نصب مفعول به مقدم.",
+          "difficulty": 3
+        },
+        {
+          "id": "mafulbih-l1-ex3",
+          "lessonId": "mafulbih-l1",
+          "arabicSentence": "عَلَّمَنِي الْأُسْتَاذُ",
+          "translation": "The teacher taught me.",
+          "irabAnswer": "الياء: ضمير متصل مبني في محل نصب مفعول به. الْأُسْتَاذُ: فاعل مرفوع.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "mafulbih-l1-rq1",
+          "lessonId": "mafulbih-l1",
+          "type": "free",
+          "questionEnglish": "Define the mafʿūl bihi.",
+          "questionArabic": "ما المفعول به؟",
+          "correctAnswer": "الاسم المنصوب الذي يقع به الفعل",
+          "hint": "What happens to it?"
+        },
+        {
+          "id": "mafulbih-l1-rq2",
+          "lessonId": "mafulbih-l1",
+          "type": "free",
+          "questionEnglish": "What are the two kinds of object pronoun?",
+          "correctAnswer": "متصل ومنفصل",
+          "hint": "One is joined on, one stands alone."
+        },
+        {
+          "id": "mafulbih-l1-rq3",
+          "lessonId": "mafulbih-l1",
+          "type": "mcq",
+          "questionEnglish": "In ضربني, what is the yāʾ?",
+          "options": [
+            "فاعل",
+            "مفعول به",
+            "مضاف إليه"
+          ],
+          "correctAnswer": "مفعول به",
+          "hint": "Who was struck?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "mafulbih-l1-mem1",
+          "lessonId": "mafulbih-l1",
+          "order": 1,
+          "arabicText": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ، نَحْوُ: ضَرَبْتُ زَيْدًا، وَرَكِبْتُ الْفَرَسَ. وَهُوَ قِسْمَانِ: ظَاهِرٌ، وَمُضْمَرٌ. فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ.",
+          "translation": "It is the manṣūb noun on which the action falls, such as \"I struck Zayd\" and \"I rode the horse\". It is of two kinds: explicit and pronoun. The explicit is what has already been mentioned."
+        },
+        {
+          "id": "mafulbih-l1-mem2",
+          "lessonId": "mafulbih-l1",
+          "order": 2,
+          "arabicText": "وَالْمُضْمَرُ قِسْمَانِ: مُتَّصِلٌ، وَمُنْفَصِلٌ. فَالْمُتَّصِلُ اثْنَا عَشَرَ، وَهِيَ: ضَرَبَنِي، وَضَرَبَنَا، وَضَرَبَكَ، وَضَرَبَكِ، وَضَرَبَكُمَا، وَضَرَبَكُمْ، وَضَرَبَكُنَّ، وَضَرَبَهُ، وَضَرَبَهَا، وَضَرَبَهُمَا، وَضَرَبَهُمْ، وَضَرَبَهُنَّ.",
+          "translation": "The pronoun is of two kinds: attached and separate. The attached is twelve: he struck me, us, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), him, her, them two, them (m.), them (f.)."
+        },
+        {
+          "id": "mafulbih-l1-mem3",
+          "lessonId": "mafulbih-l1",
+          "order": 3,
+          "arabicText": "وَالْمُنْفَصِلُ اثْنَا عَشَرَ، وَهِيَ: إِيَّايَ، وَإِيَّانَا، وَإِيَّاكَ، وَإِيَّاكِ، وَإِيَّاكُمَا، وَإِيَّاكُمْ، وَإِيَّاكُنَّ، وَإِيَّاهُ، وَإِيَّاهَا، وَإِيَّاهُمَا، وَإِيَّاهُمْ، وَإِيَّاهُنَّ.",
+          "translation": "The separate is twelve: me, us, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), him, her, them two, them (m.), them (f.), each built on iyyā."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "mafulbih-l1-irab1",
+          "lessonId": "mafulbih-l1",
+          "level": 3,
+          "sentenceArabic": "رَكِبْتُ الْفَرَسَ",
+          "translation": "I rode the horse.",
+          "tokens": [
+            {
+              "word": "رَكِبْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْفَرَسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْفَرَسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "mafulbih-l1-irab2",
+          "lessonId": "mafulbih-l1",
+          "level": 4,
+          "sentenceArabic": "يَحْتَرِمُ الطُّلَّابُ الْمُعَلِّمِينَ",
+          "translation": "The students respect the teachers.",
+          "tokens": [
+            {
+              "word": "يَحْتَرِمُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يَحْتَرِمُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "الطُّلَّابُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الطُّلَّابُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "الْمُعَلِّمِينَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُعَلِّمِينَ: مفعول به منصوب وعلامة نصبه الياء، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

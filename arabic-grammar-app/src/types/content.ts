@@ -51,7 +51,7 @@ export interface RecallQuestion {
   questionEnglish: string
   /** Only present for type === 'mcq'. */
   options?: string[]
-  /** Index into options for mcq, or the model free-text answer for free recall. */
+  /** One of `options` for mcq, or the model answer for free recall. */
   correctAnswer: string
   hint?: string
 }
@@ -63,8 +63,6 @@ export interface MemorisationSection {
   order: number
   arabicText: string
   translation: string
-  /** Transliteration is used sparingly, only to aid initial recitation. */
-  transliteration?: string
 }
 
 export type IrabLevel = 1 | 2 | 3 | 4 | 5
@@ -76,7 +74,7 @@ export interface IrabToken {
   wordType: string
   role?: string
   grammaticalCase?: GrammaticalCase
-  /** The classical sign of the case ending, e.g. الضمة الظاهرة. */
+  /** The sign as named in the matn, e.g. الضمة or حذف النون. */
   sign?: string
   /** Why the word takes this ending. */
   reason?: string
@@ -87,6 +85,7 @@ export interface IrabToken {
 export interface IrabExercise {
   id: string
   lessonId: string
+  /** The level at which the lesson introduces this sentence. Level 5 marks complex sentences. */
   level: IrabLevel
   sentenceArabic: string
   translation: string
@@ -123,8 +122,4 @@ export interface Chapter {
   description: string
   lessons: Lesson[]
   isPlaceholder?: boolean
-}
-
-export interface Curriculum {
-  chapters: Chapter[]
 }

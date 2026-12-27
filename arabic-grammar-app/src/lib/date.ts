@@ -1,21 +1,13 @@
-/** Local-date helpers used for streaks and daily study minutes (not UTC, so a
- * student's "today" matches their wall-clock day). */
-
+/** Local calendar days, so "today" matches the student's own clock. */
 export function dateKey(d: Date = new Date()): string {
-  const y = d.getFullYear()
-  const m = String(d.getMonth() + 1).padStart(2, '0')
-  const day = String(d.getDate()).padStart(2, '0')
-  return `${y}-${m}-${day}`
+  return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-')
 }
 
 export function daysBetween(aKey: string, bKey: string): number {
-  const a = new Date(aKey + 'T00:00:00')
-  const b = new Date(bKey + 'T00:00:00')
-  return Math.round((b.getTime() - a.getTime()) / (1000 * 60 * 60 * 24))
+  return Math.round((Date.parse(`${bKey}T00:00:00Z`) - Date.parse(`${aKey}T00:00:00Z`)) / 86_400_000)
 }
 
-export function yesterdayKey(fromKey: string = dateKey()): string {
-  const d = new Date(fromKey + 'T00:00:00')
-  d.setDate(d.getDate() - 1)
-  return dateKey(d)
+/** Midnight at the start of the local day `days` after `from`. */
+export function startOfDay(from: Date, days = 0): Date {
+  return new Date(from.getFullYear(), from.getMonth(), from.getDate() + days)
 }

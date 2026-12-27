@@ -1,167 +1,98 @@
-import { useState } from 'react'
+import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { ArabicText } from '@/components/ArabicText'
-import { BookmarkButton } from '@/components/BookmarkButton'
-import { getAllExamples, getLesson, lessons } from '@/lib/content'
+import { ExampleCard } from '@/components/ExampleCard'
+import { PageHeader } from '@/components/ui'
+import { allExamples, chapters } from '@/lib/content'
+import { useBookmarksStore } from '@/store/bookmarksStore'
 import { useUserContentStore } from '@/store/userContentStore'
 
-function ExampleCard({
-  example,
-}: {
-  example: ReturnType<typeof getAllExamples>[number]
-}) {
-  const [showAnswer, setShowAnswer] = useState(false)
-  const lesson = getLesson(example.lessonId)
-
-  return (
-    <Card className="flex flex-col gap-3">
-      <div className="flex items-start justify-between gap-2">
-        <ArabicText size="lg">{example.arabicSentence}</ArabicText>
-        <BookmarkButton itemType="example" refId={example.id} lessonId={example.lessonId} />
-      </div>
-      <p className="text-sm text-[var(--color-ink-soft)]">{example.translation}</p>
-      <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--color-ink-soft)]">
-        {lesson && <span>From: {lesson.titleEnglish}</span>}
-        {example.isUserAdded && (
-          <span className="rounded-full bg-[var(--color-accent-soft)] px-2 py-0.5 text-[var(--color-accent)]">
-            Your example
-          </span>
-        )}
-      </div>
-
-      {(example.irabAnswer || example.componentBreakdown) && (
-        <div>
-          {!showAnswer ? (
-            <button
-              type="button"
-              onClick={() => setShowAnswer(true)}
-              className="rounded-lg border border-[var(--color-border)] px-3 py-1.5 text-xs hover:border-[var(--color-accent)]"
-            >
-              Try to identify the components, then show iʿrāb
-            </button>
-          ) : (
-            <div className="rounded-lg border border-[var(--color-border)] bg-[var(--color-accent-soft)]/40 p-3">
-              {example.componentBreakdown && (
-                <ul className="mb-2 flex flex-col gap-1 text-sm">
-                  {example.componentBreakdown.map((c, idx) => (
-                    <li key={idx} className="flex items-center gap-2">
-                      <ArabicText size="sm" className="inline">
-                        {c.word}
-                      </ArabicText>
-                      <span className="text-[var(--color-ink-soft)]">— {c.role}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {example.irabAnswer && <ArabicText size="sm">{example.irabAnswer}</ArabicText>}
-            </div>
-          )}
-        </div>
-      )}
-    </Card>
-  )
+function LessonOptions() {
+  return chapters.map((c) => (
+    <optgroup key={c.id} label={`${c.number}. ${c.titleEnglish}`}>
+      {c.lessons.map((l) => (
+        <option key={l.id} value={l.id}>
+          {l.titleEnglish}
+        </option>
+      ))}
+    </optgroup>
+  ))
 }
+
+const EMPTY = { arabicSentence: '', translation: '', irabAnswer: '' }
 
 export function ExampleBankPage() {
   const [params, setParams] = useSearchParams()
-  const lessonFilter = params.get('lesson') ?? ''
-  const userExamples = useUserContentStore((s) => s.userExamples)
-  const addExample = useUserContentStore((s) => s.addExample)
+  const lessonId = params.get('lesson') ?? ''
+  const [difficultOnly, setDifficultOnly] = useState(false)
+  const bookmarks = useBookmarksStore((s) => s.bookmarks)
+  const { userExamples, addExample, removeExample } = useUserContentStore()
+  const [draft, setDraft] = useState(EMPTY)
+  const [draftLesson, setDraftLesson] = useState(lessonId || chapters[0].lessons[0].id)
 
-  const [newArabic, setNewArabic] = useState('')
-  const [newTranslation, setNewTranslation] = useState('')
-  const [newLessonId, setNewLessonId] = useState(lessons[0]?.id ?? '')
+  const shown = [...userExamples, ...allExamples].filter(
+    (e) => (!lessonId || e.lessonId === lessonId) && (!difficultOnly || bookmarks.some((b) => b.itemType === 'example' && b.refId === e.id)),
+  )
 
-  const allExamples = [...getAllExamples(), ...userExamples]
-  const filtered = lessonFilter ? allExamples.filter((e) => e.lessonId === lessonFilter) : allExamples
-
-  function handleAdd(e: React.FormEvent) {
+  const submit = (e: FormEvent) => {
     e.preventDefault()
-    if (!newArabic.trim() || !newTranslation.trim() || !newLessonId) return
-    addExample(newLessonId, newArabic.trim(), newTranslation.trim())
-    setNewArabic('')
-    setNewTranslation('')
+    addExample({
+      lessonId: draftLesson,
+      arabicSentence: draft.arabicSentence.trim(),
+      translation: draft.translation.trim(),
+      irabAnswer: draft.irabAnswer.trim() || undefined,
+    })
+    setDraft(EMPTY)
   }
 
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Example Bank</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Worked examples for every grammar rule. Try to identify the components yourself before revealing the
-          iʿrāb.
-        </p>
-      </div>
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Example bank">Give the iʿrāb yourself, then compare it with the answer.</PageHeader>
 
-      <div className="flex flex-wrap items-center gap-2">
-        <label className="text-sm text-[var(--color-ink-soft)]" htmlFor="lesson-filter">
-          Filter by lesson:
-        </label>
-        <select
-          id="lesson-filter"
-          value={lessonFilter}
-          onChange={(e) => setParams(e.target.value ? { lesson: e.target.value } : {})}
-          className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm"
-        >
-          <option value="">All lessons</option>
-          {lessons
-            .filter((l) => !l.isPlaceholder)
-            .map((l) => (
-              <option key={l.id} value={l.id}>
-                {l.titleEnglish}
-              </option>
-            ))}
-        </select>
-      </div>
-
-      <div className="grid gap-4 sm:grid-cols-2">
-        {filtered.map((ex) => (
-          <ExampleCard key={ex.id} example={ex} />
-        ))}
-        {filtered.length === 0 && (
-          <p className="text-sm text-[var(--color-ink-soft)]">No examples for this lesson yet.</p>
-        )}
-      </div>
-
-      <Card className="flex flex-col gap-3">
-        <h2 className="font-medium">Add your own example</h2>
-        <form onSubmit={handleAdd} className="flex flex-col gap-3">
-          <select
-            value={newLessonId}
-            onChange={(e) => setNewLessonId(e.target.value)}
-            className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm"
-          >
-            {lessons
-              .filter((l) => !l.isPlaceholder)
-              .map((l) => (
-                <option key={l.id} value={l.id}>
-                  {l.titleEnglish}
-                </option>
-              ))}
+      <div className="flex flex-col gap-3">
+        <label className="flex flex-col gap-1 text-sm">
+          <span className="label">Lesson</span>
+          <select value={lessonId} onChange={(e) => setParams(e.target.value ? { lesson: e.target.value } : {})} className="field">
+            <option value="">All lessons</option>
+            <LessonOptions />
           </select>
-          <input
-            dir="rtl"
-            lang="ar"
-            value={newArabic}
-            onChange={(e) => setNewArabic(e.target.value)}
-            placeholder="اكتب جملتك هنا"
-            className="font-arabic rounded-lg border border-[var(--color-border)] bg-[var(--color-paper)] p-3 text-lg focus:border-[var(--color-accent)] focus:outline-none"
-          />
-          <input
-            value={newTranslation}
-            onChange={(e) => setNewTranslation(e.target.value)}
-            placeholder="Translation"
-            className="rounded-lg border border-[var(--color-border)] bg-[var(--color-paper)] p-3 text-sm focus:border-[var(--color-accent)] focus:outline-none"
-          />
-          <button
-            type="submit"
-            className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white hover:opacity-90"
-          >
-            Add example
-          </button>
-        </form>
-      </Card>
+        </label>
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={difficultOnly} onChange={(e) => setDifficultOnly(e.target.checked)} className="size-4 accent-accent" />
+          Only examples I marked difficult
+        </label>
+      </div>
+
+      <div className="grid gap-3 lg:grid-cols-2">
+        {shown.map((e) => (
+          <ExampleCard key={e.id} example={e} showLesson onRemove={e.isUserAdded ? () => removeExample(e.id) : undefined} />
+        ))}
+      </div>
+      {shown.length === 0 && <p className="text-sm text-soft">No examples match.</p>}
+
+      <form onSubmit={submit} className="card flex flex-col gap-3">
+        <h2 className="font-medium">Add your own example</h2>
+        <label className="flex flex-col gap-1">
+          <span className="label">Lesson it belongs to</span>
+          <select value={draftLesson} onChange={(e) => setDraftLesson(e.target.value)} className="field text-sm">
+            <LessonOptions />
+          </select>
+        </label>
+        <label className="flex flex-col gap-1">
+          <span className="label">Arabic sentence</span>
+          <input required dir="rtl" lang="ar" value={draft.arabicSentence} onChange={(e) => setDraft({ ...draft, arabicSentence: e.target.value })} className="field arabic text-xl" />
+        </label>
+        <label className="flex flex-col gap-1">
+          <span className="label">Translation</span>
+          <input required value={draft.translation} onChange={(e) => setDraft({ ...draft, translation: e.target.value })} className="field text-sm" />
+        </label>
+        <label className="flex flex-col gap-1">
+          <span className="label">Its iʿrāb (optional)</span>
+          <textarea dir="rtl" lang="ar" rows={2} value={draft.irabAnswer} onChange={(e) => setDraft({ ...draft, irabAnswer: e.target.value })} className="field arabic text-lg" />
+        </label>
+        <button type="submit" className="btn-primary self-start">
+          Add example
+        </button>
+      </form>
     </div>
   )
 }

@@ -1,0 +1,182 @@
+{
+  "id": "munada",
+  "number": 22,
+  "titleArabic": "بَابُ الْمُنَادَى",
+  "titleEnglish": "Calling (al-Munādā)",
+  "description": "The five kinds of noun that can come after \"O...\".",
+  "lessons": [
+    {
+      "id": "munada-l1",
+      "chapterId": "munada",
+      "order": 1,
+      "titleArabic": "أنواع المنادى",
+      "titleEnglish": "The Five Kinds of Calling",
+      "matnArabic": "الْمُنَادَى خَمْسَةُ أَنْوَاعٍ: الْمُفْرَدُ الْعَلَمُ، وَالنَّكِرَةُ الْمَقْصُودَةُ، وَالنَّكِرَةُ غَيْرُ الْمَقْصُودَةِ، وَالْمُضَافُ، وَالشَّبِيهُ بِالْمُضَافِ. فَأَمَّا الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ فَيُبْنَيَانِ عَلَى الضَّمِّ مِنْ غَيْرِ تَنْوِينٍ، نَحْوُ: \"يَا زَيْدُ\" وَ\"يَا رَجُلُ\". وَالثَّلَاثَةُ الْبَاقِيَةُ مَنْصُوبَةٌ لَا غَيْرُ.",
+      "translation": "The one called is of five kinds: the single proper name, the intended indefinite, the unintended indefinite, the noun in iḍāfah, and what resembles the noun in iḍāfah. The single proper name and the intended indefinite are fixed on ḍammah without tanwīn, such as \"O Zayd\" and \"O man\". The remaining three are manṣūb, and nothing else.",
+      "explanation": "After يا, two kinds are fixed on ḍammah and three are manṣūb. An \"intended\" indefinite is someone you are facing: يا رجلُ to a particular man. An \"unintended\" one could be anybody, like a blind man calling يا رجلًا خذ بيدي. The iḍāfah kind is common: يا عبدَ اللهِ. What resembles it is a word that needs something after it to complete its meaning, as in يا طالعًا جبلًا. Here \"single\" again means \"not in iḍāfah\".",
+      "keyTerms": [
+        {
+          "id": "munada-l1-kt1",
+          "arabic": "الْمُنَادَى",
+          "transliteration": "al-munādā",
+          "english": "The one called",
+          "definition": "The noun after a calling particle such as يا."
+        },
+        {
+          "id": "munada-l1-kt2",
+          "arabic": "النَّكِرَةُ الْمَقْصُودَةُ",
+          "transliteration": "al-nakirah al-maqṣūdah",
+          "english": "Intended indefinite",
+          "definition": "An indefinite noun used to call a particular person."
+        },
+        {
+          "id": "munada-l1-kt3",
+          "arabic": "الشَّبِيهُ بِالْمُضَافِ",
+          "transliteration": "al-shabīh bi-l-muḍāf",
+          "english": "What resembles iḍāfah",
+          "definition": "A noun whose meaning is completed by a word after it."
+        }
+      ],
+      "examples": [
+        {
+          "id": "munada-l1-ex1",
+          "lessonId": "munada-l1",
+          "arabicSentence": "يَا عَبْدَ اللَّهِ",
+          "translation": "O ʿAbdullāh.",
+          "irabAnswer": "عَبْدَ: منادى منصوب وعلامة نصبه الفتحة الظاهرة، لأنه مضاف. لفظ الجلالة: مضاف إليه مجرور.",
+          "difficulty": 2
+        },
+        {
+          "id": "munada-l1-ex2",
+          "lessonId": "munada-l1",
+          "arabicSentence": "يَا زَيْدُ",
+          "translation": "O Zayd.",
+          "irabAnswer": "زَيْدُ: منادى مبني على الضم في محل نصب.",
+          "difficulty": 2
+        },
+        {
+          "id": "munada-l1-ex3",
+          "lessonId": "munada-l1",
+          "arabicSentence": "يَا طَالِعًا جَبَلًا",
+          "translation": "O you climbing a mountain.",
+          "irabAnswer": "طَالِعًا: منادى منصوب، لأنه شبيه بالمضاف.",
+          "difficulty": 4
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "munada-l1-rq1",
+          "lessonId": "munada-l1",
+          "type": "free",
+          "questionEnglish": "Name the five kinds of munādā.",
+          "questionArabic": "ما أنواع المنادى؟",
+          "correctAnswer": "المفرد العلم، والنكرة المقصودة، والنكرة غير المقصودة، والمضاف، والشبيه بالمضاف",
+          "hint": "A name, two indefinites, and two about iḍāfah."
+        },
+        {
+          "id": "munada-l1-rq2",
+          "lessonId": "munada-l1",
+          "type": "free",
+          "questionEnglish": "Which kinds are fixed on ḍammah?",
+          "correctAnswer": "المفرد العلم والنكرة المقصودة",
+          "hint": "Both refer to a particular person with one word."
+        },
+        {
+          "id": "munada-l1-rq3",
+          "lessonId": "munada-l1",
+          "type": "mcq",
+          "questionEnglish": "Which is correct?",
+          "options": [
+            "يا عبدُ اللهِ",
+            "يا عبدَ اللهِ",
+            "يا عبدِ اللهِ"
+          ],
+          "correctAnswer": "يا عبدَ اللهِ",
+          "hint": "It is in iḍāfah."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "munada-l1-mem1",
+          "lessonId": "munada-l1",
+          "order": 1,
+          "arabicText": "الْمُنَادَى خَمْسَةُ أَنْوَاعٍ: الْمُفْرَدُ الْعَلَمُ، وَالنَّكِرَةُ الْمَقْصُودَةُ، وَالنَّكِرَةُ غَيْرُ الْمَقْصُودَةِ، وَالْمُضَافُ، وَالشَّبِيهُ بِالْمُضَافِ.",
+          "translation": "The one called is of five kinds: the single proper name, the intended indefinite, the unintended indefinite, the noun in iḍāfah, and what resembles the noun in iḍāfah."
+        },
+        {
+          "id": "munada-l1-mem2",
+          "lessonId": "munada-l1",
+          "order": 2,
+          "arabicText": "فَأَمَّا الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ فَيُبْنَيَانِ عَلَى الضَّمِّ مِنْ غَيْرِ تَنْوِينٍ، نَحْوُ: \"يَا زَيْدُ\" وَ\"يَا رَجُلُ\". وَالثَّلَاثَةُ الْبَاقِيَةُ مَنْصُوبَةٌ لَا غَيْرُ.",
+          "translation": "The single proper name and the intended indefinite are fixed on ḍammah without tanwīn, such as \"O Zayd\" and \"O man\". The remaining three are manṣūb, and nothing else."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "munada-l1-irab1",
+          "lessonId": "munada-l1",
+          "level": 4,
+          "sentenceArabic": "يَا طَالِبَ الْعِلْمِ",
+          "translation": "O seeker of knowledge.",
+          "tokens": [
+            {
+              "word": "يَا",
+              "wordType": "حرف",
+              "role": "حرف نداء"
+            },
+            {
+              "word": "طَالِبَ",
+              "wordType": "اسم",
+              "role": "منادى",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "طَالِبَ: منادى منصوب وعلامة نصبه الفتحة الظاهرة، لأنه مضاف."
+            },
+            {
+              "word": "الْعِلْمِ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْعِلْمِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "munada-l1-irab2",
+          "lessonId": "munada-l1",
+          "level": 3,
+          "sentenceArabic": "يَا أَبَا بَكْرٍ",
+          "translation": "O Abū Bakr.",
+          "tokens": [
+            {
+              "word": "يَا",
+              "wordType": "حرف",
+              "role": "حرف نداء"
+            },
+            {
+              "word": "أَبَا",
+              "wordType": "اسم",
+              "role": "منادى",
+              "grammaticalCase": "منصوب",
+              "sign": "الألف",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَبَا: منادى منصوب وعلامة نصبه الألف، لأنه من الأسماء الخمسة."
+            },
+            {
+              "word": "بَكْرٍ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "بَكْرٍ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

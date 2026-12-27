@@ -1,65 +1,47 @@
+import type { IrabLevel } from './content'
 import type { ReviewItemType } from './srs'
 
-export interface IrabSkillProgress {
-  level: 1 | 2 | 3 | 4 | 5
+export interface Tally {
   attempts: number
   correct: number
 }
 
 export interface UserProgress {
   streakDays: number
-  /** ISO date (yyyy-mm-dd) of the last day the student studied. */
+  /** Local date (yyyy-mm-dd) of the last day an answer was given. */
   lastStudyDate: string | null
-  totalStudyMinutes: number
-  /** ISO date -> minutes studied that day. */
   studyMinutesByDate: Record<string, number>
-
-  chaptersCompleted: string[]
   lessonsCompleted: string[]
-  conceptsMastered: string[]
-
-  /** refIds of items the student has bookmarked as difficult. */
-  difficultTopics: string[]
-  /** refIds of items that lapsed back to 'needs_review' after being learned. */
-  forgottenTopics: string[]
-
+  /** Longest gap, in days, after which something was still remembered. */
   longestRetentionDays: number
-
-  irabSkillProgress: Record<1 | 2 | 3 | 4 | 5, IrabSkillProgress>
-  irabAccuracyOverall: { attempts: number; correct: number }
-  reviewAccuracy: { attempts: number; correct: number }
-
+  irabSkillProgress: Record<IrabLevel, Tally>
+  reviewAccuracy: Tally
   dailyGoalMinutes: number
-
-  currentChapterId: string | null
-  currentLessonId: string | null
 }
+
+export type BookmarkType = ReviewItemType | 'example' | 'lesson'
 
 export interface Bookmark {
   id: string
-  itemType: ReviewItemType | 'example'
+  itemType: BookmarkType
   refId: string
   lessonId: string
-  note?: string
   createdAt: string
 }
 
-export type StudySessionStep =
-  | 'review'
-  | 'new_lesson'
-  | 'memorisation'
-  | 'grammar_recall'
-  | 'irab'
-  | 'reflection'
+export type StudySessionStep = 'review' | 'new_lesson' | 'memorisation' | 'grammar_recall' | 'irab' | 'reflection'
 
-export interface StudySessionRecord {
+export interface StudySession {
   id: string
-  date: string
   startedAt: string
-  completedAt?: string
-  stepsCompleted: StudySessionStep[]
-  durationMinutes: number
-  reflectionNote?: string
+  /** The lesson being taught. Fixed at the start so every step is about the same lesson. */
+  lessonId: string | null
+  step: StudySessionStep
   itemsReviewed: number
   itemsCorrect: number
+}
+
+export interface StudySessionRecord extends StudySession {
+  completedAt: string
+  reflectionNote: string
 }

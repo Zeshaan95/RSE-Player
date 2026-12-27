@@ -1,0 +1,404 @@
+{
+  "id": "makhfudat",
+  "number": 25,
+  "titleArabic": "بَابُ الْمَخْفُوضَاتِ مِنَ الْأَسْمَاءِ",
+  "titleEnglish": "The Nouns That Take Khafḍ",
+  "description": "The last chapter: khafḍ by a particle, by iḍāfah, and by following.",
+  "lessons": [
+    {
+      "id": "makhfudat-l1",
+      "chapterId": "makhfudat",
+      "order": 1,
+      "titleArabic": "المخفوض بالحرف",
+      "titleEnglish": "Khafḍ by a Particle",
+      "matnArabic": "الْمَخْفُوضَاتُ ثَلَاثَةُ أَنْوَاعٍ: مَخْفُوضٌ بِالْحَرْفِ، وَمَخْفُوضٌ بِالْإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ. فَأَمَّا الْمَخْفُوضُ بِالْحَرْفِ فَهُوَ: مَا يُخْفَضُ بِمِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءِ، وَالْكَافِ، وَاللَّامِ، وَبِحُرُوفِ الْقَسَمِ، وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ، وَبِوَاوِ رُبَّ، وَبِمُذْ، وَمُنْذُ.",
+      "translation": "The makhfūḍ nouns are of three kinds: makhfūḍ by a particle, makhfūḍ by iḍāfah, and a follower of a makhfūḍ word. What is makhfūḍ by a particle is what takes khafḍ through min, ilā, ʿan, ʿalā, fī, rubba, bāʾ, kāf and lām; through the particles of oath, which are wāw, bāʾ and tāʾ; through the wāw of rubba; and through mudh and mundhu.",
+      "explanation": "The book ends where it began. In the first chapter the particles of khafḍ were a way of recognising a noun, and here they return as a cause of iʿrāb. The list is the same, with three additions: the wāw that stands for رُبَّ, and مُذْ and مُنْذُ, which are used with time, as in ما رأيته منذ يومِ الجمعة. There are only three reasons for khafḍ in the whole language, so every makhfūḍ noun you meet must fit one of them.",
+      "keyTerms": [
+        {
+          "id": "makhfudat-l1-kt1",
+          "arabic": "الْمَخْفُوضَاتُ",
+          "transliteration": "al-makhfūḍāt",
+          "english": "The makhfūḍ nouns",
+          "definition": "The positions in which a noun takes khafḍ."
+        },
+        {
+          "id": "makhfudat-l1-kt2",
+          "arabic": "وَاوُ رُبَّ",
+          "transliteration": "wāw rubba",
+          "english": "The wāw of rubba",
+          "definition": "A wāw standing in place of رُبَّ, common in poetry."
+        },
+        {
+          "id": "makhfudat-l1-kt3",
+          "arabic": "مُنْذُ",
+          "transliteration": "mundhu",
+          "english": "Since",
+          "definition": "A particle of khafḍ used with time."
+        }
+      ],
+      "examples": [
+        {
+          "id": "makhfudat-l1-ex1",
+          "lessonId": "makhfudat-l1",
+          "arabicSentence": "مَا رَأَيْتُهُ مُنْذُ يَوْمَيْنِ",
+          "translation": "I have not seen him for two days.",
+          "irabAnswer": "يَوْمَيْنِ: اسم مجرور بـ«منذ» وعلامة جره الياء، لأنه مثنى.",
+          "difficulty": 3
+        },
+        {
+          "id": "makhfudat-l1-ex2",
+          "lessonId": "makhfudat-l1",
+          "arabicSentence": "وَاللَّهِ لَأَجْتَهِدَنَّ",
+          "translation": "By Allah, I will work hard.",
+          "irabAnswer": "لفظ الجلالة: اسم مجرور بواو القسم وعلامة جره الكسرة الظاهرة.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "makhfudat-l1-rq1",
+          "lessonId": "makhfudat-l1",
+          "type": "free",
+          "questionEnglish": "What are the three kinds of makhfūḍ noun?",
+          "questionArabic": "ما المخفوضات؟",
+          "correctAnswer": "مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض",
+          "hint": "A particle, a joining of two nouns, and following."
+        },
+        {
+          "id": "makhfudat-l1-rq2",
+          "lessonId": "makhfudat-l1",
+          "type": "mcq",
+          "questionEnglish": "Which particles of khafḍ are used with time?",
+          "options": [
+            "مذ ومنذ",
+            "رب والكاف",
+            "الواو والتاء"
+          ],
+          "correctAnswer": "مذ ومنذ",
+          "hint": "They mean \"since\"."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "makhfudat-l1-mem1",
+          "lessonId": "makhfudat-l1",
+          "order": 1,
+          "arabicText": "الْمَخْفُوضَاتُ ثَلَاثَةُ أَنْوَاعٍ: مَخْفُوضٌ بِالْحَرْفِ، وَمَخْفُوضٌ بِالْإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ.",
+          "translation": "The makhfūḍ nouns are of three kinds: makhfūḍ by a particle, makhfūḍ by iḍāfah, and a follower of a makhfūḍ word."
+        },
+        {
+          "id": "makhfudat-l1-mem2",
+          "lessonId": "makhfudat-l1",
+          "order": 2,
+          "arabicText": "فَأَمَّا الْمَخْفُوضُ بِالْحَرْفِ فَهُوَ: مَا يُخْفَضُ بِمِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءِ، وَالْكَافِ، وَاللَّامِ، وَبِحُرُوفِ الْقَسَمِ، وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ، وَبِوَاوِ رُبَّ، وَبِمُذْ، وَمُنْذُ.",
+          "translation": "What is makhfūḍ by a particle is what takes khafḍ through min, ilā, ʿan, ʿalā, fī, rubba, bāʾ, kāf and lām; through the particles of oath, which are wāw, bāʾ and tāʾ; through the wāw of rubba; and through mudh and mundhu."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "makhfudat-l1-irab1",
+          "lessonId": "makhfudat-l1",
+          "level": 3,
+          "sentenceArabic": "خَرَجْتُ مِنَ الْبَيْتِ",
+          "translation": "I went out of the house.",
+          "tokens": [
+            {
+              "word": "خَرَجْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "مِنَ",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْبَيْتِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْبَيْتِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "makhfudat-l1-irab2",
+          "lessonId": "makhfudat-l1",
+          "level": 5,
+          "sentenceArabic": "سَلَّمَ الطَّالِبُ عَلَى الْمُعَلِّمِينَ الْكِرَامِ",
+          "translation": "The student greeted the noble teachers.",
+          "tokens": [
+            {
+              "word": "سَلَّمَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الطَّالِبُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الطَّالِبُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "عَلَى",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْمُعَلِّمِينَ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُعَلِّمِينَ: اسم مجرور وعلامة جره الياء، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "الْكِرَامِ",
+              "wordType": "اسم",
+              "role": "نعت",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الْكِرَامِ: نعت مجرور وعلامة جره الكسرة الظاهرة، لأنه جمع تكسير."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makhfudat-l2",
+      "chapterId": "makhfudat",
+      "order": 2,
+      "titleArabic": "المخفوض بالإضافة",
+      "titleEnglish": "Khafḍ by Iḍāfah",
+      "matnArabic": "وَأَمَّا مَا يُخْفَضُ بِالْإِضَافَةِ، فَنَحْوُ قَوْلِكَ: \"غُلَامُ زَيْدٍ\" وَهُوَ عَلَى قِسْمَيْنِ: مَا يُقَدَّرُ بِاللَّامِ، وَمَا يُقَدَّرُ بِمِنْ، فَالَّذِي يُقَدَّرُ بِاللَّامِ، نَحْوُ: \"غُلَامُ زَيْدٍ\" وَالَّذِي يُقَدَّرُ بِمِنْ، نَحْوُ: \"ثَوْبُ خَزٍّ\" وَ\"بَابُ سَاجٍ\" وَ\"خَاتَمُ حَدِيدٍ\".",
+      "translation": "As for what takes khafḍ by iḍāfah, it is like your saying \"the servant of Zayd\". It is of two kinds: what is estimated with the lām, and what is estimated with min. What is estimated with the lām is like \"the servant of Zayd\", and what is estimated with min is like \"a garment of silk\", \"a door of teak\" and \"a ring of iron\".",
+      "explanation": "In an iḍāfah two nouns are joined. The first takes whatever iʿrāb its place requires, and loses its tanwīn. The second is always makhfūḍ. The two kinds differ in meaning. غلام زيد means a servant belonging to Zayd, so a lām is understood. خاتم حديد means a ring made of iron, so مِن is understood: the second noun is the material of the first. With this the matn ends.",
+      "keyTerms": [
+        {
+          "id": "makhfudat-l2-kt1",
+          "arabic": "الْإِضَافَةُ",
+          "transliteration": "al-iḍāfah",
+          "english": "Joining two nouns",
+          "definition": "A construction in which the second noun is makhfūḍ."
+        },
+        {
+          "id": "makhfudat-l2-kt2",
+          "arabic": "الْمُضَافُ إِلَيْهِ",
+          "transliteration": "al-muḍāf ilayhi",
+          "english": "The second noun of an iḍāfah",
+          "definition": "It is always makhfūḍ."
+        },
+        {
+          "id": "makhfudat-l2-kt3",
+          "arabic": "السَّاجُ",
+          "transliteration": "al-sāj",
+          "english": "Teak",
+          "definition": "A kind of wood."
+        }
+      ],
+      "examples": [
+        {
+          "id": "makhfudat-l2-ex1",
+          "lessonId": "makhfudat-l2",
+          "arabicSentence": "كِتَابُ الطَّالِبِ",
+          "translation": "The student's book. (estimated with the lām)",
+          "irabAnswer": "الطَّالِبِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "makhfudat-l2-ex2",
+          "lessonId": "makhfudat-l2",
+          "arabicSentence": "سَاعَةُ ذَهَبٍ",
+          "translation": "A gold watch. (estimated with min)",
+          "irabAnswer": "ذَهَبٍ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "makhfudat-l2-rq1",
+          "lessonId": "makhfudat-l2",
+          "type": "free",
+          "questionEnglish": "What are the two kinds of iḍāfah in the matn, with an example of each?",
+          "questionArabic": "ما قسما الإضافة؟",
+          "correctAnswer": "ما يقدر باللام، نحو غلام زيد؛ وما يقدر بمن، نحو خاتم حديد",
+          "hint": "One is about belonging, the other about material."
+        },
+        {
+          "id": "makhfudat-l2-rq2",
+          "lessonId": "makhfudat-l2",
+          "type": "mcq",
+          "questionEnglish": "Which preposition is understood in بابُ ساجٍ?",
+          "options": [
+            "اللام",
+            "من",
+            "في"
+          ],
+          "correctAnswer": "من",
+          "hint": "Teak is what the door is made of."
+        },
+        {
+          "id": "makhfudat-l2-rq3",
+          "lessonId": "makhfudat-l2",
+          "type": "free",
+          "questionEnglish": "What iʿrāb does the second noun of an iḍāfah take?",
+          "correctAnswer": "Khafḍ, always.",
+          "hint": "It is why this chapter is here."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "makhfudat-l2-mem1",
+          "lessonId": "makhfudat-l2",
+          "order": 1,
+          "arabicText": "وَأَمَّا مَا يُخْفَضُ بِالْإِضَافَةِ، فَنَحْوُ قَوْلِكَ: \"غُلَامُ زَيْدٍ\" وَهُوَ عَلَى قِسْمَيْنِ: مَا يُقَدَّرُ بِاللَّامِ، وَمَا يُقَدَّرُ بِمِنْ،",
+          "translation": "As for what takes khafḍ by iḍāfah, it is like your saying \"the servant of Zayd\". It is of two kinds: what is estimated with the lām, and what is estimated with min."
+        },
+        {
+          "id": "makhfudat-l2-mem2",
+          "lessonId": "makhfudat-l2",
+          "order": 2,
+          "arabicText": "فَالَّذِي يُقَدَّرُ بِاللَّامِ، نَحْوُ: \"غُلَامُ زَيْدٍ\" وَالَّذِي يُقَدَّرُ بِمِنْ، نَحْوُ: \"ثَوْبُ خَزٍّ\" وَ\"بَابُ سَاجٍ\" وَ\"خَاتَمُ حَدِيدٍ\".",
+          "translation": "What is estimated with the lām is like \"the servant of Zayd\", and what is estimated with min is like \"a garment of silk\", \"a door of teak\" and \"a ring of iron\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "makhfudat-l2-irab1",
+          "lessonId": "makhfudat-l2",
+          "level": 3,
+          "sentenceArabic": "هَذَا خَاتَمُ حَدِيدٍ",
+          "translation": "This is an iron ring.",
+          "tokens": [
+            {
+              "word": "هَذَا",
+              "wordType": "اسم",
+              "role": "مبتدأ"
+            },
+            {
+              "word": "خَاتَمُ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "خَاتَمُ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "حَدِيدٍ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "حَدِيدٍ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "makhfudat-l2-irab2",
+          "lessonId": "makhfudat-l2",
+          "level": 4,
+          "sentenceArabic": "بَيْتُ الْمُعَلِّمِينَ وَاسِعٌ",
+          "translation": "The teachers' house is spacious.",
+          "tokens": [
+            {
+              "word": "بَيْتُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "بَيْتُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الْمُعَلِّمِينَ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُعَلِّمِينَ: مضاف إليه مجرور وعلامة جره الياء، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "وَاسِعٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "وَاسِعٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "makhfudat-l2-irab3",
+          "lessonId": "makhfudat-l2",
+          "level": 5,
+          "sentenceArabic": "قَرَأَ طُلَّابُ الْعِلْمِ مَتْنَ الْآجُرُّومِيَّةِ كُلَّهُ",
+          "translation": "The students of knowledge read the whole matn of al-Ājurrūmiyyah.",
+          "tokens": [
+            {
+              "word": "قَرَأَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "طُلَّابُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "طُلَّابُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "الْعِلْمِ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْعِلْمِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "مَتْنَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "مَتْنَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الْآجُرُّومِيَّةِ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْآجُرُّومِيَّةِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "كُلَّهُ",
+              "wordType": "اسم",
+              "role": "توكيد",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كُلَّهُ: توكيد منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

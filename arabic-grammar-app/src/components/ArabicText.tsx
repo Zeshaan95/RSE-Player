@@ -1,36 +1,26 @@
 import type { ReactNode } from 'react'
 
-interface ArabicTextProps {
+const SIZES = { sm: 'text-lg', base: 'text-xl', lg: 'text-2xl', xl: 'text-2xl sm:text-3xl' }
+
+interface Props {
   children: ReactNode
-  size?: 'sm' | 'base' | 'lg' | 'xl' | '2xl'
+  size?: keyof typeof SIZES
   className?: string
-  /** Use the wider line-height suited to multi-line matn passages. */
-  matn?: boolean
 }
 
-const sizeClasses: Record<NonNullable<ArabicTextProps['size']>, string> = {
-  sm: 'text-base',
-  base: 'text-xl',
-  lg: 'text-2xl',
-  xl: 'text-3xl',
-  '2xl': 'text-4xl',
-}
-
-export function ArabicText({ children, size = 'base', className = '', matn = false }: ArabicTextProps) {
+/** A block of Arabic. Set `matn` for passages of the original text, which need more line spacing. */
+export function ArabicText({ children, size = 'base', className = '', matn = false }: Props & { matn?: boolean }) {
   return (
-    <p
-      dir="rtl"
-      lang="ar"
-      className={`${matn ? 'matn-text' : 'font-arabic'} ${sizeClasses[size]} text-[var(--color-ink)] ${className}`}
-    >
+    <p dir="rtl" lang="ar" className={`arabic ${matn ? 'matn' : ''} ${SIZES[size]} ${className}`}>
       {children}
     </p>
   )
 }
 
+/** Arabic inside an English line. */
 export function ArabicInline({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <span dir="rtl" lang="ar" className={`font-arabic ${className}`}>
+    <span dir="rtl" lang="ar" className={`arabic ${className}`}>
       {children}
     </span>
   )

@@ -1,0 +1,303 @@
+{
+  "id": "nat",
+  "number": 10,
+  "titleArabic": "بَابُ النَّعْتِ",
+  "titleEnglish": "The Adjective (al-Naʿt)",
+  "description": "The first of the four followers, with the definite and the indefinite noun.",
+  "lessons": [
+    {
+      "id": "nat-l1",
+      "chapterId": "nat",
+      "order": 1,
+      "titleArabic": "النعت",
+      "titleEnglish": "The Adjective Follows Its Noun",
+      "matnArabic": "النَّعْتُ: تَابِعٌ لِلْمَنْعُوتِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ، وَتَنْكِيرِهِ، تَقُولُ: قَامَ زَيْدٌ الْعَاقِلُ، وَرَأَيْتُ زَيْدًا الْعَاقِلَ، وَمَرَرْتُ بِزَيْدٍ الْعَاقِلِ.",
+      "translation": "The adjective follows the noun it describes in its rafʿ, its naṣb, its khafḍ, its being definite and its being indefinite. You say: \"Zayd the sensible stood\", \"I saw Zayd the sensible\" and \"I passed by Zayd the sensible\".",
+      "explanation": "The adjective copies its noun. The matn lists five things it can copy, but only two apply at any one time: one of rafʿ, naṣb or khafḍ, and one of definite or indefinite. The three examples keep the same two words and change only what comes before them. This is also how you tell an adjective from a khabar: in الرجلُ العاقلُ both words are definite, so العاقل describes, while in الرجلُ عاقلٌ the second is indefinite, so it is news about him.",
+      "keyTerms": [
+        {
+          "id": "nat-l1-kt1",
+          "arabic": "النَّعْتُ",
+          "transliteration": "al-naʿt",
+          "english": "Adjective",
+          "definition": "A follower that describes the noun before it. Also called الصفة."
+        },
+        {
+          "id": "nat-l1-kt2",
+          "arabic": "الْمَنْعُوتُ",
+          "transliteration": "al-manʿūt",
+          "english": "The described noun",
+          "definition": "The noun that the adjective describes."
+        }
+      ],
+      "examples": [
+        {
+          "id": "nat-l1-ex1",
+          "lessonId": "nat-l1",
+          "arabicSentence": "جَاءَ الرَّجُلُ الْكَرِيمُ",
+          "translation": "The generous man came.",
+          "irabAnswer": "الْكَرِيمُ: نعت مرفوع وعلامة رفعه الضمة الظاهرة، لأنه تابع لمرفوع.",
+          "difficulty": 1
+        },
+        {
+          "id": "nat-l1-ex2",
+          "lessonId": "nat-l1",
+          "arabicSentence": "قَرَأْتُ كِتَابًا نَافِعًا",
+          "translation": "I read a useful book.",
+          "irabAnswer": "نَافِعًا: نعت منصوب وعلامة نصبه الفتحة الظاهرة، لأنه تابع لمنصوب.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "nat-l1-rq1",
+          "lessonId": "nat-l1",
+          "type": "free",
+          "questionEnglish": "In what does the adjective follow its noun?",
+          "questionArabic": "فيم يتبع النعت المنعوت؟",
+          "correctAnswer": "في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره",
+          "hint": "Three kinds of iʿrāb and two states."
+        },
+        {
+          "id": "nat-l1-rq2",
+          "lessonId": "nat-l1",
+          "type": "mcq",
+          "questionEnglish": "Complete: مررتُ برجلٍ ...",
+          "options": [
+            "كريمٌ",
+            "كريمٍ",
+            "الكريمِ"
+          ],
+          "correctAnswer": "كريمٍ",
+          "hint": "The noun is makhfūḍ and indefinite."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "nat-l1-mem1",
+          "lessonId": "nat-l1",
+          "order": 1,
+          "arabicText": "النَّعْتُ: تَابِعٌ لِلْمَنْعُوتِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ، وَتَنْكِيرِهِ،",
+          "translation": "The adjective follows the noun it describes in its rafʿ, its naṣb, its khafḍ, its being definite and its being indefinite."
+        },
+        {
+          "id": "nat-l1-mem2",
+          "lessonId": "nat-l1",
+          "order": 2,
+          "arabicText": "تَقُولُ: قَامَ زَيْدٌ الْعَاقِلُ، وَرَأَيْتُ زَيْدًا الْعَاقِلَ، وَمَرَرْتُ بِزَيْدٍ الْعَاقِلِ.",
+          "translation": "You say: \"Zayd the sensible stood\", \"I saw Zayd the sensible\" and \"I passed by Zayd the sensible\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "nat-l1-irab1",
+          "lessonId": "nat-l1",
+          "level": 3,
+          "sentenceArabic": "حَضَرَ الطَّالِبُ الْمُجْتَهِدُ",
+          "translation": "The hard-working student attended.",
+          "tokens": [
+            {
+              "word": "حَضَرَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الطَّالِبُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الطَّالِبُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الْمُجْتَهِدُ",
+              "wordType": "اسم",
+              "role": "نعت",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْمُجْتَهِدُ: نعت مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "nat-l1-irab2",
+          "lessonId": "nat-l1",
+          "level": 4,
+          "sentenceArabic": "رَأَيْتُ رَجُلَيْنِ طَوِيلَيْنِ",
+          "translation": "I saw two tall men.",
+          "tokens": [
+            {
+              "word": "رَأَيْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "رَجُلَيْنِ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه مثنى",
+              "fullIrab": "رَجُلَيْنِ: مفعول به منصوب وعلامة نصبه الياء، لأنه مثنى."
+            },
+            {
+              "word": "طَوِيلَيْنِ",
+              "wordType": "اسم",
+              "role": "نعت",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه مثنى",
+              "fullIrab": "طَوِيلَيْنِ: نعت منصوب وعلامة نصبه الياء، لأنه مثنى."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat-l2",
+      "chapterId": "nat",
+      "order": 2,
+      "titleArabic": "المعرفة والنكرة",
+      "titleEnglish": "Definite and Indefinite",
+      "matnArabic": "وَالْمَعْرِفَةُ خَمْسَةُ أَشْيَاءَ: الِاسْمُ الْمُضْمَرُ، نَحْوُ: أَنَا، وَأَنْتَ، وَالِاسْمُ الْعَلَمُ، نَحْوُ: زَيْدٍ وَمَكَّةَ، وَالِاسْمُ الْمُبْهَمُ، نَحْوُ: هَذَا وَهَذِهِ وَهَؤُلَاءِ، وَالِاسْمُ الَّذِي فِيهِ الْأَلِفُ وَاللَّامُ، نَحْوُ: الرَّجُلِ وَالْغُلَامِ، وَمَا أُضِيفَ إِلَى وَاحِدٍ مِنْ هَذِهِ الْأَرْبَعَةِ. وَالنَّكِرَةُ: كُلُّ اسْمٍ شَائِعٍ فِي جِنْسِهِ لَا يَخْتَصُّ بِهِ وَاحِدٌ دُونَ آخَرَ، وَتَقْرِيبُهُ كُلُّ مَا صَلَحَ دُخُولُ الْأَلِفِ وَاللَّامِ عَلَيْهِ، نَحْوُ: الرَّجُلِ وَالْفَرَسِ.",
+      "translation": "The definite is five things: the pronoun, such as \"I\" and \"you\"; the proper name, such as Zayd and Makkah; the pointing noun, such as \"this\" and \"these\"; the noun with alif-lām, such as \"the man\" and \"the boy\"; and what is joined in iḍāfah to one of these four. The indefinite is every noun that is general within its kind and does not single out one rather than another. A simple test is: whatever can accept alif-lām, such as \"man\" and \"horse\".",
+      "explanation": "The adjective has to match its noun in being definite or indefinite, so Ibn Ājurrūm stops to explain the two. Everything definite falls under five headings, and the fifth depends on the first four: كتابُ زيدٍ is definite because زيد is. For the indefinite he gives a definition and then a quick test: if you can add الـ to the word, it was indefinite before you added it.",
+      "keyTerms": [
+        {
+          "id": "nat-l2-kt1",
+          "arabic": "الْمَعْرِفَةُ",
+          "transliteration": "al-maʿrifah",
+          "english": "Definite noun",
+          "definition": "A noun that points to something specific."
+        },
+        {
+          "id": "nat-l2-kt2",
+          "arabic": "النَّكِرَةُ",
+          "transliteration": "al-nakirah",
+          "english": "Indefinite noun",
+          "definition": "A noun that could refer to any member of its kind."
+        },
+        {
+          "id": "nat-l2-kt3",
+          "arabic": "الْعَلَمُ",
+          "transliteration": "al-ʿalam",
+          "english": "Proper name",
+          "definition": "The name of a person or place."
+        },
+        {
+          "id": "nat-l2-kt4",
+          "arabic": "الْمُبْهَمُ",
+          "transliteration": "al-mubham",
+          "english": "Pointing noun",
+          "definition": "Here: words such as هذا and هؤلاء."
+        }
+      ],
+      "examples": [
+        {
+          "id": "nat-l2-ex1",
+          "lessonId": "nat-l2",
+          "arabicSentence": "كِتَابُ زَيْدٍ جَدِيدٌ",
+          "translation": "Zayd's book is new. (definite by iḍāfah)",
+          "irabAnswer": "كِتَابُ: مبتدأ مرفوع. زَيْدٍ: مضاف إليه مجرور. جَدِيدٌ: خبر مرفوع.",
+          "difficulty": 2
+        },
+        {
+          "id": "nat-l2-ex2",
+          "lessonId": "nat-l2",
+          "arabicSentence": "هَذَا رَجُلٌ",
+          "translation": "This is a man. (a definite word, then an indefinite one)",
+          "irabAnswer": "هَذَا: اسم إشارة مبني في محل رفع مبتدأ. رَجُلٌ: خبر مرفوع.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "nat-l2-rq1",
+          "lessonId": "nat-l2",
+          "type": "free",
+          "questionEnglish": "Name the five kinds of definite noun.",
+          "questionArabic": "ما المعرفة؟",
+          "correctAnswer": "المضمر، والعلم، والمبهم، والذي فيه الألف واللام، وما أضيف إلى واحد من هذه الأربعة",
+          "hint": "Pronoun, name, pointing, prefix, and joining."
+        },
+        {
+          "id": "nat-l2-rq2",
+          "lessonId": "nat-l2",
+          "type": "free",
+          "questionEnglish": "What quick test shows that a noun is indefinite?",
+          "correctAnswer": "That it can accept the alif and lām.",
+          "hint": "Try adding something to the front."
+        },
+        {
+          "id": "nat-l2-rq3",
+          "lessonId": "nat-l2",
+          "type": "mcq",
+          "questionEnglish": "Why is كتاب definite in كتابُ زيدٍ?",
+          "options": [
+            "It has alif-lām",
+            "It is joined to a proper name",
+            "It is a proper name"
+          ],
+          "correctAnswer": "It is joined to a proper name",
+          "hint": "It is the fifth kind."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "nat-l2-mem1",
+          "lessonId": "nat-l2",
+          "order": 1,
+          "arabicText": "وَالْمَعْرِفَةُ خَمْسَةُ أَشْيَاءَ: الِاسْمُ الْمُضْمَرُ، نَحْوُ: أَنَا، وَأَنْتَ، وَالِاسْمُ الْعَلَمُ، نَحْوُ: زَيْدٍ وَمَكَّةَ، وَالِاسْمُ الْمُبْهَمُ، نَحْوُ: هَذَا وَهَذِهِ وَهَؤُلَاءِ، وَالِاسْمُ الَّذِي فِيهِ الْأَلِفُ وَاللَّامُ، نَحْوُ: الرَّجُلِ وَالْغُلَامِ، وَمَا أُضِيفَ إِلَى وَاحِدٍ مِنْ هَذِهِ الْأَرْبَعَةِ.",
+          "translation": "The definite is five things: the pronoun, such as \"I\" and \"you\"; the proper name, such as Zayd and Makkah; the pointing noun, such as \"this\" and \"these\"; the noun with alif-lām, such as \"the man\" and \"the boy\"; and what is joined in iḍāfah to one of these four."
+        },
+        {
+          "id": "nat-l2-mem2",
+          "lessonId": "nat-l2",
+          "order": 2,
+          "arabicText": "وَالنَّكِرَةُ: كُلُّ اسْمٍ شَائِعٍ فِي جِنْسِهِ لَا يَخْتَصُّ بِهِ وَاحِدٌ دُونَ آخَرَ، وَتَقْرِيبُهُ كُلُّ مَا صَلَحَ دُخُولُ الْأَلِفِ وَاللَّامِ عَلَيْهِ، نَحْوُ: الرَّجُلِ وَالْفَرَسِ.",
+          "translation": "The indefinite is every noun that is general within its kind and does not single out one rather than another. A simple test is: whatever can accept alif-lām, such as \"man\" and \"horse\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "nat-l2-irab1",
+          "lessonId": "nat-l2",
+          "level": 4,
+          "sentenceArabic": "بَابُ الْمَسْجِدِ مَفْتُوحٌ",
+          "translation": "The door of the mosque is open.",
+          "tokens": [
+            {
+              "word": "بَابُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "بَابُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الْمَسْجِدِ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْمَسْجِدِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "مَفْتُوحٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "مَفْتُوحٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

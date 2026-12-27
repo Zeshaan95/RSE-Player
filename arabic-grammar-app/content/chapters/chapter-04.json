@@ -1,39 +1,551 @@
 {
   "id": "ch4",
   "number": 4,
-  "titleArabic": "فَصْلٌ: الْأَفْعَالُ",
-  "titleEnglish": "Section: The Types of Verbs",
-  "description": "The three tenses of the Arabic verb, and which of them are declinable (muʿrab) versus fixed (mabnī).",
+  "titleArabic": "بَابُ الْأَفْعَالِ",
+  "titleEnglish": "The Chapter of Verbs",
+  "description": "The three kinds of verb, and the particles that put the present tense into naṣb and jazm.",
   "lessons": [
     {
       "id": "ch4-l1",
       "chapterId": "ch4",
       "order": 1,
       "titleArabic": "أنواع الفعل",
-      "titleEnglish": "The Three Types of Verb",
-      "matnArabic": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوَ: ضَرَبَ، يَضْرِبُ، اضْرِبْ. فَالْمَاضِي مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ مَجْزُومٌ أَبَدًا. وَالْمُضَارِعُ مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ، وَهِيَ: الْهَمْزَةُ، وَالنُّونُ، وَالْيَاءُ، وَالتَّاءُ، وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.",
-      "translation": "Verbs are three: past (māḍī), present (muḍāriʿ), and imperative (amr) - for example: ḍaraba (he struck), yaḍribu (he strikes), iḍrib (strike!). The past-tense verb always ends in a fatḥah. The imperative is always in jazm. The present-tense verb is that which begins with one of the four additional letters - the hamzah, the nūn, the yāʾ, and the tāʾ - and it is always in rafʿ until a naṣb-causing or jazm-causing particle enters upon it.",
-      "explanation": "This section connects the case system of the last two chapters to real verb forms. The past tense is mabnī (fixed) on a fatḥah and never changes regardless of context - it is outside the iʿrāb system entirely. The imperative is likewise fixed, always majzūm in form. Only the present tense (muḍāriʿ) is muʿrab (declinable) and actually moves between rafʿ, naṣb, and jazm depending on what precedes it - which is exactly why chapters 2 and 3 kept referring to 'الفعل المضارع' specifically. The four letters that mark a present-tense verb are traditionally memorised with the mnemonic word أَنَيْتُ (hamzah-nūn-yāʾ-tāʾ).",
+      "titleEnglish": "The Three Kinds of Verb",
+      "matnArabic": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ. فَالْمَاضِي: مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ: مَجْزُومٌ أَبَدًا. وَالْمُضَارِعُ: مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ الَّتِي يَجْمَعُهَا قَوْلُكَ: \"أَنَيْتُ\" وَهُوَ مَرْفُوعٌ أَبَدًا، حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.",
+      "translation": "Verbs are three: past, present and command, such as: ḍaraba, yaḍribu and iḍrib. The past always ends in fatḥah. The command is always majzūm. The present is that which begins with one of the four added letters gathered in your saying \"anaytu\". It is always marfūʿ, until a nāṣib or a jāzim enters upon it.",
+      "explanation": "The past tense ends in a fatḥah, as in ضَرَبَ. When a pronoun changes how the ending sounds, as in ضَرَبْتُ or ضَرَبُوا, commentators say the fatḥah is estimated. The present tense begins with one of the letters of أَنَيْتُ (hamzah, nūn, yāʾ, tāʾ) and stays marfūʿ until a nāṣib or jāzim enters upon it. Grammarians differ about the command. Ibn Ājurrūm calls it majzūm, which is the view of the Kūfan school. The Baṣran school, followed by most textbooks, calls it mabnī (fixed), on the same sign its present tense would take in jazm. Both describe the same form, اِضْرِبْ. Learn the matn as written, and expect to meet the other term elsewhere.",
       "keyTerms": [
-        { "id": "kt-madi", "arabic": "الْمَاضِي", "transliteration": "al-māḍī", "english": "Past tense", "definition": "Always mabnī (fixed) on a fatḥah; not part of the iʿrāb system." },
-        { "id": "kt-mudari", "arabic": "الْمُضَارِعُ", "transliteration": "al-muḍāriʿ", "english": "Present tense", "definition": "The only muʿrab (declinable) verb form; defaults to rafʿ until a naṣb- or jazm-particle enters." },
-        { "id": "kt-amr", "arabic": "الْأَمْرُ", "transliteration": "al-amr", "english": "Imperative", "definition": "Always mabnī, in the jazm form." },
-        { "id": "kt-zawaid", "arabic": "الزَّوَائِدُ الْأَرْبَعُ", "transliteration": "al-zawāʾid al-arbaʿ", "english": "The four additional letters", "definition": "أ ن ي ت - the letters that begin every present-tense verb, mnemonic: أنيت." }
+        {
+          "id": "kt-madi",
+          "arabic": "الْمَاضِي",
+          "transliteration": "al-māḍī",
+          "english": "Past tense",
+          "definition": "The verb of a completed action. Its ending is always a fatḥah, spoken or estimated."
+        },
+        {
+          "id": "kt-mudari",
+          "arabic": "الْمُضَارِعُ",
+          "transliteration": "al-muḍāriʿ",
+          "english": "Present tense",
+          "definition": "The only muʿrab (declinable) verb form; defaults to rafʿ until a naṣb- or jazm-particle enters."
+        },
+        {
+          "id": "kt-amr",
+          "arabic": "الْأَمْرُ",
+          "transliteration": "al-amr",
+          "english": "Imperative",
+          "definition": "The verb of command. Ibn Ājurrūm calls it majzūm, following the Kūfans; the Baṣrans call it mabnī."
+        },
+        {
+          "id": "kt-zawaid",
+          "arabic": "الزَّوَائِدُ الْأَرْبَعُ",
+          "transliteration": "al-zawāʾid al-arbaʿ",
+          "english": "The four additional letters",
+          "definition": "أ ن ي ت - the letters that begin every present-tense verb, mnemonic: أنيت."
+        }
       ],
       "examples": [
-        { "id": "ch4-l1-ex1", "lessonId": "ch4-l1", "arabicSentence": "ضَرَبَ / يَضْرِبُ / اضْرِبْ", "translation": "He struck / he strikes / strike! - the same root in all three tenses.", "difficulty": 1 },
-        { "id": "ch4-l1-ex2", "lessonId": "ch4-l1", "arabicSentence": "لَمْ يَضْرِبْ", "translation": "He did not strike - the present tense verb yaḍribu has moved from rafʿ into jazm because of لم.", "irabAnswer": "يَضْرِبْ: فعلٌ مضارعٌ مجزومٌ بـ«لم» وعلامة جزمه السكون.", "difficulty": 2 }
+        {
+          "id": "ch4-l1-ex1",
+          "lessonId": "ch4-l1",
+          "arabicSentence": "ضَرَبَ / يَضْرِبُ / اضْرِبْ",
+          "translation": "He struck / he strikes / strike! - the same root in all three tenses.",
+          "difficulty": 1
+        },
+        {
+          "id": "ch4-l1-ex2",
+          "lessonId": "ch4-l1",
+          "arabicSentence": "لَمْ يَضْرِبْ",
+          "translation": "He did not strike - the present tense verb yaḍribu has moved from rafʿ into jazm because of لم.",
+          "irabAnswer": "يَضْرِبْ: فعلٌ مضارعٌ مجزومٌ بـ«لم» وعلامة جزمه السكون.",
+          "difficulty": 2
+        }
       ],
       "recallQuestions": [
-        { "id": "ch4-l1-rq1", "lessonId": "ch4-l1", "type": "free", "questionEnglish": "What are the three tenses of the Arabic verb?", "correctAnswer": "ماضٍ، ومضارعٌ، وأمرٌ (past, present, and imperative)." },
-        { "id": "ch4-l1-rq2", "lessonId": "ch4-l1", "type": "mcq", "questionEnglish": "Which verb tense is the only one that is muʿrab (declinable, i.e. participates in iʿrāb)?", "options": ["الماضي", "المضارع", "الأمر", "None of them"], "correctAnswer": "المضارع" },
-        { "id": "ch4-l1-rq3", "lessonId": "ch4-l1", "type": "free", "questionEnglish": "What are the four letters that always begin a present-tense verb, and what is the mnemonic word for them?", "correctAnswer": "الهمزة، والنون، والياء، والتاء - mnemonic: أَنَيْتُ." }
+        {
+          "id": "ch4-l1-rq1",
+          "lessonId": "ch4-l1",
+          "type": "free",
+          "questionEnglish": "What are the three tenses of the Arabic verb?",
+          "correctAnswer": "ماضٍ، ومضارعٌ، وأمرٌ (past, present, and imperative).",
+          "hint": "Yesterday, now, and an order."
+        },
+        {
+          "id": "ch4-l1-rq2",
+          "lessonId": "ch4-l1",
+          "type": "mcq",
+          "questionEnglish": "Which verb is marfūʿ until a nāṣib or a jāzim enters upon it?",
+          "options": [
+            "الماضي",
+            "المضارع",
+            "الأمر"
+          ],
+          "correctAnswer": "المضارع",
+          "hint": "Its ending is the one that keeps changing."
+        },
+        {
+          "id": "ch4-l1-rq3",
+          "lessonId": "ch4-l1",
+          "type": "free",
+          "questionEnglish": "Which four letters can begin a present-tense verb, and which word gathers them?",
+          "correctAnswer": "الهمزة، والنون، والياء، والتاء - mnemonic: أَنَيْتُ.",
+          "hint": "The word is four letters long and starts with hamzah."
+        }
       ],
       "memorisationSections": [
-        { "id": "ch4-l1-mem1", "lessonId": "ch4-l1", "order": 1, "arabicText": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوَ: ضَرَبَ، يَضْرِبُ، اضْرِبْ. فَالْمَاضِي مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ مَجْزُومٌ أَبَدًا.", "translation": "Verbs are three: past, present, and imperative - e.g. ḍaraba, yaḍribu, iḍrib. The past always ends in a fatḥah. The imperative is always in jazm." },
-        { "id": "ch4-l1-mem2", "lessonId": "ch4-l1", "order": 2, "arabicText": "وَالْمُضَارِعُ مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ، وَهِيَ: الْهَمْزَةُ، وَالنُّونُ، وَالْيَاءُ، وَالتَّاءُ، وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.", "translation": "The present tense begins with one of the four additional letters - hamzah, nūn, yāʾ, tāʾ - and is always in rafʿ until a naṣb- or jazm-particle enters upon it." }
+        {
+          "id": "ch4-l1-mem1",
+          "lessonId": "ch4-l1",
+          "order": 1,
+          "arabicText": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ.",
+          "translation": "Verbs are three: past, present and command, such as: ḍaraba, yaḍribu and iḍrib."
+        },
+        {
+          "id": "ch4-l1-mem2",
+          "lessonId": "ch4-l1",
+          "order": 2,
+          "arabicText": "فَالْمَاضِي: مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ: مَجْزُومٌ أَبَدًا.",
+          "translation": "The past always ends in fatḥah. The command is always majzūm."
+        },
+        {
+          "id": "ch4-l1-mem3",
+          "lessonId": "ch4-l1",
+          "order": 3,
+          "arabicText": "وَالْمُضَارِعُ: مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ الَّتِي يَجْمَعُهَا قَوْلُكَ: \"أَنَيْتُ\" وَهُوَ مَرْفُوعٌ أَبَدًا، حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.",
+          "translation": "The present is that which begins with one of the four added letters gathered in your saying \"anaytu\". It is always marfūʿ, until a nāṣib or a jāzim enters upon it."
+        }
       ],
-      "irabExercises": []
+      "irabExercises": [
+        {
+          "id": "ch4-l1-irab1",
+          "lessonId": "ch4-l1",
+          "level": 2,
+          "sentenceArabic": "يَقْرَأُ الْوَلَدُ",
+          "translation": "The boy reads.",
+          "tokens": [
+            {
+              "word": "يَقْرَأُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يَقْرَأُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "الْوَلَدُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْوَلَدُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch4-l1-irab2",
+          "lessonId": "ch4-l1",
+          "level": 4,
+          "sentenceArabic": "يَضْرِبُ زَيْدٌ عَمْرًا",
+          "translation": "Zayd strikes ʿAmr.",
+          "tokens": [
+            {
+              "word": "يَضْرِبُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يَضْرِبُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "عَمْرًا",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "عَمْرًا: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4-l2",
+      "chapterId": "ch4",
+      "order": 2,
+      "titleArabic": "النواصب",
+      "titleEnglish": "The Ten That Give Naṣb",
+      "matnArabic": "فَالنَّوَاصِبُ عَشَرَةٌ، وَهِيَ: أَنْ، وَلَنْ، وَإِذَنْ، وَكَيْ، وَلَامُ كَيْ، وَلَامُ الْجُحُودِ، وَحَتَّى، وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ، وَأَوْ.",
+      "translation": "The nawāṣib are ten: an, lan, idhan, kay, the lām of kay, the lām of denial, ḥattā, the answer with fāʾ and with wāw, and aw.",
+      "explanation": "A nāṣib puts the present-tense verb into naṣb. The first four do this themselves: أَنْ (that), لَنْ (will not), إِذَنْ (in that case) and كَيْ (so that). For the other six, the Baṣran grammarians say a hidden أَنْ does the work, while Ibn Ājurrūm lists them all together. The lām of kay gives a reason, as in جِئْتُ لِأَتَعَلَّمَ. The lām of denial comes after a negated كان, as in لَمْ يَكُنْ زَيْدٌ لِيَكْذِبَ. The fāʾ and wāw count when they answer a request or a negation, as in اُدْرُسْ فَتَنْجَحَ.",
+      "keyTerms": [
+        {
+          "id": "ch4-l2-kt1",
+          "arabic": "النَّاصِبُ",
+          "transliteration": "al-nāṣib",
+          "english": "That which gives naṣb",
+          "definition": "A particle that puts the present-tense verb into naṣb."
+        },
+        {
+          "id": "ch4-l2-kt2",
+          "arabic": "لَامُ كَيْ",
+          "transliteration": "lām kay",
+          "english": "The lām of reason",
+          "definition": "A lām meaning \"so that\", as in لِأَتَعَلَّمَ."
+        },
+        {
+          "id": "ch4-l2-kt3",
+          "arabic": "لَامُ الْجُحُودِ",
+          "transliteration": "lām al-juḥūd",
+          "english": "The lām of denial",
+          "definition": "A lām that comes after a negated كان."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch4-l2-ex1",
+          "lessonId": "ch4-l2",
+          "arabicSentence": "لَنْ أَكْذِبَ",
+          "translation": "I will not lie.",
+          "irabAnswer": "أَكْذِبَ: فعل مضارع منصوب بـ«لن» وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ch4-l2-ex2",
+          "lessonId": "ch4-l2",
+          "arabicSentence": "جِئْتُ لِأَتَعَلَّمَ",
+          "translation": "I came to learn.",
+          "irabAnswer": "أَتَعَلَّمَ: فعل مضارع منصوب بعد لام كي وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch4-l2-ex3",
+          "lessonId": "ch4-l2",
+          "arabicSentence": "لَمْ يَكُنْ زَيْدٌ لِيَكْذِبَ",
+          "translation": "Zayd was not one to lie.",
+          "irabAnswer": "يَكْذِبَ: فعل مضارع منصوب بعد لام الجحود وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 4
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch4-l2-rq1",
+          "lessonId": "ch4-l2",
+          "type": "free",
+          "questionEnglish": "List the ten nawāṣib.",
+          "questionArabic": "ما النواصب؟",
+          "correctAnswer": "أن، ولن، وإذن، وكي، ولام كي، ولام الجحود، وحتى، والجواب بالفاء والواو، وأو",
+          "hint": "Four particles, two lāms, one \"until\", two answers, and one \"or\"."
+        },
+        {
+          "id": "ch4-l2-rq2",
+          "lessonId": "ch4-l2",
+          "type": "mcq",
+          "questionEnglish": "Which of these puts the present tense into naṣb?",
+          "options": [
+            "لم",
+            "لن",
+            "قد"
+          ],
+          "correctAnswer": "لن",
+          "hint": "It negates the future."
+        },
+        {
+          "id": "ch4-l2-rq3",
+          "lessonId": "ch4-l2",
+          "type": "free",
+          "questionEnglish": "When is a lām called the lām of denial (لام الجحود)?",
+          "correctAnswer": "When it comes after a negated كان, as in لم يكن زيد ليكذب.",
+          "hint": "Look for a form of كان before it."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch4-l2-mem1",
+          "lessonId": "ch4-l2",
+          "order": 1,
+          "arabicText": "فَالنَّوَاصِبُ عَشَرَةٌ، وَهِيَ: أَنْ، وَلَنْ، وَإِذَنْ، وَكَيْ، وَلَامُ كَيْ، وَلَامُ الْجُحُودِ، وَحَتَّى، وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ، وَأَوْ.",
+          "translation": "The nawāṣib are ten: an, lan, idhan, kay, the lām of kay, the lām of denial, ḥattā, the answer with fāʾ and with wāw, and aw."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch4-l2-irab1",
+          "lessonId": "ch4-l2",
+          "level": 2,
+          "sentenceArabic": "أُرِيدُ أَنْ أَفْهَمَ",
+          "translation": "I want to understand.",
+          "tokens": [
+            {
+              "word": "أُرِيدُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "أُرِيدُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "أَنْ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "أَفْهَمَ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "أَفْهَمَ: فعل مضارع منصوب بـ«أن» وعلامة نصبه الفتحة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            }
+          ]
+        },
+        {
+          "id": "ch4-l2-irab2",
+          "lessonId": "ch4-l2",
+          "level": 4,
+          "sentenceArabic": "لَنْ يُهْمِلَ الطَّالِبُ الدَّرْسَ",
+          "translation": "The student will not neglect the lesson.",
+          "tokens": [
+            {
+              "word": "لَنْ",
+              "wordType": "حرف",
+              "role": "حرف نصب"
+            },
+            {
+              "word": "يُهْمِلَ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يُهْمِلَ: فعل مضارع منصوب بـ«لن» وعلامة نصبه الفتحة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "الطَّالِبُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الطَّالِبُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الدَّرْسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4-l3",
+      "chapterId": "ch4",
+      "order": 3,
+      "titleArabic": "الجوازم",
+      "titleEnglish": "The Eighteen That Give Jazm",
+      "matnArabic": "وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ: لَمْ، لَمَّا، أَلَمْ، أَلَمَّا، وَلَامُ الْأَمْرِ وَالدُّعَاءِ، وَ\"لَا\" فِي النَّهْيِ وَالدُّعَاءِ، وَإِنْ، وَمَا، وَمَنْ، وَمَهْمَا، وَإِذْمَا، وَأَيٌّ، وَمَتَى، وَأَيَّانَ، وَأَيْنَ، وَأَنَّى، وَحَيْثُمَا، وَكَيْفَمَا، وَإِذَا فِي الشِّعْرِ خَاصَّةً.",
+      "translation": "The jawāzim are eighteen: lam, lammā, alam, alammā, the lām of command and supplication, and \"lā\" in prohibition and supplication; and in, mā, man, mahmā, idhmā, ayy, matā, ayyāna, ayna, annā, ḥaythumā and kayfamā; and idhā, in poetry only.",
+      "explanation": "The jawāzim fall into two groups. The first six put one verb into jazm: لم and لمّا with their question forms ألم and ألمّا, then the lām of command and the لا of prohibition. The rest are words of condition, and they put two verbs into jazm: the condition and its answer, as in إِنْ تَدْرُسْ تَنْجَحْ. Counting up to كيفما gives eighteen. إذا stands apart, because it gives jazm only in poetry.",
+      "keyTerms": [
+        {
+          "id": "ch4-l3-kt1",
+          "arabic": "الْجَازِمُ",
+          "transliteration": "al-jāzim",
+          "english": "That which gives jazm",
+          "definition": "A word that puts the present-tense verb into jazm."
+        },
+        {
+          "id": "ch4-l3-kt2",
+          "arabic": "لَا النَّاهِيَةُ",
+          "transliteration": "lā al-nāhiyah",
+          "english": "The lā of prohibition",
+          "definition": "The لا in \"do not\", as in لا تكذبْ."
+        },
+        {
+          "id": "ch4-l3-kt3",
+          "arabic": "الشَّرْطُ",
+          "transliteration": "al-sharṭ",
+          "english": "Condition",
+          "definition": "An \"if\" structure in which two verbs take jazm."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch4-l3-ex1",
+          "lessonId": "ch4-l3",
+          "arabicSentence": "لَا تَكْذِبْ",
+          "translation": "Do not lie.",
+          "irabAnswer": "تَكْذِبْ: فعل مضارع مجزوم بـ«لا» الناهية وعلامة جزمه السكون.",
+          "difficulty": 1
+        },
+        {
+          "id": "ch4-l3-ex2",
+          "lessonId": "ch4-l3",
+          "arabicSentence": "إِنْ تَدْرُسْ تَنْجَحْ",
+          "translation": "If you study, you will succeed.",
+          "irabAnswer": "تَدْرُسْ: فعل الشرط، مجزوم وعلامة جزمه السكون. تَنْجَحْ: جواب الشرط، مجزوم وعلامة جزمه السكون.",
+          "difficulty": 3
+        },
+        {
+          "id": "ch4-l3-ex3",
+          "lessonId": "ch4-l3",
+          "arabicSentence": "مَنْ يَجْتَهِدْ يَنْجَحْ",
+          "translation": "Whoever works hard succeeds.",
+          "irabAnswer": "يَجْتَهِدْ: فعل الشرط، مجزوم بـ«من». يَنْجَحْ: جواب الشرط، مجزوم.",
+          "difficulty": 4
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch4-l3-rq1",
+          "lessonId": "ch4-l3",
+          "type": "free",
+          "questionEnglish": "Which jawāzim put only one verb into jazm?",
+          "correctAnswer": "لم، ولما، وألم، وألما، ولام الأمر والدعاء، ولا في النهي والدعاء",
+          "hint": "They are the six at the start of the list."
+        },
+        {
+          "id": "ch4-l3-rq2",
+          "lessonId": "ch4-l3",
+          "type": "mcq",
+          "questionEnglish": "How many verbs does إِنْ put into jazm?",
+          "options": [
+            "One",
+            "Two",
+            "None"
+          ],
+          "correctAnswer": "Two",
+          "hint": "There is a condition and an answer."
+        },
+        {
+          "id": "ch4-l3-rq3",
+          "lessonId": "ch4-l3",
+          "type": "free",
+          "questionEnglish": "Which jāzim works only in poetry?",
+          "correctAnswer": "إذا",
+          "hint": "It is the last word in the list."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch4-l3-mem1",
+          "lessonId": "ch4-l3",
+          "order": 1,
+          "arabicText": "وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ: لَمْ، لَمَّا، أَلَمْ، أَلَمَّا، وَلَامُ الْأَمْرِ وَالدُّعَاءِ، وَ\"لَا\" فِي النَّهْيِ وَالدُّعَاءِ،",
+          "translation": "The jawāzim are eighteen: lam, lammā, alam, alammā, the lām of command and supplication, and \"lā\" in prohibition and supplication;"
+        },
+        {
+          "id": "ch4-l3-mem2",
+          "lessonId": "ch4-l3",
+          "order": 2,
+          "arabicText": "وَإِنْ، وَمَا، وَمَنْ، وَمَهْمَا، وَإِذْمَا، وَأَيٌّ، وَمَتَى، وَأَيَّانَ، وَأَيْنَ، وَأَنَّى، وَحَيْثُمَا، وَكَيْفَمَا، وَإِذَا فِي الشِّعْرِ خَاصَّةً.",
+          "translation": "and in, mā, man, mahmā, idhmā, ayy, matā, ayyāna, ayna, annā, ḥaythumā and kayfamā; and idhā, in poetry only."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch4-l3-irab1",
+          "lessonId": "ch4-l3",
+          "level": 2,
+          "sentenceArabic": "لَا تَلْعَبْ فِي الدَّرْسِ",
+          "translation": "Do not play in the lesson.",
+          "tokens": [
+            {
+              "word": "لَا",
+              "wordType": "حرف",
+              "role": "حرف جزم"
+            },
+            {
+              "word": "تَلْعَبْ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مجزوم",
+              "sign": "السكون",
+              "reason": "لأنه فعل مضارع صحيح الآخر",
+              "fullIrab": "تَلْعَبْ: فعل مضارع مجزوم بـ«لا» الناهية وعلامة جزمه السكون، لأنه فعل مضارع صحيح الآخر."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الدَّرْسِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch4-l3-irab2",
+          "lessonId": "ch4-l3",
+          "level": 5,
+          "sentenceArabic": "إِنْ تَجْتَهِدُوا تَنْجَحُوا فِي الِامْتِحَانِ",
+          "translation": "If you (pl.) work hard, you will succeed in the exam.",
+          "tokens": [
+            {
+              "word": "إِنْ",
+              "wordType": "حرف",
+              "role": "حرف جزم"
+            },
+            {
+              "word": "تَجْتَهِدُوا",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مجزوم",
+              "sign": "الحذف",
+              "reason": "لأنه من الأفعال الخمسة",
+              "fullIrab": "تَجْتَهِدُوا: فعل مضارع مجزوم بـ«إن» وعلامة جزمه حذف النون، لأنه من الأفعال الخمسة."
+            },
+            {
+              "word": "تَنْجَحُوا",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مجزوم",
+              "sign": "الحذف",
+              "reason": "لأنه من الأفعال الخمسة",
+              "fullIrab": "تَنْجَحُوا: فعل مضارع مجزوم بـ«إن» وعلامة جزمه حذف النون، لأنه من الأفعال الخمسة."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الِامْتِحَانِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الِامْتِحَانِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

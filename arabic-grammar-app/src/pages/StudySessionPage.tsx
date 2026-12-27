@@ -1,379 +1,203 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { ArabicText } from '@/components/ArabicText'
-import { ReviewRunner } from '@/components/ReviewRunner'
-import { MemorisationConfidenceButtons } from '@/components/ConfidenceButtons'
-import { compareRecall } from '@/lib/textCompare'
-import { memorisationConfidenceToRating } from '@/lib/srs'
-import { buildReviewQueue } from '@/lib/reviewQueue'
-import { buildRunnerCard, type RunnerCard } from '@/lib/reviewRunner'
-import { getNextLesson } from '@/lib/content'
-import { useReviewStore } from '@/store/reviewStore'
+import { ArabicInline } from '@/components/ArabicText'
+import { LessonContent } from '@/components/LessonContent'
+import { StudyRunner } from '@/components/StudyRunner'
+import { Message, PageHeader } from '@/components/ui'
+import { irabCards, memorisationCards, recallCards, type StudyCardData } from '@/lib/cards'
+import { getLesson, getNextLesson } from '@/lib/content'
+import { guidedPrompts } from '@/lib/irabPractice'
+import { buildReviewSession, usableItems } from '@/lib/reviewQueue'
+import { useBookmarksStore } from '@/store/bookmarksStore'
 import { useProgressStore } from '@/store/progressStore'
-import { useSessionStore } from '@/store/sessionStore'
-import type { StudySessionStep } from '@/types'
+import { itemId, useReviewStore } from '@/store/reviewStore'
+import { isResumable, useSessionStore } from '@/store/sessionStore'
+import { useSettingsStore } from '@/store/settingsStore'
+import type { Lesson, StudySession, StudySessionStep } from '@/types'
 
-const STEP_ORDER: StudySessionStep[] = ['review', 'new_lesson', 'memorisation', 'grammar_recall', 'irab', 'reflection']
+const STEPS: { id: StudySessionStep; label: string }[] = [
+  { id: 'review', label: 'Review' },
+  { id: 'new_lesson', label: 'New lesson' },
+  { id: 'memorisation', label: 'Memorise' },
+  { id: 'grammar_recall', label: 'Recall' },
+  { id: 'irab', label: 'Iʿrāb' },
+  { id: 'reflection', label: 'Reflect' },
+]
 
-const STEP_LABELS: Record<StudySessionStep, string> = {
-  review: '1. Review',
-  new_lesson: '2. New lesson',
-  memorisation: '3. Memorisation',
-  grammar_recall: '4. Grammar recall',
-  irab: '5. Iʿrāb',
-  reflection: '6. Reflection',
+const dueNow = () =>
+  buildReviewSession(
+    usableItems(useReviewStore.getState().items),
+    useBookmarksStore.getState().bookmarks,
+    useSettingsStore.getState().reviewSessionSizes,
+  )
+
+function startSession() {
+  const lesson = getNextLesson(useProgressStore.getState().lessonsCompleted)
+  const step = dueNow().length > 0 ? 'review' : lesson ? 'new_lesson' : 'reflection'
+  useSessionStore.getState().start(lesson?.id ?? null, step)
+}
+
+/** The cards of a step that have not been answered yet in this session. */
+function remainingCards(session: StudySession, lesson: Lesson | undefined): StudyCardData[] {
+  if (session.step === 'review') return dueNow()
+  if (!lesson) return []
+  const cards =
+    session.step === 'memorisation' ? memorisationCards(lesson) : session.step === 'grammar_recall' ? recallCards(lesson) : irabCards(guidedPrompts(lesson))
+  const { items } = useReviewStore.getState()
+  return cards.filter((c) => !((items[itemId(c)]?.lastReviewedAt ?? '') >= session.startedAt))
 }
 
 export function StudySessionPage() {
-  const [step, setStep] = useState<StudySessionStep | 'complete'>('review')
-  const [reflection, setReflection] = useState('')
-
-  const itemsMap = useReviewStore((s) => s.items)
-  const items = useMemo(() => Object.values(itemsMap), [itemsMap])
-  const rate = useReviewStore((s) => s.rate)
-  const difficultTopics = useProgressStore((s) => s.difficultTopics)
-  const recordReviewAttempt = useProgressStore((s) => s.recordReviewAttempt)
-  const recordIrabAttempt = useProgressStore((s) => s.recordIrabAttempt)
-  const recordStudyMinutes = useProgressStore((s) => s.recordStudyMinutes)
-  const markLessonCompleted = useProgressStore((s) => s.markLessonCompleted)
-  const currentLessonId = useProgressStore((s) => s.currentLessonId)
-  const setCurrentLesson = useProgressStore((s) => s.setCurrentLesson)
-
-  const startSession = useSessionStore((s) => s.startSession)
-  const completeStep = useSessionStore((s) => s.completeStep)
-  const finishSession = useSessionStore((s) => s.finishSession)
-
-  const startedAt = useMemo(() => Date.now(), [])
-  const newLesson = useMemo(() => getNextLesson(currentLessonId), [currentLessonId])
+  const active = useSessionStore((s) => s.active)
+  const [finished, setFinished] = useState(false)
 
   useEffect(() => {
-    startSession()
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+    if (!finished && !isResumable(useSessionStore.getState().active)) startSession()
+  }, [finished])
 
-  function advance(fromStep: StudySessionStep) {
-    completeStep(fromStep)
-    const idx = STEP_ORDER.indexOf(fromStep)
-    setStep(STEP_ORDER[idx + 1] ?? 'reflection')
-  }
-
-  const reviewQueue = useMemo(() => {
-    const grouped = buildReviewQueue(items, new Set(difficultTopics), { memorisation: 2, grammar: 2, irab: 1 })
-    return [...grouped.memorisation, ...grouped.grammar, ...grouped.irab]
-      .map(buildRunnerCard)
-      .filter((c): c is RunnerCard => c !== null)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
-
-  if (step === 'review') {
-    return (
-      <SessionShell step="review">
-        <ReviewRunner
-          cards={reviewQueue}
-          emptyMessage="Nothing due for review right now - moving on to today's new lesson."
-          onRate={(card, confidence) => {
-            rate(card.itemType, card.refId, card.lessonId, card.chapterId, confidence)
-            recordReviewAttempt(confidence !== 'again')
-          }}
-          onComplete={() => advance('review')}
-        />
-        {reviewQueue.length === 0 && (
-          <button
-            type="button"
-            onClick={() => advance('review')}
-            className="mt-4 self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-          >
-            Continue →
-          </button>
-        )}
-      </SessionShell>
-    )
-  }
-
-  if (step === 'new_lesson') {
-    return (
-      <SessionShell step="new_lesson">
-        {!newLesson ? (
-          <Card className="flex flex-col gap-3">
-            <p className="text-sm text-[var(--color-ink-soft)]">
-              You've been introduced to every lesson currently in the curriculum. Great work - use the review and
-              memorisation steps to keep consolidating.
-            </p>
-            <button
-              type="button"
-              onClick={() => advance('new_lesson')}
-              className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-            >
-              Continue →
-            </button>
-          </Card>
-        ) : (
-          <Card className="flex flex-col gap-4">
-            <ArabicText size="xl" matn>
-              {newLesson.matnArabic}
-            </ArabicText>
-            <p className="text-sm text-[var(--color-ink-soft)]">{newLesson.translation}</p>
-            <p className="text-sm leading-relaxed">{newLesson.explanation}</p>
-            <button
-              type="button"
-              onClick={() => {
-                setCurrentLesson(newLesson.chapterId, newLesson.id)
-                markLessonCompleted(newLesson.id)
-                advance('new_lesson')
-              }}
-              className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-            >
-              I've read this - continue →
-            </button>
-          </Card>
-        )}
-      </SessionShell>
-    )
-  }
-
-  if (step === 'memorisation') {
-    const section = newLesson?.memorisationSections[0]
-    return (
-      <SessionShell step="memorisation">
-        {!section ? (
-          <SkipCard onContinue={() => advance('memorisation')} message="No new passage to memorise today." />
-        ) : (
-          <MiniMemorisationStep
-            arabicText={section.arabicText}
-            translation={section.translation}
-            onRate={(confidence) => {
-              rate('memorisation', section.id, newLesson!.id, newLesson!.chapterId, memorisationConfidenceToRating(confidence))
-              advance('memorisation')
-            }}
-          />
-        )}
-      </SessionShell>
-    )
-  }
-
-  if (step === 'grammar_recall') {
-    const cards: RunnerCard[] = (newLesson?.recallQuestions ?? []).slice(0, 2).map((q) => ({
-      itemType: 'recall',
-      refId: q.id,
-      lessonId: newLesson!.id,
-      chapterId: newLesson!.chapterId,
-      frontArabic: q.questionArabic,
-      frontText: q.questionEnglish,
-      revealText: q.correctAnswer,
-    }))
-    return (
-      <SessionShell step="grammar_recall">
-        <ReviewRunner
-          cards={cards}
-          emptyMessage="No recall questions for today's lesson."
-          onRate={(card, confidence) => {
-            rate(card.itemType, card.refId, card.lessonId, card.chapterId, confidence)
-            recordReviewAttempt(confidence !== 'again')
-          }}
-          onComplete={() => advance('grammar_recall')}
-        />
-        {cards.length === 0 && (
-          <button
-            type="button"
-            onClick={() => advance('grammar_recall')}
-            className="mt-4 self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-          >
-            Continue →
-          </button>
-        )}
-      </SessionShell>
-    )
-  }
-
-  if (step === 'irab') {
-    const exercise = newLesson?.irabExercises[0]
-    const cards: RunnerCard[] = exercise
-      ? [
-          {
-            itemType: 'irab',
-            refId: exercise.id,
-            lessonId: newLesson!.id,
-            chapterId: newLesson!.chapterId,
-            frontArabic: exercise.sentenceArabic,
-            frontText: `Give the iʿrāb of: ${exercise.translation}`,
-            revealText: exercise.tokens.map((t) => t.fullIrab ?? `${t.word}: ${t.role ?? t.wordType}`).join('\n'),
-          },
-        ]
-      : []
-    return (
-      <SessionShell step="irab">
-        <ReviewRunner
-          cards={cards}
-          emptyMessage="No iʿrāb exercise for today's lesson."
-          onRate={(card, confidence) => {
-            rate(card.itemType, card.refId, card.lessonId, card.chapterId, confidence)
-            if (exercise) recordIrabAttempt(exercise.level, confidence !== 'again')
-          }}
-          onComplete={() => advance('irab')}
-        />
-        {cards.length === 0 && (
-          <button
-            type="button"
-            onClick={() => advance('irab')}
-            className="mt-4 self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-          >
-            Continue →
-          </button>
-        )}
-      </SessionShell>
-    )
-  }
-
-  if (step === 'reflection') {
-    return (
-      <SessionShell step="reflection">
-        <Card className="flex flex-col gap-3">
-          <label className="text-sm font-medium" htmlFor="reflection">
-            What did you find difficult today?
-          </label>
-          <textarea
-            id="reflection"
-            value={reflection}
-            onChange={(e) => setReflection(e.target.value)}
-            rows={4}
-            placeholder="A word, a rule, a passage you kept forgetting..."
-            className="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-paper)] p-3 text-sm focus:border-[var(--color-accent)] focus:outline-none"
-          />
-          <button
-            type="button"
-            onClick={() => {
-              completeStep('reflection')
-              finishSession(reflection)
-              const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000))
-              recordStudyMinutes(minutes)
-              setStep('complete')
-            }}
-            className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-          >
-            Finish session
-          </button>
-        </Card>
-      </SessionShell>
-    )
-  }
-
-  return (
-    <div className="flex flex-col items-center gap-4 py-12 text-center">
-      <h1 className="text-2xl font-semibold">Today's session complete.</h1>
-      <p className="text-sm text-[var(--color-ink-soft)]">
-        Well done. Consistency across short daily sessions is what builds lasting retention of the matn.
-      </p>
-      <Link to="/" className="rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white hover:opacity-90">
-        Back to dashboard
-      </Link>
-    </div>
-  )
+  if (finished) return <SessionComplete onRestart={() => setFinished(false)} />
+  if (!isResumable(active)) return null
+  return <ActiveSession session={active} onFinish={() => setFinished(true)} />
 }
 
-function SessionShell({ step, children }: { step: StudySessionStep; children: React.ReactNode }) {
+function ActiveSession({ session, onFinish }: { session: StudySession; onFinish: () => void }) {
+  const goTo = useSessionStore((s) => s.goTo)
+  const recordResult = useSessionStore((s) => s.recordResult)
+  const completeLesson = useProgressStore((s) => s.completeLesson)
+  const lesson = getLesson(session.lessonId)
+  // Without a new lesson, a session is review and reflection.
+  const steps = lesson ? STEPS : STEPS.filter((s) => s.id === 'review' || s.id === 'reflection')
+  const position = steps.findIndex((s) => s.id === session.step)
+
+  useEffect(() => window.scrollTo(0, 0), [session.step])
+
+  const next = () => {
+    if (session.step === 'irab' && lesson) completeLesson(lesson.id)
+    goTo(steps[position + 1].id)
+  }
+
+  const cardStep = (intro: ReactNode, readFirst = false) => (
+    <CardStep key={session.step} session={session} lesson={lesson} intro={intro} readFirst={readFirst} onAnswer={recordResult} onNext={next} />
+  )
+
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex flex-wrap gap-2">
-        {STEP_ORDER.map((s) => (
-          <span
-            key={s}
-            className={`rounded-full px-2.5 py-1 text-xs ${
-              s === step
-                ? 'bg-[var(--color-accent)] text-white'
-                : 'bg-[var(--color-accent-soft)] text-[var(--color-ink-soft)]'
-            }`}
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Today's study">
+        {lesson && (
+          <>
+            {lesson.titleEnglish} · <ArabicInline className="text-base">{lesson.titleArabic}</ArabicInline>
+          </>
+        )}
+      </PageHeader>
+      <ol className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        {steps.map((s, i) => (
+          <li
+            key={s.id}
+            aria-current={i === position ? 'step' : undefined}
+            className={i === position ? 'font-semibold text-accent underline underline-offset-8' : i < position ? 'text-ink' : 'text-soft'}
           >
-            {STEP_LABELS[s]}
-          </span>
+            {i < position && '✓ '}
+            {s.label}
+          </li>
         ))}
-      </div>
-      {children}
+      </ol>
+
+      {session.step === 'review' && cardStep('First, what you have already learned.')}
+      {session.step === 'new_lesson' && lesson && (
+        <>
+          <p className="text-sm text-soft">Read this until it makes sense. You will then recall it without looking.</p>
+          <LessonContent lesson={lesson} />
+          <button type="button" onClick={next} className="btn-primary self-start">
+            I understand it, test me
+          </button>
+        </>
+      )}
+      {session.step === 'memorisation' && cardStep('Memorise the passage you just studied, one part at a time.', true)}
+      {session.step === 'grammar_recall' && cardStep('Now the rule itself, from memory.')}
+      {session.step === 'irab' && cardStep('Finally, use the rule on real sentences.')}
+      {session.step === 'reflection' && <Reflection onFinish={onFinish} />}
     </div>
   )
 }
 
-function SkipCard({ message, onContinue }: { message: string; onContinue: () => void }) {
-  return (
-    <Card className="flex flex-col gap-3">
-      <p className="text-sm text-[var(--color-ink-soft)]">{message}</p>
-      <button
-        type="button"
-        onClick={onContinue}
-        className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-      >
-        Continue →
-      </button>
-    </Card>
-  )
-}
-
-function MiniMemorisationStep({
-  arabicText,
-  translation,
-  onRate,
+function CardStep({
+  session,
+  lesson,
+  intro,
+  readFirst,
+  onAnswer,
+  onNext,
 }: {
-  arabicText: string
-  translation: string
-  onRate: (confidence: Parameters<typeof memorisationConfidenceToRating>[0]) => void
+  session: StudySession
+  lesson?: Lesson
+  intro: ReactNode
+  readFirst: boolean
+  onAnswer: (correct: boolean) => void
+  onNext: () => void
 }) {
-  const [stage, setStage] = useState<'read' | 'recall' | 'check'>('read')
-  const [input, setInput] = useState('')
-
-  if (stage === 'read') {
-    return (
-      <Card className="flex flex-col gap-4">
-        <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">Stage 1 · Read</span>
-        <ArabicText size="xl" matn>
-          {arabicText}
-        </ArabicText>
-        <p className="text-sm text-[var(--color-ink-soft)]">{translation}</p>
-        <button
-          type="button"
-          onClick={() => setStage('recall')}
-          className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-        >
-          I'm ready to recall →
-        </button>
-      </Card>
-    )
-  }
-
-  if (stage === 'recall') {
-    return (
-      <Card className="flex flex-col gap-4">
-        <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">Stage 2 · Recall</span>
-        <textarea
-          dir="rtl"
-          lang="ar"
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          rows={3}
-          className="font-arabic w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-paper)] p-3 text-xl focus:border-[var(--color-accent)] focus:outline-none"
-        />
-        <button
-          type="button"
-          onClick={() => setStage('check')}
-          className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white"
-        >
-          Check →
-        </button>
-      </Card>
-    )
-  }
-
+  const [cards] = useState(() => remainingCards(session, lesson))
   return (
-    <Card className="flex flex-col gap-4">
-      <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">Stage 3 · Check</span>
-      <div dir="rtl" className="font-arabic text-2xl leading-loose">
-        {compareRecall(input, arabicText).map((w, idx) => (
-          <span key={idx} className={w.matched ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-600 underline decoration-dotted'}>
-            {w.word}{' '}
-          </span>
-        ))}
-      </div>
-      <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">Stage 4 · Confidence</span>
-      <MemorisationConfidenceButtons onRate={onRate} />
-    </Card>
+    <>
+      <p className="text-sm text-soft">{intro}</p>
+      <StudyRunner
+        cards={cards}
+        readFirst={readFirst}
+        onAnswer={onAnswer}
+        done={({ asked, correct }) => (
+          <div className="card flex flex-col items-start gap-3">
+            <p>{asked === 0 ? 'This part is done.' : `You knew ${correct} of ${asked} at the first try.`}</p>
+            <button type="button" onClick={onNext} className="btn-primary">
+              Continue
+            </button>
+          </div>
+        )}
+      />
+    </>
+  )
+}
+
+function Reflection({ onFinish }: { onFinish: () => void }) {
+  const [note, setNote] = useState('')
+  const finish = useSessionStore((s) => s.finish)
+  return (
+    <form
+      className="card flex flex-col gap-3"
+      onSubmit={(e) => {
+        e.preventDefault()
+        onFinish()
+        finish(note)
+      }}
+    >
+      <label htmlFor="reflection" className="font-medium">
+        What did you find difficult today?
+      </label>
+      <textarea id="reflection" dir="auto" rows={4} value={note} onChange={(e) => setNote(e.target.value)} className="field" />
+      <p className="text-xs text-soft">You can read your notes again on the Progress page.</p>
+      <button type="submit" className="btn-primary self-start">
+        Finish session
+      </button>
+    </form>
+  )
+}
+
+function SessionComplete({ onRestart }: { onRestart: () => void }) {
+  const last = useSessionStore((s) => s.history.at(-1))
+  return (
+    <Message
+      title="Today's session complete."
+      actions={
+        <>
+          <Link to="/" className="btn-primary">
+            Back to the dashboard
+          </Link>
+          <button type="button" onClick={onRestart} className="btn-secondary">
+            Study another lesson
+          </button>
+        </>
+      }
+    >
+      {last && last.itemsReviewed > 0 && `${last.itemsReviewed} answers, ${last.itemsCorrect} correct. `}
+      What you learned today comes back for review tomorrow.
+    </Message>
   )
 }

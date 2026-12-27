@@ -1,0 +1,147 @@
+{
+  "id": "la",
+  "number": 21,
+  "titleArabic": "بَابُ لَا",
+  "titleEnglish": "The Lā That Negates a Kind",
+  "description": "The lā in \"there is no...\", and what happens when it is separated or repeated.",
+  "lessons": [
+    {
+      "id": "la-l1",
+      "chapterId": "la",
+      "order": 1,
+      "titleArabic": "لا النافية للجنس",
+      "titleEnglish": "Lā and the Indefinite Noun",
+      "matnArabic": "اعْلَمْ أَنَّ \"لَا\" تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ \"لَا\" نَحْوُ: \"لَا رَجُلَ فِي الدَّارِ\". فَإِنْ لَمْ تُبَاشِرْهَا وَجَبَ الرَّفْعُ وَوَجَبَ تَكْرَارُ \"لَا\" نَحْوُ: \"لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ\". فَإِنْ تَكَرَّرَتْ \"لَا\" جَازَ إِعْمَالُهَا وَإِلْغَاؤُهَا، فَإِنْ شِئْتَ قُلْتَ: \"لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ\" وَإِنْ شِئْتَ قُلْتَ: \"لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ\".",
+      "translation": "Know that \"lā\" gives naṣb to indefinite nouns, without tanwīn, when it directly touches the indefinite noun and \"lā\" is not repeated, such as \"There is no man in the house\". If it does not touch it directly, rafʿ is required and \"lā\" must be repeated, such as \"In the house there is neither man nor woman\". If \"lā\" is repeated, it may act or be left without effect. If you wish, you say \"There is no man in the house and no woman\" with naṣb, and if you wish, with rafʿ.",
+      "explanation": "This لا denies a whole kind of thing: لا رجلَ في الدار means there is no man there at all. It acts like إنّ, but only on indefinite nouns, and the noun loses its tanwīn. Three situations matter. If لا touches the noun and is not repeated, use naṣb. If something separates them, use rafʿ and repeat لا. If لا touches the noun and is also repeated, you may choose. You know this لا from لا إلهَ إلا اللهُ. Most later grammarians say that a single noun after it is fixed on fatḥah (مبني على الفتح), while Ibn Ājurrūm simply calls it naṣb.",
+      "keyTerms": [
+        {
+          "id": "la-l1-kt1",
+          "arabic": "لَا النَّافِيَةُ لِلْجِنْسِ",
+          "transliteration": "lā al-nāfiyah li-l-jins",
+          "english": "The lā that negates a kind",
+          "definition": "The لا meaning \"there is no ... at all\"."
+        },
+        {
+          "id": "la-l1-kt2",
+          "arabic": "الْإِعْمَالُ وَالْإِلْغَاءُ",
+          "transliteration": "al-iʿmāl wa-l-ilghāʾ",
+          "english": "Acting and being cancelled",
+          "definition": "Whether the word affects the ending of the next word."
+        }
+      ],
+      "examples": [
+        {
+          "id": "la-l1-ex1",
+          "lessonId": "la-l1",
+          "arabicSentence": "لَا شَكَّ فِي ذَلِكَ",
+          "translation": "There is no doubt about that.",
+          "irabAnswer": "شَكَّ: اسم لا منصوب بغير تنوين (أو مبني على الفتح في محل نصب).",
+          "difficulty": 2
+        },
+        {
+          "id": "la-l1-ex2",
+          "lessonId": "la-l1",
+          "arabicSentence": "لَا فِي الْبَيْتِ وَلَدٌ وَلَا بِنْتٌ",
+          "translation": "In the house there is neither boy nor girl.",
+          "irabAnswer": "وَلَدٌ: مبتدأ مؤخر مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "la-l1-rq1",
+          "lessonId": "la-l1",
+          "type": "free",
+          "questionEnglish": "When does لا give naṣb without tanwīn?",
+          "questionArabic": "متى تنصب «لا» النكرات؟",
+          "correctAnswer": "When it directly touches an indefinite noun and is not repeated.",
+          "hint": "Two conditions, apart from the noun being indefinite."
+        },
+        {
+          "id": "la-l1-rq2",
+          "lessonId": "la-l1",
+          "type": "free",
+          "questionEnglish": "What happens if something comes between لا and the noun?",
+          "correctAnswer": "The noun must take rafʿ and لا must be repeated.",
+          "hint": "Two things become required."
+        },
+        {
+          "id": "la-l1-rq3",
+          "lessonId": "la-l1",
+          "type": "mcq",
+          "questionEnglish": "Which is correct?",
+          "options": [
+            "لا رجلًا في الدار",
+            "لا رجلَ في الدار",
+            "لا رجلٍ في الدار"
+          ],
+          "correctAnswer": "لا رجلَ في الدار",
+          "hint": "There is no tanwīn."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "la-l1-mem1",
+          "lessonId": "la-l1",
+          "order": 1,
+          "arabicText": "اعْلَمْ أَنَّ \"لَا\" تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ \"لَا\" نَحْوُ: \"لَا رَجُلَ فِي الدَّارِ\".",
+          "translation": "Know that \"lā\" gives naṣb to indefinite nouns, without tanwīn, when it directly touches the indefinite noun and \"lā\" is not repeated, such as \"There is no man in the house\"."
+        },
+        {
+          "id": "la-l1-mem2",
+          "lessonId": "la-l1",
+          "order": 2,
+          "arabicText": "فَإِنْ لَمْ تُبَاشِرْهَا وَجَبَ الرَّفْعُ وَوَجَبَ تَكْرَارُ \"لَا\" نَحْوُ: \"لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ\".",
+          "translation": "If it does not touch it directly, rafʿ is required and \"lā\" must be repeated, such as \"In the house there is neither man nor woman\"."
+        },
+        {
+          "id": "la-l1-mem3",
+          "lessonId": "la-l1",
+          "order": 3,
+          "arabicText": "فَإِنْ تَكَرَّرَتْ \"لَا\" جَازَ إِعْمَالُهَا وَإِلْغَاؤُهَا، فَإِنْ شِئْتَ قُلْتَ: \"لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ\" وَإِنْ شِئْتَ قُلْتَ: \"لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ\".",
+          "translation": "If \"lā\" is repeated, it may act or be left without effect. If you wish, you say \"There is no man in the house and no woman\" with naṣb, and if you wish, with rafʿ."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "la-l1-irab1",
+          "lessonId": "la-l1",
+          "level": 3,
+          "sentenceArabic": "لَا كِتَابَ عَلَى الْمَكْتَبِ",
+          "translation": "There is no book on the desk.",
+          "tokens": [
+            {
+              "word": "لَا",
+              "wordType": "حرف",
+              "role": "حرف نفي"
+            },
+            {
+              "word": "كِتَابَ",
+              "wordType": "اسم",
+              "role": "اسم لا",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كِتَابَ: اسم لا منصوب وعلامة نصبه الفتحة بغير تنوين، لأنه نكرة باشرتها «لا»."
+            },
+            {
+              "word": "عَلَى",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْمَكْتَبِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْمَكْتَبِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
