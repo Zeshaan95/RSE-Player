@@ -1,60 +1,54 @@
 import { describe, expect, it } from 'vitest'
-import { createReviewItem } from './srs'
-import { buildReviewQueue, dueCounts, newCount } from './reviewQueue'
-import type { ReviewItem } from '@/types'
+import type { Bookmark, ConfidenceRating, ReviewItem } from '@/types'
+import { lessonItems } from './cards'
+import { lessons } from './content'
+import { buildReviewSession, dueByBucket, nextDueAt, usableItems } from './reviewQueue'
+import { createReviewItem, scheduleReview } from './srs'
 
-const NOW = new Date('2026-01-01T09:00:00.000Z')
+const NOW = new Date(2026, 0, 10, 9, 0)
+const daysAgo = (n: number) => new Date(NOW.getTime() - n * 86_400_000)
+const items = lessons.slice(0, 4).flatMap((l, i) =>
+  lessonItems(l).map((x) => createReviewItem(x.itemType, x.refId, l.id, l.chapterId, daysAgo(10 - i))),
+)
+const sizes = { memorisation: 3, grammar: 2, irab: 2 }
+const bookmark = (itemType: Bookmark['itemType'], refId: string, lessonId: string): Bookmark => ({ id: refId, itemType, refId, lessonId, createdAt: '' })
 
-function due(item: ReviewItem, minutesAgo: number): ReviewItem {
-  return { ...item, dueAt: new Date(NOW.getTime() - minutesAgo * 60 * 1000).toISOString() }
-}
-
-describe('buildReviewQueue', () => {
-  it('caps each bucket at the configured session size', () => {
-    const items: ReviewItem[] = [
-      due(createReviewItem('memorisation', 'm1', 'l1', 'c1', NOW), 10),
-      due(createReviewItem('memorisation', 'm2', 'l1', 'c1', NOW), 20),
-      due(createReviewItem('memorisation', 'm3', 'l1', 'c1', NOW), 30),
-      due(createReviewItem('recall', 'r1', 'l1', 'c1', NOW), 10),
-      due(createReviewItem('irab', 'i1', 'l1', 'c1', NOW), 10),
-    ]
-    const queue = buildReviewQueue(items, new Set(), { memorisation: 2, grammar: 5, irab: 5 }, NOW)
-    expect(queue.memorisation).toHaveLength(2)
-    expect(queue.grammar).toHaveLength(1)
-    expect(queue.irab).toHaveLength(1)
+describe('review session', () => {
+  it('mixes the three kinds and keeps to the chosen size', () => {
+    const types = buildReviewSession(items, [], sizes, NOW).map((c) => c.itemType)
+    expect(types.filter((t) => t === 'memorisation')).toHaveLength(3)
+    expect(types.filter((t) => t === 'recall' || t === 'explain')).toHaveLength(2)
+    expect(types.filter((t) => t === 'irab')).toHaveLength(2)
   })
 
-  it('surfaces bookmarked/difficult items ahead of older-but-undifficult ones', () => {
-    const old = due(createReviewItem('recall', 'r-old', 'l1', 'c1', NOW), 100)
-    const difficult = due(createReviewItem('recall', 'r-difficult', 'l1', 'c1', NOW), 5)
-    const queue = buildReviewQueue([old, difficult], new Set(['r-difficult']), { memorisation: 5, grammar: 5, irab: 5 }, NOW)
-    expect(queue.grammar[0].refId).toBe('r-difficult')
-    expect(queue.grammar[1].refId).toBe('r-old')
+  it('puts a bookmarked question first, although others have waited longer', () => {
+    const q = lessons[3].recallQuestions[0]
+    const session = buildReviewSession(items, [bookmark('recall', q.id, lessons[3].id)], sizes, NOW)
+    expect(session.find((c) => c.itemType === 'recall')?.refId).toBe(q.id)
   })
 
-  it('excludes items that are not yet due', () => {
-    const notDue = createReviewItem('memorisation', 'future', 'l1', 'c1', new Date(NOW.getTime() + 100000))
-    const queue = buildReviewQueue([notDue], new Set(), { memorisation: 5, grammar: 5, irab: 5 }, NOW)
-    expect(queue.memorisation).toHaveLength(0)
-  })
-})
-
-describe('dueCounts / newCount', () => {
-  it('counts due items per type', () => {
-    const items: ReviewItem[] = [
-      due(createReviewItem('memorisation', 'm1', 'l1', 'c1', NOW), 5),
-      due(createReviewItem('recall', 'r1', 'l1', 'c1', NOW), 5),
-      due(createReviewItem('irab', 'i1', 'l1', 'c1', NOW), 5),
-    ]
-    const counts = dueCounts(items, NOW)
-    expect(counts.total).toBe(3)
-    expect(counts.memorisation).toBe(1)
-    expect(counts.recall).toBe(1)
-    expect(counts.irab).toBe(1)
+  it('puts everything from a bookmarked lesson first', () => {
+    const session = buildReviewSession(items, [bookmark('lesson', lessons[3].id, lessons[3].id)], sizes, NOW)
+    expect(session[0].lessonId).toBe(lessons[3].id)
   })
 
-  it('counts brand-new items', () => {
-    const items = [createReviewItem('recall', 'r1', 'l1', 'c1', NOW)]
-    expect(newCount(items)).toBe(1)
+  it('puts forgotten items first', () => {
+    const last = items.findLast((i) => i.itemType === 'memorisation')!
+    const forgotten = (['good', 'good', 'again'] as ConfidenceRating[]).reduce((i, r) => scheduleReview(i, r, daysAgo(1)), last)
+    const session = buildReviewSession(items.map((i) => (i === last ? forgotten : i)), [], sizes, NOW)
+    expect(session[0].refId).toBe(last.refId)
+  })
+
+  it('ignores items whose content no longer exists', () => {
+    const gone = createReviewItem('irab', 'old-exercise', 'l', 'c', daysAgo(30))
+    const map: Record<string, ReviewItem> = Object.fromEntries([gone, ...items].map((i) => [i.id, i]))
+    expect(usableItems(map)).toHaveLength(items.length)
+  })
+
+  it('counts what is due and finds the next review', () => {
+    expect(dueByBucket(items, NOW).total).toBe(items.length)
+    const later = scheduleReview(items[0], 'good', NOW)
+    expect(dueByBucket([later], NOW).total).toBe(0)
+    expect(nextDueAt([later], NOW)).toBe(later.dueAt)
   })
 })

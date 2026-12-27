@@ -1,0 +1,167 @@
+{
+  "id": "hal",
+  "number": 18,
+  "titleArabic": "بَابُ الْحَالِ",
+  "titleEnglish": "The Ḥāl (State)",
+  "description": "The noun that says what state someone was in during the action.",
+  "lessons": [
+    {
+      "id": "hal-l1",
+      "chapterId": "hal",
+      "order": 1,
+      "titleArabic": "الحال وشروطه",
+      "titleEnglish": "The Ḥāl and Its Conditions",
+      "matnArabic": "الْحَالُ هُوَ: الِاسْمُ الْمَنْصُوبُ، الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الْهَيْئَاتِ، نَحْوُ قَوْلِكَ: \"جَاءَ زَيْدٌ رَاكِبًا\" وَ\"رَكِبْتُ الْفَرَسَ مُسْرَجًا\" وَ\"لَقِيتُ عَبْدَ اللَّهِ رَاكِبًا\" وَمَا أَشْبَهَ ذَلِكَ. وَلَا يَكُونُ الْحَالُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ، وَلَا يَكُونُ صَاحِبُهَا إِلَّا مَعْرِفَةً.",
+      "translation": "The ḥāl is the manṣūb noun that explains an unclear state, like your saying: \"Zayd came riding\", \"I rode the horse saddled\" and \"I met ʿAbdullāh riding\", and what resembles that. The ḥāl is only ever indefinite, it only comes after the sentence is complete, and the one it describes is only ever definite.",
+      "explanation": "The ḥāl answers the question \"in what state?\". \"Zayd came\" is already a full sentence, and راكبًا tells you how he was when he came. The three examples describe the doer, the object, and then a case where it could be either: were you riding, or was ʿAbdullāh? The conditions separate the ḥāl from the adjective. In جاء زيدٌ راكبًا the noun is definite and the description is indefinite, so they do not match, and it cannot be an adjective.",
+      "keyTerms": [
+        {
+          "id": "hal-l1-kt1",
+          "arabic": "الْحَالُ",
+          "transliteration": "al-ḥāl",
+          "english": "State",
+          "definition": "A manṣūb, indefinite noun that shows the state of someone during the action."
+        },
+        {
+          "id": "hal-l1-kt2",
+          "arabic": "صَاحِبُ الْحَالِ",
+          "transliteration": "ṣāḥib al-ḥāl",
+          "english": "The one described",
+          "definition": "The definite noun whose state is shown."
+        }
+      ],
+      "examples": [
+        {
+          "id": "hal-l1-ex1",
+          "lessonId": "hal-l1",
+          "arabicSentence": "دَخَلَ الطَّالِبُ مُبْتَسِمًا",
+          "translation": "The student entered smiling.",
+          "irabAnswer": "مُبْتَسِمًا: حال منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "hal-l1-ex2",
+          "lessonId": "hal-l1",
+          "arabicSentence": "رَجَعَ الْمُسَافِرُونَ مَسْرُورِينَ",
+          "translation": "The travellers returned happy.",
+          "irabAnswer": "مَسْرُورِينَ: حال منصوب وعلامة نصبه الياء، لأنه جمع مذكر سالم.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "hal-l1-rq1",
+          "lessonId": "hal-l1",
+          "type": "free",
+          "questionEnglish": "Define the ḥāl.",
+          "questionArabic": "ما الحال؟",
+          "correctAnswer": "الاسم المنصوب المفسر لما انبهم من الهيئات",
+          "hint": "It explains something about the هيئة, the state."
+        },
+        {
+          "id": "hal-l1-rq2",
+          "lessonId": "hal-l1",
+          "type": "free",
+          "questionEnglish": "What are the three conditions the matn gives for the ḥāl?",
+          "correctAnswer": "It is indefinite, it comes after the sentence is complete, and the one it describes is definite.",
+          "hint": "One about the word, one about its place, one about its owner."
+        },
+        {
+          "id": "hal-l1-rq3",
+          "lessonId": "hal-l1",
+          "type": "mcq",
+          "questionEnglish": "Which sentence contains a ḥāl?",
+          "options": [
+            "جاء الرجلُ الضاحكُ",
+            "جاء الرجلُ ضاحكًا",
+            "الرجلُ ضاحكٌ"
+          ],
+          "correctAnswer": "جاء الرجلُ ضاحكًا",
+          "hint": "The description must be manṣūb and indefinite."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "hal-l1-mem1",
+          "lessonId": "hal-l1",
+          "order": 1,
+          "arabicText": "الْحَالُ هُوَ: الِاسْمُ الْمَنْصُوبُ، الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الْهَيْئَاتِ، نَحْوُ قَوْلِكَ: \"جَاءَ زَيْدٌ رَاكِبًا\" وَ\"رَكِبْتُ الْفَرَسَ مُسْرَجًا\" وَ\"لَقِيتُ عَبْدَ اللَّهِ رَاكِبًا\" وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "The ḥāl is the manṣūb noun that explains an unclear state, like your saying: \"Zayd came riding\", \"I rode the horse saddled\" and \"I met ʿAbdullāh riding\", and what resembles that."
+        },
+        {
+          "id": "hal-l1-mem2",
+          "lessonId": "hal-l1",
+          "order": 2,
+          "arabicText": "وَلَا يَكُونُ الْحَالُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ، وَلَا يَكُونُ صَاحِبُهَا إِلَّا مَعْرِفَةً.",
+          "translation": "The ḥāl is only ever indefinite, it only comes after the sentence is complete, and the one it describes is only ever definite."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "hal-l1-irab1",
+          "lessonId": "hal-l1",
+          "level": 3,
+          "sentenceArabic": "جَاءَ زَيْدٌ رَاكِبًا",
+          "translation": "Zayd came riding.",
+          "tokens": [
+            {
+              "word": "جَاءَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "رَاكِبًا",
+              "wordType": "اسم",
+              "role": "حال",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "رَاكِبًا: حال منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "hal-l1-irab2",
+          "lessonId": "hal-l1",
+          "level": 4,
+          "sentenceArabic": "عَادَ الْجُنُودُ مُنْتَصِرِينَ",
+          "translation": "The soldiers returned victorious.",
+          "tokens": [
+            {
+              "word": "عَادَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْجُنُودُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الْجُنُودُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "مُنْتَصِرِينَ",
+              "wordType": "اسم",
+              "role": "حال",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "مُنْتَصِرِينَ: حال منصوب وعلامة نصبه الياء، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

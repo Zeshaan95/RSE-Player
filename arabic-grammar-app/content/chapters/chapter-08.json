@@ -1,0 +1,478 @@
+{
+  "id": "ch7",
+  "number": 8,
+  "titleArabic": "بَابُ الْمُبْتَدَأِ وَالْخَبَرِ",
+  "titleEnglish": "The Mubtadaʾ and the Khabar",
+  "description": "The nominal sentence: the noun it begins with, and the news given about it.",
+  "lessons": [
+    {
+      "id": "ch7-l1",
+      "chapterId": "ch7",
+      "order": 1,
+      "titleArabic": "تعريف المبتدأ والخبر",
+      "titleEnglish": "Defining the Mubtadaʾ and the Khabar",
+      "matnArabic": "الْمُبْتَدَأُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ. وَالْخَبَرُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ، نَحْوُ قَوْلِكَ: \"زَيْدٌ قَائِمٌ\" وَ\"الزَّيْدَانِ قَائِمَانِ\" وَ\"الزَّيْدُونَ قَائِمُونَ\".",
+      "translation": "The mubtadaʾ is the marfūʿ noun that is free of spoken governing factors. The khabar is the marfūʿ noun that is attributed to it, like your saying: Zayd is standing, the two Zayds are standing, the Zayds are standing.",
+      "explanation": "A sentence can begin with a noun instead of a verb. That noun is the mubtadaʾ, and what we say about it is the khabar. The mubtadaʾ is \"free of spoken governing factors\" because no word before it gives it rafʿ. Grammarians say that its place at the beginning is what does so. The three examples show the khabar matching the mubtadaʾ in number: singular, dual, plural.",
+      "keyTerms": [
+        {
+          "id": "ch7-l1-kt1",
+          "arabic": "الْمُبْتَدَأُ",
+          "transliteration": "al-mubtadaʾ",
+          "english": "The subject of a nominal sentence",
+          "definition": "The marfūʿ noun that the sentence begins with."
+        },
+        {
+          "id": "ch7-l1-kt2",
+          "arabic": "الْخَبَرُ",
+          "transliteration": "al-khabar",
+          "english": "The news",
+          "definition": "The part that completes the meaning of the mubtadaʾ."
+        },
+        {
+          "id": "ch7-l1-kt3",
+          "arabic": "الْعَوَامِلُ اللَّفْظِيَّةُ",
+          "transliteration": "al-ʿawāmil al-lafẓiyyah",
+          "english": "Spoken governing factors",
+          "definition": "Words that change the ending of another word, such as verbs and prepositions."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch7-l1-ex1",
+          "lessonId": "ch7-l1",
+          "arabicSentence": "الْعِلْمُ نَافِعٌ",
+          "translation": "Knowledge is beneficial.",
+          "irabAnswer": "الْعِلْمُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة. نَافِعٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ch7-l1-ex2",
+          "lessonId": "ch7-l1",
+          "arabicSentence": "الطَّالِبَانِ حَاضِرَانِ",
+          "translation": "The two students are present.",
+          "irabAnswer": "الطَّالِبَانِ: مبتدأ مرفوع وعلامة رفعه الألف. حَاضِرَانِ: خبر مرفوع وعلامة رفعه الألف.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch7-l1-rq1",
+          "lessonId": "ch7-l1",
+          "type": "free",
+          "questionEnglish": "Define the mubtadaʾ.",
+          "questionArabic": "ما المبتدأ؟",
+          "correctAnswer": "الاسم المرفوع العاري عن العوامل اللفظية",
+          "hint": "It is free of something."
+        },
+        {
+          "id": "ch7-l1-rq2",
+          "lessonId": "ch7-l1",
+          "type": "free",
+          "questionEnglish": "Define the khabar.",
+          "questionArabic": "ما الخبر؟",
+          "correctAnswer": "الاسم المرفوع المسند إليه",
+          "hint": "It is attributed to the mubtadaʾ."
+        },
+        {
+          "id": "ch7-l1-rq3",
+          "lessonId": "ch7-l1",
+          "type": "mcq",
+          "questionEnglish": "What is قائمان in الزيدان قائمان?",
+          "options": [
+            "مبتدأ",
+            "خبر",
+            "فاعل"
+          ],
+          "correctAnswer": "خبر",
+          "hint": "It tells you something about the two Zayds."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch7-l1-mem1",
+          "lessonId": "ch7-l1",
+          "order": 1,
+          "arabicText": "الْمُبْتَدَأُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ.",
+          "translation": "The mubtadaʾ is the marfūʿ noun that is free of spoken governing factors."
+        },
+        {
+          "id": "ch7-l1-mem2",
+          "lessonId": "ch7-l1",
+          "order": 2,
+          "arabicText": "وَالْخَبَرُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ، نَحْوُ قَوْلِكَ: \"زَيْدٌ قَائِمٌ\" وَ\"الزَّيْدَانِ قَائِمَانِ\" وَ\"الزَّيْدُونَ قَائِمُونَ\".",
+          "translation": "The khabar is the marfūʿ noun that is attributed to it, like your saying: Zayd is standing, the two Zayds are standing, the Zayds are standing."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch7-l1-irab1",
+          "lessonId": "ch7-l1",
+          "level": 3,
+          "sentenceArabic": "الْعِلْمُ نَافِعٌ",
+          "translation": "Knowledge is beneficial.",
+          "tokens": [
+            {
+              "word": "الْعِلْمُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْعِلْمُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "نَافِعٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "نَافِعٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch7-l1-irab2",
+          "lessonId": "ch7-l1",
+          "level": 4,
+          "sentenceArabic": "الْمُعَلِّمُونَ حَاضِرُونَ",
+          "translation": "The teachers are present.",
+          "tokens": [
+            {
+              "word": "الْمُعَلِّمُونَ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُعَلِّمُونَ: مبتدأ مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            },
+            {
+              "word": "حَاضِرُونَ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "حَاضِرُونَ: خبر مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7-l2",
+      "chapterId": "ch7",
+      "order": 2,
+      "titleArabic": "المبتدأ ظاهر ومضمر",
+      "titleEnglish": "The Mubtadaʾ: Explicit and Pronoun",
+      "matnArabic": "وَالْمُبْتَدَأُ قِسْمَانِ: ظَاهِرٌ وَمُضْمَرٌ. فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ. وَالْمُضْمَرُ اثْنَا عَشَرَ، وَهِيَ: أَنَا، وَنَحْنُ، وَأَنْتَ، وَأَنْتِ، وَأَنْتُمَا، وَأَنْتُمْ، وَأَنْتُنَّ، وَهُوَ، وَهِيَ، وَهُمَا، وَهُمْ، وَهُنَّ، نَحْوُ قَوْلِكَ: \"أَنَا قَائِمٌ\" وَ\"نَحْنُ قَائِمُونَ\" وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "The mubtadaʾ is of two kinds: explicit and pronoun. The explicit is what has already been mentioned. The pronoun is twelve: I, we, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), he, she, they two, they (m.), they (f.), like your saying: \"I am standing\" and \"we are standing\", and what resembles that.",
+      "explanation": "The mubtadaʾ can also be a pronoun, and again there are twelve. This time they are separate words, not endings on a verb. The order is the same as before: speaker, addressed, absent. Pronouns do not change their endings, so أنا in أنا قائمٌ is \"in the place of rafʿ\" as a mubtadaʾ, while قائمٌ shows its rafʿ openly.",
+      "keyTerms": [
+        {
+          "id": "ch7-l2-kt1",
+          "arabic": "الضَّمِيرُ الْمُنْفَصِلُ",
+          "transliteration": "al-ḍamīr al-munfaṣil",
+          "english": "Separate pronoun",
+          "definition": "A pronoun that stands as a word of its own, such as أنا and هو."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch7-l2-ex1",
+          "lessonId": "ch7-l2",
+          "arabicSentence": "هُوَ مُجْتَهِدٌ",
+          "translation": "He is hard-working.",
+          "irabAnswer": "هُوَ: ضمير منفصل مبني في محل رفع مبتدأ. مُجْتَهِدٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch7-l2-ex2",
+          "lessonId": "ch7-l2",
+          "arabicSentence": "نَحْنُ مُسْلِمُونَ",
+          "translation": "We are Muslims.",
+          "irabAnswer": "مُسْلِمُونَ: خبر مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch7-l2-rq1",
+          "lessonId": "ch7-l2",
+          "type": "free",
+          "questionEnglish": "Recite the twelve pronouns that can be a mubtadaʾ.",
+          "correctAnswer": "أنا، ونحن، وأنت، وأنتِ، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن",
+          "hint": "Two for the speaker, five addressed, five absent."
+        },
+        {
+          "id": "ch7-l2-rq2",
+          "lessonId": "ch7-l2",
+          "type": "mcq",
+          "questionEnglish": "In أنا قائمٌ, what is أنا?",
+          "options": [
+            "مبتدأ",
+            "خبر",
+            "فاعل"
+          ],
+          "correctAnswer": "مبتدأ",
+          "hint": "What does the sentence begin with?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch7-l2-mem1",
+          "lessonId": "ch7-l2",
+          "order": 1,
+          "arabicText": "وَالْمُبْتَدَأُ قِسْمَانِ: ظَاهِرٌ وَمُضْمَرٌ. فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ.",
+          "translation": "The mubtadaʾ is of two kinds: explicit and pronoun. The explicit is what has already been mentioned."
+        },
+        {
+          "id": "ch7-l2-mem2",
+          "lessonId": "ch7-l2",
+          "order": 2,
+          "arabicText": "وَالْمُضْمَرُ اثْنَا عَشَرَ، وَهِيَ: أَنَا، وَنَحْنُ، وَأَنْتَ، وَأَنْتِ، وَأَنْتُمَا، وَأَنْتُمْ، وَأَنْتُنَّ، وَهُوَ، وَهِيَ، وَهُمَا، وَهُمْ، وَهُنَّ، نَحْوُ قَوْلِكَ: \"أَنَا قَائِمٌ\" وَ\"نَحْنُ قَائِمُونَ\" وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "The pronoun is twelve: I, we, you (m.), you (f.), you two, you (m. pl.), you (f. pl.), he, she, they two, they (m.), they (f.), like your saying: \"I am standing\" and \"we are standing\", and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch7-l2-irab1",
+          "lessonId": "ch7-l2",
+          "level": 3,
+          "sentenceArabic": "أَنَا طَالِبٌ",
+          "translation": "I am a student.",
+          "tokens": [
+            {
+              "word": "أَنَا",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "fullIrab": "أَنَا: ضمير منفصل مبني في محل رفع مبتدأ."
+            },
+            {
+              "word": "طَالِبٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "طَالِبٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch7-l2-irab2",
+          "lessonId": "ch7-l2",
+          "level": 4,
+          "sentenceArabic": "هُمْ صَادِقُونَ",
+          "translation": "They are truthful.",
+          "tokens": [
+            {
+              "word": "هُمْ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "fullIrab": "هُمْ: ضمير منفصل مبني في محل رفع مبتدأ."
+            },
+            {
+              "word": "صَادِقُونَ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "صَادِقُونَ: خبر مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7-l3",
+      "chapterId": "ch7",
+      "order": 3,
+      "titleArabic": "الخبر مفرد وغير مفرد",
+      "titleEnglish": "The Khabar: Single and Not Single",
+      "matnArabic": "وَالْخَبَرُ قِسْمَانِ: مُفْرَدٌ؛ وَغَيْرُ مُفْرَدٍ. فَالْمُفْرَدُ نَحْوُ قَوْلِكَ: \"زَيْدٌ قَائِمٌ\". وَغَيْرُ الْمُفْرَدِ أَرْبَعَةُ أَشْيَاءَ: الْجَارُّ وَالْمَجْرُورُ، وَالظَّرْفُ، وَالْفِعْلُ مَعَ فَاعِلِهِ، وَالْمُبْتَدَأُ مَعَ خَبَرِهِ، نَحْوُ قَوْلِكَ: \"زَيْدٌ فِي الدَّارِ، وَزَيْدٌ عِنْدَكَ، وَزَيْدٌ قَامَ أَبُوهُ، وَزَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ\".",
+      "translation": "The khabar is of two kinds: single and not single. The single is like your saying \"Zayd is standing\". The not-single is four things: the preposition with its noun, the adverb, the verb with its doer, and the mubtadaʾ with its khabar, like your saying: \"Zayd is in the house, Zayd is with you, Zayd's father stood, and Zayd's servant girl is leaving\".",
+      "explanation": "Here \"single\" (mufrad) does not mean singular in number. It means the khabar is one word, not a phrase or a sentence. So قائمان in الزيدان قائمان is still a \"single\" khabar. When the khabar is a phrase or a whole sentence, the iʿrāb falls on the group, and we say it is \"in the place of rafʿ\". When it is a sentence, look for the pronoun that ties it back, such as the هُ in أبوه.",
+      "keyTerms": [
+        {
+          "id": "ch7-l3-kt1",
+          "arabic": "الْمُفْرَدُ",
+          "transliteration": "al-mufrad",
+          "english": "Single",
+          "definition": "In this chapter: a khabar that is neither a sentence nor a phrase."
+        },
+        {
+          "id": "ch7-l3-kt2",
+          "arabic": "الظَّرْفُ",
+          "transliteration": "al-ẓarf",
+          "english": "Adverb of time or place",
+          "definition": "A word such as عند that says when or where."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch7-l3-ex1",
+          "lessonId": "ch7-l3",
+          "arabicSentence": "الْكِتَابُ فِي الْحَقِيبَةِ",
+          "translation": "The book is in the bag.",
+          "irabAnswer": "في الحقيبة: جار ومجرور في محل رفع خبر.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch7-l3-ex2",
+          "lessonId": "ch7-l3",
+          "arabicSentence": "زَيْدٌ قَامَ أَبُوهُ",
+          "translation": "Zayd's father stood.",
+          "irabAnswer": "أَبُوهُ: فاعل مرفوع وعلامة رفعه الواو. وجملة «قام أبوه» في محل رفع خبر.",
+          "difficulty": 4
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch7-l3-rq1",
+          "lessonId": "ch7-l3",
+          "type": "free",
+          "questionEnglish": "Name the four kinds of khabar that are not single.",
+          "questionArabic": "ما أنواع الخبر غير المفرد؟",
+          "correctAnswer": "الجار والمجرور، والظرف، والفعل مع فاعله، والمبتدأ مع خبره",
+          "hint": "Two are phrases and two are sentences."
+        },
+        {
+          "id": "ch7-l3-rq2",
+          "lessonId": "ch7-l3",
+          "type": "mcq",
+          "questionEnglish": "What kind of khabar is in زيدٌ عندك?",
+          "options": [
+            "ظرف",
+            "جار ومجرور",
+            "مفرد"
+          ],
+          "correctAnswer": "ظرف",
+          "hint": "عند is not one of the prepositions."
+        },
+        {
+          "id": "ch7-l3-rq3",
+          "lessonId": "ch7-l3",
+          "type": "free",
+          "questionEnglish": "What does مفرد mean when we talk about the khabar?",
+          "correctAnswer": "That it is not a sentence or a phrase. It does not mean singular in number.",
+          "hint": "Think about قائمان."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch7-l3-mem1",
+          "lessonId": "ch7-l3",
+          "order": 1,
+          "arabicText": "وَالْخَبَرُ قِسْمَانِ: مُفْرَدٌ؛ وَغَيْرُ مُفْرَدٍ. فَالْمُفْرَدُ نَحْوُ قَوْلِكَ: \"زَيْدٌ قَائِمٌ\".",
+          "translation": "The khabar is of two kinds: single and not single. The single is like your saying \"Zayd is standing\"."
+        },
+        {
+          "id": "ch7-l3-mem2",
+          "lessonId": "ch7-l3",
+          "order": 2,
+          "arabicText": "وَغَيْرُ الْمُفْرَدِ أَرْبَعَةُ أَشْيَاءَ: الْجَارُّ وَالْمَجْرُورُ، وَالظَّرْفُ، وَالْفِعْلُ مَعَ فَاعِلِهِ، وَالْمُبْتَدَأُ مَعَ خَبَرِهِ،",
+          "translation": "The not-single is four things: the preposition with its noun, the adverb, the verb with its doer, and the mubtadaʾ with its khabar,"
+        },
+        {
+          "id": "ch7-l3-mem3",
+          "lessonId": "ch7-l3",
+          "order": 3,
+          "arabicText": "نَحْوُ قَوْلِكَ: \"زَيْدٌ فِي الدَّارِ، وَزَيْدٌ عِنْدَكَ، وَزَيْدٌ قَامَ أَبُوهُ، وَزَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ\".",
+          "translation": "like your saying: \"Zayd is in the house, Zayd is with you, Zayd's father stood, and Zayd's servant girl is leaving\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch7-l3-irab1",
+          "lessonId": "ch7-l3",
+          "level": 4,
+          "sentenceArabic": "زَيْدٌ أَبُوهُ كَرِيمٌ",
+          "translation": "Zayd's father is generous.",
+          "tokens": [
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "أَبُوهُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَبُوهُ: مبتدأ ثان مرفوع وعلامة رفعه الواو، لأنه من الأسماء الخمسة."
+            },
+            {
+              "word": "كَرِيمٌ",
+              "wordType": "اسم",
+              "role": "خبر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "كَرِيمٌ: خبر المبتدأ الثاني مرفوع وعلامة رفعه الضمة الظاهرة، والجملة في محل رفع خبر المبتدأ الأول."
+            }
+          ]
+        },
+        {
+          "id": "ch7-l3-irab2",
+          "lessonId": "ch7-l3",
+          "level": 5,
+          "sentenceArabic": "الطُّلَّابُ يَكْتُبُونَ الدُّرُوسَ فِي الْبَيْتِ",
+          "translation": "The students write the lessons at home.",
+          "tokens": [
+            {
+              "word": "الطُّلَّابُ",
+              "wordType": "اسم",
+              "role": "مبتدأ",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الطُّلَّابُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "يَكْتُبُونَ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "النون",
+              "reason": "لأنه من الأفعال الخمسة",
+              "fullIrab": "يَكْتُبُونَ: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة."
+            },
+            {
+              "word": "الدُّرُوسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الدُّرُوسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْبَيْتِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْبَيْتِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

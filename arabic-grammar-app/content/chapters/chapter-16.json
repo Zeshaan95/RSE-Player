@@ -1,0 +1,165 @@
+{
+  "id": "masdar",
+  "number": 16,
+  "titleArabic": "بَابُ الْمَصْدَرِ",
+  "titleEnglish": "The Verbal Noun (al-Maṣdar)",
+  "description": "The noun that repeats the action of the verb. Later books call it al-mafʿūl al-muṭlaq.",
+  "lessons": [
+    {
+      "id": "masdar-l1",
+      "chapterId": "masdar",
+      "order": 1,
+      "titleArabic": "المصدر اللفظي والمعنوي",
+      "titleEnglish": "The Maṣdar in Wording and in Meaning",
+      "matnArabic": "الْمَصْدَرُ: هُوَ الِاسْمُ الْمَنْصُوبُ، الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الْفِعْلِ، نَحْوُ: ضَرَبَ يَضْرِبُ ضَرْبًا. وَهُوَ قِسْمَانِ: لَفْظِيٌّ وَمَعْنَوِيٌّ فَإِنْ وَافَقَ لَفْظُهُ لَفْظَ فِعْلِهِ فَهُوَ لَفْظِيٌّ، نَحْوُ: قَتَلْتُهُ قَتْلًا. وَإِنْ وَافَقَ مَعْنَى فِعْلِهِ دُونَ لَفْظِهِ فَهُوَ مَعْنَوِيٌّ، نَحْوُ: جَلَسْتُ قُعُودًا، وَقُمْتُ وُقُوفًا، وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "The maṣdar is the manṣūb noun that comes third when the verb is conjugated, such as: ḍaraba, yaḍribu, ḍarban. It is of two kinds: in wording and in meaning. If its wording agrees with the wording of its verb, it is in wording, such as \"I killed him a killing\". If it agrees with the meaning of its verb but not its wording, it is in meaning, such as \"I sat a sitting\" (with a different word for sitting) and \"I stood a standing\", and what resembles that.",
+      "explanation": "When Arabic students conjugate a verb aloud they say ضَرَبَ، يَضْرِبُ، ضَرْبًا, and the third word is the maṣdar. In a sentence it stresses the action, or says what kind it was or how many times it happened. قتلًا shares its letters with قتلته, so it matches \"in wording\". قعودًا has different letters from جلست but means the same thing, so it matches \"in meaning\".",
+      "keyTerms": [
+        {
+          "id": "masdar-l1-kt1",
+          "arabic": "الْمَصْدَرُ",
+          "transliteration": "al-maṣdar",
+          "english": "Verbal noun",
+          "definition": "The noun naming the action itself, such as ضَرْب."
+        },
+        {
+          "id": "masdar-l1-kt2",
+          "arabic": "الْمَفْعُولُ الْمُطْلَقُ",
+          "transliteration": "al-mafʿūl al-muṭlaq",
+          "english": "Absolute object",
+          "definition": "The later name for the maṣdar when it is manṣūb in a sentence."
+        }
+      ],
+      "examples": [
+        {
+          "id": "masdar-l1-ex1",
+          "lessonId": "masdar-l1",
+          "arabicSentence": "حَفِظْتُ الدَّرْسَ حِفْظًا",
+          "translation": "I memorised the lesson thoroughly.",
+          "irabAnswer": "حِفْظًا: مصدر (مفعول مطلق) منصوب وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "masdar-l1-ex2",
+          "lessonId": "masdar-l1",
+          "arabicSentence": "فَرِحْتُ سُرُورًا",
+          "translation": "I rejoiced with gladness. (in meaning)",
+          "irabAnswer": "سُرُورًا: مصدر معنوي منصوب وعلامة نصبه الفتحة الظاهرة.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "masdar-l1-rq1",
+          "lessonId": "masdar-l1",
+          "type": "free",
+          "questionEnglish": "Define the maṣdar.",
+          "questionArabic": "ما المصدر؟",
+          "correctAnswer": "الاسم المنصوب الذي يجيء ثالثا في تصريف الفعل",
+          "hint": "Think of the order: past, present, then..."
+        },
+        {
+          "id": "masdar-l1-rq2",
+          "lessonId": "masdar-l1",
+          "type": "mcq",
+          "questionEnglish": "What kind of maṣdar is in جلستُ قعودًا?",
+          "options": [
+            "لفظي",
+            "معنوي"
+          ],
+          "correctAnswer": "معنوي",
+          "hint": "Do the two words share their letters?"
+        },
+        {
+          "id": "masdar-l1-rq3",
+          "lessonId": "masdar-l1",
+          "type": "free",
+          "questionEnglish": "Give the maṣdar of ضَرَبَ يَضْرِبُ.",
+          "correctAnswer": "ضَرْبًا",
+          "hint": "It is the third word."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "masdar-l1-mem1",
+          "lessonId": "masdar-l1",
+          "order": 1,
+          "arabicText": "الْمَصْدَرُ: هُوَ الِاسْمُ الْمَنْصُوبُ، الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الْفِعْلِ، نَحْوُ: ضَرَبَ يَضْرِبُ ضَرْبًا.",
+          "translation": "The maṣdar is the manṣūb noun that comes third when the verb is conjugated, such as: ḍaraba, yaḍribu, ḍarban."
+        },
+        {
+          "id": "masdar-l1-mem2",
+          "lessonId": "masdar-l1",
+          "order": 2,
+          "arabicText": "وَهُوَ قِسْمَانِ: لَفْظِيٌّ وَمَعْنَوِيٌّ فَإِنْ وَافَقَ لَفْظُهُ لَفْظَ فِعْلِهِ فَهُوَ لَفْظِيٌّ، نَحْوُ: قَتَلْتُهُ قَتْلًا.",
+          "translation": "It is of two kinds: in wording and in meaning. If its wording agrees with the wording of its verb, it is in wording, such as \"I killed him a killing\"."
+        },
+        {
+          "id": "masdar-l1-mem3",
+          "lessonId": "masdar-l1",
+          "order": 3,
+          "arabicText": "وَإِنْ وَافَقَ مَعْنَى فِعْلِهِ دُونَ لَفْظِهِ فَهُوَ مَعْنَوِيٌّ، نَحْوُ: جَلَسْتُ قُعُودًا، وَقُمْتُ وُقُوفًا، وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "If it agrees with the meaning of its verb but not its wording, it is in meaning, such as \"I sat a sitting\" (with a different word for sitting) and \"I stood a standing\", and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "masdar-l1-irab1",
+          "lessonId": "masdar-l1",
+          "level": 3,
+          "sentenceArabic": "ضَرَبْتُ اللِّصَّ ضَرْبًا",
+          "translation": "I struck the thief hard.",
+          "tokens": [
+            {
+              "word": "ضَرَبْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "اللِّصَّ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "اللِّصَّ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "ضَرْبًا",
+              "wordType": "اسم",
+              "role": "مفعول مطلق",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "ضَرْبًا: مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "masdar-l1-irab2",
+          "lessonId": "masdar-l1",
+          "level": 4,
+          "sentenceArabic": "قُمْتُ وُقُوفًا",
+          "translation": "I stood up.",
+          "tokens": [
+            {
+              "word": "قُمْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض",
+              "fullIrab": "قُمْتُ: فعل ماض، والتاء ضمير متصل في محل رفع فاعل."
+            },
+            {
+              "word": "وُقُوفًا",
+              "wordType": "اسم",
+              "role": "مفعول مطلق",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "وُقُوفًا: مفعول مطلق منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

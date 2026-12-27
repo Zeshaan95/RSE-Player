@@ -1,0 +1,174 @@
+{
+  "id": "tamyiz",
+  "number": 19,
+  "titleArabic": "بَابُ التَّمْيِيزِ",
+  "titleEnglish": "The Tamyīz (Specification)",
+  "description": "The noun that makes clear what something unclear refers to.",
+  "lessons": [
+    {
+      "id": "tamyiz-l1",
+      "chapterId": "tamyiz",
+      "order": 1,
+      "titleArabic": "التمييز وشروطه",
+      "titleEnglish": "The Tamyīz and Its Conditions",
+      "matnArabic": "التَّمْيِيزُ هُوَ: الِاسْمُ الْمَنْصُوبُ، الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الذَّوَاتِ، نَحْوُ قَوْلِكَ: \"تَصَبَّبَ زَيْدٌ عَرَقًا\"، وَ\"تَفَقَّأَ بَكْرٌ شَحْمًا\" وَ\"طَابَ مُحَمَّدٌ نَفْسًا\" وَ\"اشْتَرَيْتُ عِشْرِينَ غُلَامًا\" وَ\"مَلَكْتُ تِسْعِينَ نَعْجَةً\" وَ\"زَيْدٌ أَكْرَمُ مِنْكَ أَبًا\" وَ\"أَجْمَلُ مِنْكَ وَجْهًا\". وَلَا يَكُونُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ.",
+      "translation": "The tamyīz is the manṣūb noun that explains an unclear thing, like your saying: \"Zayd dripped with sweat\", \"Bakr burst with fat\", \"Muḥammad was content in himself\", \"I bought twenty servants\", \"I owned ninety ewes\", \"Zayd is nobler than you in father\" and \"more handsome than you in face\". It is only ever indefinite, and it only comes after the sentence is complete.",
+      "explanation": "The ḥāl explains a state, while the tamyīz explains a thing. \"I bought twenty\" leaves you asking \"twenty what?\", and the answer is the tamyīz. The first three examples clear up something unclear in the whole sentence: in what way did Zayd drip? The next two come after numbers, and the last two come after a comparison. A quick test is that the tamyīz answers \"of what?\" or \"in what respect?\", while the ḥāl answers \"how?\".",
+      "keyTerms": [
+        {
+          "id": "tamyiz-l1-kt1",
+          "arabic": "التَّمْيِيزُ",
+          "transliteration": "al-tamyīz",
+          "english": "Specification",
+          "definition": "A manṣūb, indefinite noun that explains what is meant."
+        },
+        {
+          "id": "tamyiz-l1-kt2",
+          "arabic": "الذَّوَاتُ",
+          "transliteration": "al-dhawāt",
+          "english": "Things, essences",
+          "definition": "What the tamyīz explains, as opposed to states."
+        }
+      ],
+      "examples": [
+        {
+          "id": "tamyiz-l1-ex1",
+          "lessonId": "tamyiz-l1",
+          "arabicSentence": "عِنْدِي عِشْرُونَ كِتَابًا",
+          "translation": "I have twenty books.",
+          "irabAnswer": "كِتَابًا: تمييز منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "tamyiz-l1-ex2",
+          "lessonId": "tamyiz-l1",
+          "arabicSentence": "ازْدَادَ الطَّالِبُ عِلْمًا",
+          "translation": "The student increased in knowledge.",
+          "irabAnswer": "عِلْمًا: تمييز منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "tamyiz-l1-rq1",
+          "lessonId": "tamyiz-l1",
+          "type": "free",
+          "questionEnglish": "Define the tamyīz.",
+          "questionArabic": "ما التمييز؟",
+          "correctAnswer": "الاسم المنصوب المفسر لما انبهم من الذوات",
+          "hint": "Compare it with the ḥāl: only the last word differs."
+        },
+        {
+          "id": "tamyiz-l1-rq2",
+          "lessonId": "tamyiz-l1",
+          "type": "free",
+          "questionEnglish": "What is the difference between the ḥāl and the tamyīz?",
+          "correctAnswer": "The ḥāl explains an unclear state (هيئة); the tamyīz explains an unclear thing (ذات).",
+          "hint": "One answers \"how?\", the other \"of what?\"."
+        },
+        {
+          "id": "tamyiz-l1-rq3",
+          "lessonId": "tamyiz-l1",
+          "type": "mcq",
+          "questionEnglish": "What is نعجة in ملكتُ تسعين نعجةً?",
+          "options": [
+            "حال",
+            "تمييز",
+            "مفعول به"
+          ],
+          "correctAnswer": "تمييز",
+          "hint": "Ninety what?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "tamyiz-l1-mem1",
+          "lessonId": "tamyiz-l1",
+          "order": 1,
+          "arabicText": "التَّمْيِيزُ هُوَ: الِاسْمُ الْمَنْصُوبُ، الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الذَّوَاتِ، نَحْوُ قَوْلِكَ: \"تَصَبَّبَ زَيْدٌ عَرَقًا\"، وَ\"تَفَقَّأَ بَكْرٌ شَحْمًا\" وَ\"طَابَ مُحَمَّدٌ نَفْسًا\"",
+          "translation": "The tamyīz is the manṣūb noun that explains an unclear thing, like your saying: \"Zayd dripped with sweat\", \"Bakr burst with fat\", \"Muḥammad was content in himself\","
+        },
+        {
+          "id": "tamyiz-l1-mem2",
+          "lessonId": "tamyiz-l1",
+          "order": 2,
+          "arabicText": "وَ\"اشْتَرَيْتُ عِشْرِينَ غُلَامًا\" وَ\"مَلَكْتُ تِسْعِينَ نَعْجَةً\" وَ\"زَيْدٌ أَكْرَمُ مِنْكَ أَبًا\" وَ\"أَجْمَلُ مِنْكَ وَجْهًا\".",
+          "translation": "\"I bought twenty servants\", \"I owned ninety ewes\", \"Zayd is nobler than you in father\" and \"more handsome than you in face\"."
+        },
+        {
+          "id": "tamyiz-l1-mem3",
+          "lessonId": "tamyiz-l1",
+          "order": 3,
+          "arabicText": "وَلَا يَكُونُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ.",
+          "translation": "It is only ever indefinite, and it only comes after the sentence is complete."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "tamyiz-l1-irab1",
+          "lessonId": "tamyiz-l1",
+          "level": 3,
+          "sentenceArabic": "طَابَ زَيْدٌ نَفْسًا",
+          "translation": "Zayd was content in himself.",
+          "tokens": [
+            {
+              "word": "طَابَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "نَفْسًا",
+              "wordType": "اسم",
+              "role": "تمييز",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "نَفْسًا: تمييز منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "tamyiz-l1-irab2",
+          "lessonId": "tamyiz-l1",
+          "level": 4,
+          "sentenceArabic": "قَرَأْتُ ثَلَاثِينَ صَفْحَةً",
+          "translation": "I read thirty pages.",
+          "tokens": [
+            {
+              "word": "قَرَأْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "ثَلَاثِينَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه ملحق بجمع المذكر السالم",
+              "fullIrab": "ثَلَاثِينَ: مفعول به منصوب وعلامة نصبه الياء، لأنه ملحق بجمع المذكر السالم."
+            },
+            {
+              "word": "صَفْحَةً",
+              "wordType": "اسم",
+              "role": "تمييز",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "صَفْحَةً: تمييز منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

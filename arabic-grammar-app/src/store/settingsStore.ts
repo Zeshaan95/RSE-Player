@@ -1,7 +1,6 @@
 import { create } from 'zustand'
-import { createJSONStorage, persist } from 'zustand/middleware'
-import { zustandKvStorage } from '@/lib/zustandStorage'
-import { STORAGE_KEYS } from '@/lib/storage'
+import { persist } from 'zustand/middleware'
+import { STORAGE_KEYS, persistStorage } from '@/lib/storage'
 
 export interface ReviewSessionSizes {
   memorisation: number
@@ -9,11 +8,13 @@ export interface ReviewSessionSizes {
   irab: number
 }
 
+export type Theme = 'light' | 'dark' | 'system'
+
 interface SettingsState {
-  theme: 'light' | 'dark' | 'system'
+  theme: Theme
   reviewSessionSizes: ReviewSessionSizes
-  setTheme: (theme: 'light' | 'dark' | 'system') => void
-  setReviewSessionSizes: (sizes: ReviewSessionSizes) => void
+  setTheme: (theme: Theme) => void
+  setReviewSize: (bucket: keyof ReviewSessionSizes, size: number) => void
 }
 
 export const useSettingsStore = create<SettingsState>()(
@@ -22,11 +23,11 @@ export const useSettingsStore = create<SettingsState>()(
       theme: 'system',
       reviewSessionSizes: { memorisation: 5, grammar: 5, irab: 5 },
       setTheme: (theme) => set({ theme }),
-      setReviewSessionSizes: (sizes) => set({ reviewSessionSizes: sizes }),
+      setReviewSize: (bucket, size) =>
+        set((s) => ({
+          reviewSessionSizes: { ...s.reviewSessionSizes, [bucket]: Math.min(50, Math.max(0, Math.round(size) || 0)) },
+        })),
     }),
-    {
-      name: STORAGE_KEYS.settings,
-      storage: createJSONStorage(() => zustandKvStorage),
-    },
+    { name: STORAGE_KEYS.settings, storage: persistStorage() },
   ),
 )

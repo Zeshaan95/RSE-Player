@@ -5,14 +5,10 @@ export function useApplyTheme() {
   const theme = useSettingsStore((s) => s.theme)
 
   useEffect(() => {
-    const root = document.documentElement
-    if (theme === 'dark') {
-      root.classList.add('dark')
-    } else if (theme === 'light') {
-      root.classList.remove('dark')
-    } else {
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-      root.classList.toggle('dark', prefersDark)
-    }
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    const apply = () => document.documentElement.classList.toggle('dark', theme === 'dark' || (theme === 'system' && system.matches))
+    apply()
+    system.addEventListener('change', apply)
+    return () => system.removeEventListener('change', apply)
   }, [theme])
 }

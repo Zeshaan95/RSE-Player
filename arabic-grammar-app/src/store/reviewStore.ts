@@ -1,35 +1,45 @@
 import { create } from 'zustand'
-import { createJSONStorage, persist } from 'zustand/middleware'
-import type { AnswerLogEntry, ConfidenceRating, MasteryStatus, ReviewItem, ReviewItemType } from '@/types'
-import { createReviewItem, scheduleReview } from '@/lib/srs'
-import { zustandKvStorage } from '@/lib/zustandStorage'
-import { STORAGE_KEYS } from '@/lib/storage'
-import { useProgressStore } from '@/store/progressStore'
+import { persist } from 'zustand/middleware'
+import type { AnswerLogEntry, ConfidenceRating, Lesson, ReviewItem, ReviewItemType } from '@/types'
+import { buildCard, lessonItems } from '@/lib/cards'
+import { startOfDay } from '@/lib/date'
+import { MASTERY_INTERVAL_DAYS, applyManualStatus, createReviewItem, scheduleReview } from '@/lib/srs'
+import { STORAGE_KEYS, persistStorage } from '@/lib/storage'
+
+const MAX_LOG = 1000
+
+export interface ItemRef {
+  itemType: ReviewItemType
+  refId: string
+  lessonId: string
+  chapterId: string
+}
 
 interface ReviewState {
   items: Record<string, ReviewItem>
   answerLog: AnswerLogEntry[]
-
-  /** Get (creating if necessary) the SRS record for a given study item. */
-  ensureItem: (itemType: ReviewItemType, refId: string, lessonId: string, chapterId: string) => ReviewItem
-  getItem: (itemType: ReviewItemType, refId: string) => ReviewItem | undefined
-  /** Rate the item, reschedule it, and log the answer. Returns the updated item. */
-  rate: (
-    itemType: ReviewItemType,
-    refId: string,
-    lessonId: string,
-    chapterId: string,
-    confidence: ConfidenceRating,
-    userAnswer?: string,
-  ) => ReviewItem
-  logFreeAnswer: (entry: Omit<AnswerLogEntry, 'id' | 'answeredAt'>) => void
-  /** Explicit manual override of an item's mastery status, independent of the SRS rating flow. */
-  setStatus: (itemType: ReviewItemType, refId: string, lessonId: string, chapterId: string, status: MasteryStatus) => void
-  allItems: () => ReviewItem[]
+  /** Puts a studied lesson into the review schedule, starting tomorrow. */
+  introduceLesson: (lesson: Lesson, now?: Date) => void
+  rate: (ref: ItemRef, rating: ConfidenceRating, userAnswer?: string, now?: Date) => ReviewItem
+  setStatus: (ref: ItemRef, status: 'mastered' | 'learning' | 'needs_review', now?: Date) => void
 }
 
-function idFor(itemType: ReviewItemType, refId: string): string {
-  return `${itemType}:${refId}`
+export const itemId = (ref: Pick<ItemRef, 'itemType' | 'refId'>) => `${ref.itemType}:${ref.refId}`
+
+const newItem = (r: ItemRef, now: Date, due = now) => createReviewItem(r.itemType, r.refId, r.lessonId, r.chapterId, now, due)
+
+/**
+ * Version 0 scheduled the whole book on the first visit, tracked iʿrāb by
+ * sentence, and called an item mastered after one "easy". Keep real answers only.
+ */
+export function migrateReviewState(old: { items?: Record<string, ReviewItem> }) {
+  const items: Record<string, ReviewItem> = {}
+  for (const item of Object.values(old.items ?? {})) {
+    if (!item.lastReviewedAt || item.itemType === 'irab' || !buildCard(item.itemType, item.refId)) continue
+    const overrated = item.status === 'mastered' && item.intervalDays < MASTERY_INTERVAL_DAYS
+    items[item.id] = { ...item, status: overrated ? 'review' : item.status }
+  }
+  return { items, answerLog: [] }
 }
 
 export const useReviewStore = create<ReviewState>()(
@@ -38,79 +48,35 @@ export const useReviewStore = create<ReviewState>()(
       items: {},
       answerLog: [],
 
-      ensureItem: (itemType, refId, lessonId, chapterId) => {
-        const id = idFor(itemType, refId)
-        const existing = get().items[id]
-        if (existing) return existing
-        const created = createReviewItem(itemType, refId, lessonId, chapterId)
-        set((s) => ({ items: { ...s.items, [id]: created } }))
-        return created
-      },
+      introduceLesson: (lesson, now = new Date()) =>
+        set((s) => {
+          const items = { ...s.items }
+          for (const { itemType, refId } of lessonItems(lesson)) {
+            const ref = { itemType, refId, lessonId: lesson.id, chapterId: lesson.chapterId }
+            items[itemId(ref)] ??= newItem(ref, now, startOfDay(now, 1))
+          }
+          return { items }
+        }),
 
-      getItem: (itemType, refId) => get().items[idFor(itemType, refId)],
-
-      rate: (itemType, refId, lessonId, chapterId, confidence, userAnswer) => {
-        const id = idFor(itemType, refId)
-        const current = get().items[id] ?? createReviewItem(itemType, refId, lessonId, chapterId)
-        const updated = scheduleReview(current, confidence)
-
-        // A lapse on something previously learned - surface it as a
-        // forgotten/difficult topic so review sessions prioritise it.
-        if (confidence === 'again' && (current.status === 'review' || current.status === 'mastered')) {
-          const progress = useProgressStore.getState()
-          progress.addForgottenTopic(refId)
-          progress.addDifficultTopic(refId)
-        }
-        if (updated.longestIntervalDays > current.longestIntervalDays) {
-          useProgressStore.getState().noteRetentionInterval(updated.longestIntervalDays)
-        }
-        if (
-          updated.status === 'mastered' &&
-          current.status !== 'mastered' &&
-          (itemType === 'recall' || itemType === 'explain')
-        ) {
-          useProgressStore.getState().markConceptMastered(refId)
-        }
-
-        set((s) => ({
-          items: { ...s.items, [id]: updated },
-          answerLog: [
-            ...s.answerLog,
-            {
-              id: `${id}:${Date.now()}`,
-              reviewItemId: id,
-              itemType,
-              refId,
-              answeredAt: new Date().toISOString(),
-              confidence,
-              correct: confidence !== 'again',
-              userAnswer,
-            },
-          ],
-        }))
+      rate: (ref, rating, userAnswer, now = new Date()) => {
+        const id = itemId(ref)
+        const updated = scheduleReview(get().items[id] ?? newItem(ref, now), rating, now)
+        const entry: AnswerLogEntry = { itemId: id, answeredAt: now.toISOString(), rating, userAnswer }
+        set((s) => ({ items: { ...s.items, [id]: updated }, answerLog: [...s.answerLog, entry].slice(-MAX_LOG) }))
         return updated
       },
 
-      logFreeAnswer: (entry) => {
-        set((s) => ({
-          answerLog: [
-            ...s.answerLog,
-            { ...entry, id: `${entry.itemType}:${entry.refId}:${Date.now()}`, answeredAt: new Date().toISOString() },
-          ],
-        }))
-      },
-
-      setStatus: (itemType, refId, lessonId, chapterId, status) => {
-        const id = idFor(itemType, refId)
-        const current = get().items[id] ?? createReviewItem(itemType, refId, lessonId, chapterId)
-        set((s) => ({ items: { ...s.items, [id]: { ...current, status } } }))
-      },
-
-      allItems: () => Object.values(get().items),
+      setStatus: (ref, status, now = new Date()) =>
+        set((s) => {
+          const id = itemId(ref)
+          return { items: { ...s.items, [id]: applyManualStatus(s.items[id] ?? newItem(ref, now), status, now) } }
+        }),
     }),
     {
       name: STORAGE_KEYS.reviewItems,
-      storage: createJSONStorage(() => zustandKvStorage),
+      storage: persistStorage(),
+      version: 1,
+      migrate: (old) => migrateReviewState(old as { items?: Record<string, ReviewItem> }) as unknown as ReviewState,
     },
   ),
 )

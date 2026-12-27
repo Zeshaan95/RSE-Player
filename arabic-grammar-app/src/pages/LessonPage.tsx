@@ -1,132 +1,133 @@
-import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { Card, PlaceholderNotice } from '@/components/Card'
-import { ArabicText } from '@/components/ArabicText'
+import { ArabicInline, ArabicText } from '@/components/ArabicText'
 import { BookmarkButton } from '@/components/BookmarkButton'
-import { getChapterForLesson, getLesson } from '@/lib/content'
+import { ExampleCard } from '@/components/ExampleCard'
+import { LessonContent } from '@/components/LessonContent'
+import { Message } from '@/components/ui'
+import { getChapter, getLesson, studyLessons } from '@/lib/content'
 import { useProgressStore } from '@/store/progressStore'
+import { itemId, useReviewStore } from '@/store/reviewStore'
+import type { Lesson } from '@/types'
+
+const STATUSES = [
+  ['mastered', 'Memorised'],
+  ['learning', 'Learning'],
+  ['needs_review', 'Needs review'],
+] as const
+
+function PassageStatus({ lesson }: { lesson: Lesson }) {
+  const items = useReviewStore((s) => s.items)
+  const setStatus = useReviewStore((s) => s.setStatus)
+  return (
+    <section className="card flex flex-col gap-3">
+      <h2 className="font-medium">How well do you know each passage?</h2>
+      <p className="text-sm text-soft">
+        The app updates this as you answer. You can also set it yourself: a passage marked “Memorised” is checked again in two weeks.
+      </p>
+      {lesson.memorisationSections.map((section) => {
+        const ref = { itemType: 'memorisation' as const, refId: section.id, lessonId: lesson.id, chapterId: lesson.chapterId }
+        const status = items[itemId(ref)]?.status
+        const shown = status === 'review' ? 'learning' : status
+        return (
+          <div key={section.id} className="flex flex-col gap-2 border-t border-line pt-3">
+            <ArabicText size="sm" className="line-clamp-1">
+              {section.arabicText}
+            </ArabicText>
+            <div role="group" aria-label="Status" className="flex flex-wrap gap-2">
+              {STATUSES.map(([value, label]) => (
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={shown === value}
+                  onClick={() => setStatus(ref, value)}
+                  className={`rounded-md border px-2.5 py-1.5 text-xs ${shown === value ? 'border-accent bg-tint font-medium text-accent' : 'border-line text-soft hover:border-accent'}`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )
+      })}
+    </section>
+  )
+}
 
 export function LessonPage() {
-  const { lessonId } = useParams<{ lessonId: string }>()
-  const lesson = lessonId ? getLesson(lessonId) : undefined
-  const chapter = lessonId ? getChapterForLesson(lessonId) : undefined
-  const setCurrentLesson = useProgressStore((s) => s.setCurrentLesson)
-  const markLessonCompleted = useProgressStore((s) => s.markLessonCompleted)
-  const lessonsCompleted = useProgressStore((s) => s.lessonsCompleted)
+  const { lessonId } = useParams()
+  const lesson = getLesson(lessonId)
+  const completed = useProgressStore((s) => s.lessonsCompleted)
+  const completeLesson = useProgressStore((s) => s.completeLesson)
 
-  useEffect(() => {
-    if (lesson && chapter) setCurrentLesson(chapter.id, lesson.id)
-  }, [lesson, chapter, setCurrentLesson])
-
-  if (!lesson || !chapter) {
-    return <p className="text-sm text-[var(--color-ink-soft)]">Lesson not found.</p>
+  if (!lesson) {
+    return <Message title="Lesson not found" actions={<Link to="/curriculum" className="btn-primary">See all lessons</Link>} />
   }
 
-  const isCompleted = lessonsCompleted.includes(lesson.id)
+  const chapter = getChapter(lesson.chapterId)
+  const done = completed.includes(lesson.id)
+  const following = studyLessons[studyLessons.indexOf(lesson) + 1]
 
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-1">
-        <Link to="/curriculum" className="text-xs text-[var(--color-ink-soft)] hover:underline">
-          ← {chapter.titleEnglish}
+    <div className="flex flex-col gap-5">
+      <header className="flex flex-col gap-1">
+        <Link to="/curriculum" className="text-sm text-soft underline">
+          Chapter {chapter?.number}: {chapter?.titleEnglish}
         </Link>
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h1 className="font-arabic text-2xl">{lesson.titleArabic}</h1>
-          <BookmarkButton itemType="recall" refId={lesson.id} lessonId={lesson.id} />
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <h1>
+            <ArabicInline className="block text-left text-2xl">{lesson.titleArabic}</ArabicInline>
+            <span className="text-lg font-medium">{lesson.titleEnglish}</span>
+          </h1>
+          <BookmarkButton itemType="lesson" refId={lesson.id} lessonId={lesson.id} />
         </div>
-        <p className="text-sm text-[var(--color-ink-soft)]">{lesson.titleEnglish}</p>
-      </div>
+      </header>
 
-      {lesson.isPlaceholder && <PlaceholderNotice />}
+      <LessonContent lesson={lesson} />
 
-      <Card className="flex flex-col gap-4">
-        <div>
-          <span className="mb-1 block text-xs font-medium uppercase tracking-wide text-[var(--color-ink-soft)]">
-            Matn (original text)
-          </span>
-          <ArabicText size="xl" matn>
-            {lesson.matnArabic}
-          </ArabicText>
-        </div>
-        <div>
-          <span className="mb-1 block text-xs font-medium uppercase tracking-wide text-[var(--color-ink-soft)]">
-            Translation
-          </span>
-          <p className="text-[var(--color-ink)]">{lesson.translation}</p>
-        </div>
-      </Card>
+      <section className="flex flex-col gap-3">
+        <h2 className="font-medium">Examples</h2>
+        {lesson.examples.map((e) => (
+          <ExampleCard key={e.id} example={e} />
+        ))}
+      </section>
 
-      <Card className="flex flex-col gap-2">
-        <h2 className="font-medium">Explanation</h2>
-        <p className="text-sm leading-relaxed text-[var(--color-ink)]">{lesson.explanation}</p>
-      </Card>
-
-      {lesson.keyTerms.length > 0 && (
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Key terminology</h2>
-          <dl className="flex flex-col divide-y divide-[var(--color-border)]">
-            {lesson.keyTerms.map((term) => (
-              <div key={term.id} className="flex flex-col gap-1 py-2 sm:flex-row sm:items-baseline sm:gap-3">
-                <dt className="flex shrink-0 items-baseline gap-2 sm:w-40">
-                  <span className="font-arabic text-lg">{term.arabic}</span>
-                </dt>
-                <dd className="text-sm text-[var(--color-ink-soft)]">
-                  <span className="font-medium text-[var(--color-ink)]">{term.english}</span> — {term.definition}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </Card>
+      {!lesson.isPlaceholder && (
+        <>
+          <section className="card flex flex-col gap-3">
+            <h2 className="font-medium">Now test yourself</h2>
+            <div className="flex flex-wrap gap-3">
+              <Link to="memorise" className="btn-primary">
+                Memorise the matn
+              </Link>
+              <Link to="recall" className="btn-secondary">
+                Answer questions
+              </Link>
+              <Link to={`/explain/${lesson.id}`} className="btn-secondary">
+                Explain it yourself
+              </Link>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 border-t border-line pt-3 text-sm">
+              {done ? (
+                <span className="text-soft">You have studied this lesson. It is in your review schedule.</span>
+              ) : (
+                <>
+                  <button type="button" onClick={() => completeLesson(lesson.id)} className="btn-secondary">
+                    Mark as studied
+                  </button>
+                  <span className="text-soft">Its questions will join your reviews from tomorrow.</span>
+                </>
+              )}
+            </div>
+          </section>
+          <PassageStatus lesson={lesson} />
+        </>
       )}
 
-      {lesson.examples.length > 0 && (
-        <Card className="flex flex-col gap-3">
-          <div className="flex items-center justify-between">
-            <h2 className="font-medium">Examples</h2>
-            <Link to={`/examples?lesson=${lesson.id}`} className="text-xs text-[var(--color-accent)] hover:underline">
-              Open in Example Bank →
-            </Link>
-          </div>
-          <ul className="flex flex-col gap-2">
-            {lesson.examples.slice(0, 3).map((ex) => (
-              <li key={ex.id} className="rounded-lg border border-[var(--color-border)] px-3 py-2">
-                <ArabicText size="lg">{ex.arabicSentence}</ArabicText>
-                <p className="text-sm text-[var(--color-ink-soft)]">{ex.translation}</p>
-              </li>
-            ))}
-          </ul>
-        </Card>
+      {following && (
+        <Link to={`/lesson/${following.id}`} className="self-end text-sm text-soft underline">
+          Next: {following.titleEnglish}
+        </Link>
       )}
-
-      <div className="flex flex-wrap gap-3">
-        <Link
-          to={`/lesson/${lesson.id}/memorise`}
-          className="rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white hover:opacity-90"
-        >
-          Memorise this passage
-        </Link>
-        <Link
-          to={`/lesson/${lesson.id}/recall`}
-          className="rounded-lg border border-[var(--color-border)] px-4 py-2 text-sm font-medium hover:border-[var(--color-accent)]"
-        >
-          Practice recall
-        </Link>
-        <Link
-          to={`/explain/${lesson.id}`}
-          className="rounded-lg border border-[var(--color-border)] px-4 py-2 text-sm font-medium hover:border-[var(--color-accent)]"
-        >
-          Explain it yourself
-        </Link>
-        {!isCompleted && (
-          <button
-            type="button"
-            onClick={() => markLessonCompleted(lesson.id)}
-            className="rounded-lg border border-emerald-500 px-4 py-2 text-sm font-medium text-emerald-700 hover:bg-emerald-50"
-          >
-            Mark lesson as studied
-          </button>
-        )}
-      </div>
     </div>
   )
 }

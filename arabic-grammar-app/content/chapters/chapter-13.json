@@ -1,0 +1,174 @@
+{
+  "id": "badal",
+  "number": 13,
+  "titleArabic": "بَابُ الْبَدَلِ",
+  "titleEnglish": "Substitution (al-Badal)",
+  "description": "The fourth follower, and its four kinds.",
+  "lessons": [
+    {
+      "id": "badal-l1",
+      "chapterId": "badal",
+      "order": 1,
+      "titleArabic": "البدل وأقسامه",
+      "titleEnglish": "Substitution and Its Four Kinds",
+      "matnArabic": "إِذَا أُبْدِلَ اسْمٌ مِنِ اسْمٍ أَوْ فِعْلٌ مِنْ فِعْلٍ تَبِعَهُ فِي جَمِيعِ إِعْرَابِهِ. وَهُوَ أَرْبَعَةُ أَقْسَامٍ: بَدَلُ الشَّيْءِ مِنَ الشَّيْءِ، وَبَدَلُ الْبَعْضِ مِنَ الْكُلِّ، وَبَدَلُ الِاشْتِمَالِ، وَبَدَلُ الْغَلَطِ، نَحْوُ قَوْلِكَ: \"قَامَ زَيْدٌ أَخُوكَ، وَأَكَلْتُ الرَّغِيفَ ثُلُثَهُ، وَنَفَعَنِي زَيْدٌ عِلْمُهُ، وَرَأَيْتُ زَيْدًا الْفَرَسَ\"، أَرَدْتَ أَنْ تَقُولَ: الْفَرَسَ فَغَلِطْتَ فَأَبْدَلْتَ زَيْدًا مِنْهُ.",
+      "translation": "When a noun is substituted for a noun, or a verb for a verb, it follows it in all of its iʿrāb. It is of four kinds: substituting a thing for the same thing, the part for the whole, something connected to it, and the correction of a slip. Like your saying: \"Zayd, your brother, stood\", \"I ate the loaf, a third of it\", \"Zayd benefited me, his knowledge\", and \"I saw Zayd, the horse\": you meant to say \"the horse\", made a slip, and put Zayd in its place.",
+      "explanation": "The badal is the word you really meant, coming after a word that prepared the way for it. The four examples in the matn match the four kinds in order. أخوك is Zayd himself. ثلثه is a part of the loaf. علمه is neither Zayd nor a part of him, but something that belongs to him. الفرس corrects a slip of the tongue. A useful test for the first kind is to remove the first word: قام أخوك still makes sense.",
+      "keyTerms": [
+        {
+          "id": "badal-l1-kt1",
+          "arabic": "الْبَدَلُ",
+          "transliteration": "al-badal",
+          "english": "Substitute",
+          "definition": "A follower that is itself the word intended."
+        },
+        {
+          "id": "badal-l1-kt2",
+          "arabic": "بَدَلُ الِاشْتِمَالِ",
+          "transliteration": "badal al-ishtimāl",
+          "english": "Substitution of something connected",
+          "definition": "When the second word is a quality or possession of the first."
+        }
+      ],
+      "examples": [
+        {
+          "id": "badal-l1-ex1",
+          "lessonId": "badal-l1",
+          "arabicSentence": "جَاءَ خَالِدٌ أَبُوكَ",
+          "translation": "Khālid, your father, came.",
+          "irabAnswer": "أَبُوكَ: بدل مرفوع وعلامة رفعه الواو، لأنه من الأسماء الخمسة.",
+          "difficulty": 2
+        },
+        {
+          "id": "badal-l1-ex2",
+          "lessonId": "badal-l1",
+          "arabicSentence": "أَعْجَبَنِي الطَّالِبُ خُلُقُهُ",
+          "translation": "The student impressed me, his character.",
+          "irabAnswer": "خُلُقُهُ: بدل اشتمال مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "badal-l1-rq1",
+          "lessonId": "badal-l1",
+          "type": "free",
+          "questionEnglish": "Name the four kinds of substitution.",
+          "questionArabic": "ما أقسام البدل؟",
+          "correctAnswer": "بدل الشيء من الشيء، وبدل البعض من الكل، وبدل الاشتمال، وبدل الغلط",
+          "hint": "The same, a part, something connected, a slip."
+        },
+        {
+          "id": "badal-l1-rq2",
+          "lessonId": "badal-l1",
+          "type": "mcq",
+          "questionEnglish": "Which kind is أكلتُ الرغيفَ ثلثَه?",
+          "options": [
+            "بدل البعض من الكل",
+            "بدل الاشتمال",
+            "بدل الغلط"
+          ],
+          "correctAnswer": "بدل البعض من الكل",
+          "hint": "What is a third of the loaf?"
+        },
+        {
+          "id": "badal-l1-rq3",
+          "lessonId": "badal-l1",
+          "type": "free",
+          "questionEnglish": "Give the example in the matn for بدل الاشتمال.",
+          "correctAnswer": "نفعني زيدٌ علمُه",
+          "hint": "What was beneficial about Zayd?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "badal-l1-mem1",
+          "lessonId": "badal-l1",
+          "order": 1,
+          "arabicText": "إِذَا أُبْدِلَ اسْمٌ مِنِ اسْمٍ أَوْ فِعْلٌ مِنْ فِعْلٍ تَبِعَهُ فِي جَمِيعِ إِعْرَابِهِ.",
+          "translation": "When a noun is substituted for a noun, or a verb for a verb, it follows it in all of its iʿrāb."
+        },
+        {
+          "id": "badal-l1-mem2",
+          "lessonId": "badal-l1",
+          "order": 2,
+          "arabicText": "وَهُوَ أَرْبَعَةُ أَقْسَامٍ: بَدَلُ الشَّيْءِ مِنَ الشَّيْءِ، وَبَدَلُ الْبَعْضِ مِنَ الْكُلِّ، وَبَدَلُ الِاشْتِمَالِ، وَبَدَلُ الْغَلَطِ،",
+          "translation": "It is of four kinds: substituting a thing for the same thing, the part for the whole, something connected to it, and the correction of a slip."
+        },
+        {
+          "id": "badal-l1-mem3",
+          "lessonId": "badal-l1",
+          "order": 3,
+          "arabicText": "نَحْوُ قَوْلِكَ: \"قَامَ زَيْدٌ أَخُوكَ، وَأَكَلْتُ الرَّغِيفَ ثُلُثَهُ، وَنَفَعَنِي زَيْدٌ عِلْمُهُ، وَرَأَيْتُ زَيْدًا الْفَرَسَ\"، أَرَدْتَ أَنْ تَقُولَ: الْفَرَسَ فَغَلِطْتَ فَأَبْدَلْتَ زَيْدًا مِنْهُ.",
+          "translation": "Like your saying: \"Zayd, your brother, stood\", \"I ate the loaf, a third of it\", \"Zayd benefited me, his knowledge\", and \"I saw Zayd, the horse\": you meant to say \"the horse\", made a slip, and put Zayd in its place."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "badal-l1-irab1",
+          "lessonId": "badal-l1",
+          "level": 3,
+          "sentenceArabic": "قَامَ زَيْدٌ أَخُوكَ",
+          "translation": "Zayd, your brother, stood.",
+          "tokens": [
+            {
+              "word": "قَامَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "أَخُوكَ",
+              "wordType": "اسم",
+              "role": "بدل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَخُوكَ: بدل مرفوع وعلامة رفعه الواو، لأنه من الأسماء الخمسة."
+            }
+          ]
+        },
+        {
+          "id": "badal-l1-irab2",
+          "lessonId": "badal-l1",
+          "level": 4,
+          "sentenceArabic": "قَرَأْتُ الْكِتَابَ نِصْفَهُ",
+          "translation": "I read the book, half of it.",
+          "tokens": [
+            {
+              "word": "قَرَأْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْكِتَابَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْكِتَابَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "نِصْفَهُ",
+              "wordType": "اسم",
+              "role": "بدل",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "نِصْفَهُ: بدل منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,28 +1,390 @@
 {
-  "id": "ch6",
+  "id": "ch5",
   "number": 6,
-  "titleArabic": "بَابُ الْمَفْعُولِ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ",
-  "titleEnglish": "The Chapter of the Passive Subject (nāʾib al-fāʿil)",
-  "description": "PLACEHOLDER CHAPTER - the authentic matn text for this chapter has not yet been inserted into the curriculum. This entry exists to show the intended shape of the curriculum and should not be memorised or quoted as the actual text of al-Ājurrūmiyyah.",
-  "isPlaceholder": true,
+  "titleArabic": "بَابُ الْفَاعِلِ",
+  "titleEnglish": "The Doer (al-Fāʿil)",
+  "description": "The first of the marfūʿ nouns: the one who does the action of the verb.",
   "lessons": [
     {
-      "id": "ch6-l1",
-      "chapterId": "ch6",
+      "id": "ch5-l1",
+      "chapterId": "ch5",
       "order": 1,
-      "titleArabic": "نائب الفاعل",
-      "titleEnglish": "The Substitute Subject (Placeholder)",
-      "matnArabic": "[PLACEHOLDER - the authentic Arabic matn for this section has not yet been added. Replace this field with the verified text before using this lesson for memorisation.]",
-      "translation": "[Placeholder - awaiting the authentic matn text above before a translation can be finalised.]",
-      "explanation": "This chapter of al-Ājurrūmiyyah traditionally covers the noun that stands in for the fāʿil when a verb is put into the passive voice (mabnī li-l-majhūl), e.g. ضُرِبَ زَيْدٌ ('Zayd was struck'), where زيدٌ takes the same marfūʿ case as a fāʿil would. The real matn wording has intentionally been left out here rather than approximated, in line with the requirement not to fabricate or paraphrase the original text. Insert the verified Arabic text from a reliable printed edition to activate this lesson for memorisation and recall practice.",
+      "titleArabic": "تعريف الفاعل وأقسامه",
+      "titleEnglish": "The Definition of al-Fāʿil and Its Two Kinds",
+      "matnArabic": "الْفَاعِلُ هُوَ: الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ. وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٍ، وَمُضْمَرٍ. فَالظَّاهِرُ نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ، وَيَقُومُ زَيْدٌ، وَقَامَ الزَّيْدَانِ، وَيَقُومُ الزَّيْدَانِ، وَقَامَ الزَّيْدُونَ، وَيَقُومُ الزَّيْدُونَ، وَقَامَ الرِّجَالُ، وَيَقُومُ الرِّجَالُ، وَقَامَتْ هِنْدٌ، وَتَقُومُ هِنْدٌ، وَقَامَتِ الْهِنْدَانِ، وَتَقُومُ الْهِنْدَانِ، وَقَامَتِ الْهِنْدَاتُ، وَتَقُومُ الْهِنْدَاتُ، وَقَامَتِ الْهُنُودُ، وَتَقُومُ الْهُنُودُ، وَقَامَ أَخُوكَ، وَيَقُومُ أَخُوكَ، وَقَامَ غُلَامِي، وَيَقُومُ غُلَامِي، وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "The doer is the marfūʿ noun whose verb is mentioned before it. It is of two kinds: explicit and pronoun. The explicit is like your saying: Zayd stood, Zayd stands; the two Zayds stood, the two Zayds stand; the Zayds stood, the Zayds stand; the men stood, the men stand; Hind stood, Hind stands; the two Hinds stood, the two Hinds stand; the Hinds stood, the Hinds stand (sound plural); the Hinds stood, the Hinds stand (broken plural); your brother stood, your brother stands; my servant stood, my servant stands; and what resembles that.",
+      "explanation": "Three things are packed into this definition. The fāʿil is a noun, it is marfūʿ, and its verb comes before it. If the noun comes first, as in زيدٌ قامَ, it is no longer called the fāʿil but the mubtadaʾ. The examples are not random. They run through the signs of rafʿ you have already learned: ḍammah in زيدٌ and الرجالُ, alif in الزيدانِ, wāw in الزيدونَ and أخوك. In غلامي the ḍammah is estimated, because the yāʾ of \"my\" needs a kasrah before it. Notice too that the verb stays singular even when the doer is dual or plural, and that it takes a tāʾ for a feminine doer.",
       "keyTerms": [
-        { "id": "kt-naib", "arabic": "نَائِبُ الْفَاعِلِ", "transliteration": "nāʾib al-fāʿil", "english": "Substitute subject", "definition": "The noun that takes the grammatical position of the fāʿil when the verb is passive." }
+        {
+          "id": "kt-fail",
+          "arabic": "الْفَاعِلُ",
+          "transliteration": "al-fāʿil",
+          "english": "The subject / doer",
+          "definition": "The marfūʿ noun that performs the action of the verb preceding it."
+        },
+        {
+          "id": "kt-dhahir",
+          "arabic": "ظَاهِرٌ",
+          "transliteration": "ẓāhir",
+          "english": "Apparent",
+          "definition": "An explicit, separately-written noun functioning as the fāʿil."
+        },
+        {
+          "id": "kt-mudmar",
+          "arabic": "مُضْمَرٌ",
+          "transliteration": "muḍmar",
+          "english": "Hidden / pronominal",
+          "definition": "A pronoun attached to or embedded within the verb itself, functioning as the fāʿil."
+        }
       ],
-      "examples": [],
-      "recallQuestions": [],
-      "memorisationSections": [],
-      "irabExercises": [],
-      "isPlaceholder": true
+      "examples": [
+        {
+          "id": "ch5-l1-ex1",
+          "lessonId": "ch5-l1",
+          "arabicSentence": "قَامَ زَيْدٌ",
+          "translation": "Zayd stood.",
+          "componentBreakdown": [
+            {
+              "word": "قَامَ",
+              "role": "فعل ماضٍ"
+            },
+            {
+              "word": "زَيْدٌ",
+              "role": "فاعل ظاهر",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة"
+            }
+          ],
+          "irabAnswer": "زَيْدٌ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة على آخره.",
+          "difficulty": 1
+        },
+        {
+          "id": "ch5-l1-ex2",
+          "lessonId": "ch5-l1",
+          "arabicSentence": "قُمْتُ",
+          "translation": "I stood (the fāʿil here is the hidden pronoun تُ, 'I', fused into the verb).",
+          "irabAnswer": "التاء: ضمير متصل مبني في محل رفع فاعل.",
+          "difficulty": 3
+        },
+        {
+          "id": "ch5-l1-ex3",
+          "lessonId": "ch5-l1",
+          "arabicSentence": "قَامَتْ هِنْدٌ",
+          "translation": "Hind stood.",
+          "irabAnswer": "هِنْدٌ: فاعلٌ مرفوعٌ وعلامة رفعه الضمةُ الظاهرة، والتاءُ في «قامتْ» علامة تأنيثٍ ساكنة لا محل لها من الإعراب.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch5-l1-rq1",
+          "lessonId": "ch5-l1",
+          "type": "free",
+          "questionEnglish": "What is the definition of الفاعل?",
+          "correctAnswer": "الاسم المرفوع المذكور قبله فعله (the noun in the nominative case, mentioned with its verb coming before it).",
+          "hint": "It has a type, an iʿrāb, and something that comes before it."
+        },
+        {
+          "id": "ch5-l1-rq2",
+          "lessonId": "ch5-l1",
+          "type": "free",
+          "questionEnglish": "What are the two kinds of fāʿil, and how do they differ?",
+          "correctAnswer": "ظاهر (apparent) - an explicit separate noun; ومضمر (hidden) - a pronoun embedded in or attached to the verb itself.",
+          "hint": "One you can see as a separate word."
+        },
+        {
+          "id": "ch5-l1-rq3",
+          "lessonId": "ch5-l1",
+          "type": "mcq",
+          "questionEnglish": "In the sentence «قامَ زيدٌ», what is the grammatical role of زيدٌ?",
+          "options": [
+            "مبتدأ",
+            "فاعل",
+            "مفعول به",
+            "خبر"
+          ],
+          "correctAnswer": "فاعل",
+          "hint": "Who did the standing?"
+        },
+        {
+          "id": "ch5-l1-rq4",
+          "lessonId": "ch5-l1",
+          "type": "free",
+          "questionEnglish": "In Arabic word order, does the fāʿil normally come before or after its verb?",
+          "correctAnswer": "After - the verb is normally mentioned first, then the fāʿil.",
+          "hint": "Look at the word المذكور قبله."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch5-l1-mem1",
+          "lessonId": "ch5-l1",
+          "order": 1,
+          "arabicText": "الْفَاعِلُ هُوَ: الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ. وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٍ، وَمُضْمَرٍ.",
+          "translation": "The doer is the marfūʿ noun whose verb is mentioned before it. It is of two kinds: explicit and pronoun."
+        },
+        {
+          "id": "ch5-l1-mem2",
+          "lessonId": "ch5-l1",
+          "order": 2,
+          "arabicText": "فَالظَّاهِرُ نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ، وَيَقُومُ زَيْدٌ، وَقَامَ الزَّيْدَانِ، وَيَقُومُ الزَّيْدَانِ، وَقَامَ الزَّيْدُونَ، وَيَقُومُ الزَّيْدُونَ، وَقَامَ الرِّجَالُ، وَيَقُومُ الرِّجَالُ،",
+          "translation": "The explicit is like your saying: Zayd stood, Zayd stands; the two Zayds stood, the two Zayds stand; the Zayds stood, the Zayds stand; the men stood, the men stand;"
+        },
+        {
+          "id": "ch5-l1-mem3",
+          "lessonId": "ch5-l1",
+          "order": 3,
+          "arabicText": "وَقَامَتْ هِنْدٌ، وَتَقُومُ هِنْدٌ، وَقَامَتِ الْهِنْدَانِ، وَتَقُومُ الْهِنْدَانِ، وَقَامَتِ الْهِنْدَاتُ، وَتَقُومُ الْهِنْدَاتُ، وَقَامَتِ الْهُنُودُ، وَتَقُومُ الْهُنُودُ،",
+          "translation": "Hind stood, Hind stands; the two Hinds stood, the two Hinds stand; the Hinds stood, the Hinds stand (sound plural); the Hinds stood, the Hinds stand (broken plural);"
+        },
+        {
+          "id": "ch5-l1-mem4",
+          "lessonId": "ch5-l1",
+          "order": 4,
+          "arabicText": "وَقَامَ أَخُوكَ، وَيَقُومُ أَخُوكَ، وَقَامَ غُلَامِي، وَيَقُومُ غُلَامِي، وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "your brother stood, your brother stands; my servant stood, my servant stands; and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch5-l1-irab1",
+          "lessonId": "ch5-l1",
+          "level": 3,
+          "sentenceArabic": "قَامَ الزَّيْدَانِ",
+          "translation": "The two Zayds stood.",
+          "tokens": [
+            {
+              "word": "قَامَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الزَّيْدَانِ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الألف",
+              "reason": "لأنه مثنى",
+              "fullIrab": "الزَّيْدَانِ: فاعل مرفوع وعلامة رفعه الألف، لأنه مثنى."
+            }
+          ]
+        },
+        {
+          "id": "ch5-l1-irab2",
+          "lessonId": "ch5-l1",
+          "level": 4,
+          "sentenceArabic": "جَاءَ الطَّالِبُ",
+          "translation": "The student came.",
+          "tokens": [
+            {
+              "word": "جَاءَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الطَّالِبُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الطَّالِبُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch5-l1-irab3",
+          "lessonId": "ch5-l1",
+          "level": 5,
+          "sentenceArabic": "تَجْتَهِدُ الطَّالِبَاتُ فِي دُرُوسِ الْعَرَبِيَّةِ",
+          "translation": "The (female) students work hard at the Arabic lessons.",
+          "tokens": [
+            {
+              "word": "تَجْتَهِدُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "تَجْتَهِدُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "الطَّالِبَاتُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه جمع مؤنث سالم",
+              "fullIrab": "الطَّالِبَاتُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه جمع مؤنث سالم."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "دُرُوسِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "دُرُوسِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "الْعَرَبِيَّةِ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْعَرَبِيَّةِ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5-l2",
+      "chapterId": "ch5",
+      "order": 2,
+      "titleArabic": "الفاعل المضمر",
+      "titleEnglish": "The Doer as a Pronoun",
+      "matnArabic": "وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: \"ضَرَبْتُ، وَضَرَبْنَا، وَضَرَبْتَ، وَضَرَبْتِ، وَضَرَبْتُمَا، وَضَرَبْتُمْ، وَضَرَبْتُنَّ، وَضَرَبَ، وَضَرَبَتْ، وَضَرَبَا، وَضَرَبُوا، وَضَرَبْنَ\".",
+      "translation": "The pronoun is twelve, like your saying: I struck, we struck, you (m.) struck, you (f.) struck, you two struck, you (m. pl.) struck, you (f. pl.) struck, he struck, she struck, they two struck, they (m.) struck, they (f.) struck.",
+      "explanation": "When the doer is a pronoun, it is attached to the verb or hidden inside it. The twelve forms divide neatly: two for the speaker, five for the person spoken to, and five for the person spoken about. In ضَرَبَ and ضَرَبَتْ there is no visible pronoun, so the doer is a hidden هو or هي. The tāʾ in ضَرَبَتْ is only the sign of femininity, not the doer. Pronouns never change their endings, so we say they are \"in the place of rafʿ\" (في محل رفع).",
+      "keyTerms": [
+        {
+          "id": "ch5-l2-kt1",
+          "arabic": "الْمُضْمَرُ",
+          "transliteration": "al-muḍmar",
+          "english": "Pronoun",
+          "definition": "A word that stands for the speaker, the person addressed, or the person absent."
+        },
+        {
+          "id": "ch5-l2-kt2",
+          "arabic": "فِي مَحَلِّ رَفْعٍ",
+          "transliteration": "fī maḥall rafʿ",
+          "english": "In the place of rafʿ",
+          "definition": "Said of a fixed word standing where a marfūʿ word would stand."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch5-l2-ex1",
+          "lessonId": "ch5-l2",
+          "arabicSentence": "كَتَبْتُ الدَّرْسَ",
+          "translation": "I wrote the lesson.",
+          "irabAnswer": "التاء: ضمير متصل مبني في محل رفع فاعل.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch5-l2-ex2",
+          "lessonId": "ch5-l2",
+          "arabicSentence": "الطُّلَّابُ حَضَرُوا",
+          "translation": "The students attended.",
+          "irabAnswer": "الواو: ضمير متصل مبني في محل رفع فاعل.",
+          "difficulty": 3
+        },
+        {
+          "id": "ch5-l2-ex3",
+          "lessonId": "ch5-l2",
+          "arabicSentence": "زَيْدٌ قَامَ",
+          "translation": "Zayd stood.",
+          "irabAnswer": "الفاعل: ضمير مستتر تقديره «هو».",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch5-l2-rq1",
+          "lessonId": "ch5-l2",
+          "type": "free",
+          "questionEnglish": "How are the twelve pronoun forms divided?",
+          "correctAnswer": "Two for the speaker, five for the person addressed, and five for the absent.",
+          "hint": "Speaker, addressed, absent."
+        },
+        {
+          "id": "ch5-l2-rq2",
+          "lessonId": "ch5-l2",
+          "type": "free",
+          "questionEnglish": "What is the doer in ضَرَبَ when no noun follows it?",
+          "correctAnswer": "A hidden pronoun, estimated as هو.",
+          "hint": "You cannot see it, but you can supply it."
+        },
+        {
+          "id": "ch5-l2-rq3",
+          "lessonId": "ch5-l2",
+          "type": "mcq",
+          "questionEnglish": "In ضَرَبَتْ, what is the tāʾ?",
+          "options": [
+            "The doer",
+            "The sign of femininity",
+            "The object"
+          ],
+          "correctAnswer": "The sign of femininity",
+          "hint": "You met it among the signs of the verb."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch5-l2-mem1",
+          "lessonId": "ch5-l2",
+          "order": 1,
+          "arabicText": "وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: \"ضَرَبْتُ، وَضَرَبْنَا، وَضَرَبْتَ، وَضَرَبْتِ، وَضَرَبْتُمَا، وَضَرَبْتُمْ، وَضَرَبْتُنَّ، وَضَرَبَ، وَضَرَبَتْ، وَضَرَبَا، وَضَرَبُوا، وَضَرَبْنَ\".",
+          "translation": "The pronoun is twelve, like your saying: I struck, we struck, you (m.) struck, you (f.) struck, you two struck, you (m. pl.) struck, you (f. pl.) struck, he struck, she struck, they two struck, they (m.) struck, they (f.) struck."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch5-l2-irab1",
+          "lessonId": "ch5-l2",
+          "level": 3,
+          "sentenceArabic": "فَهِمْتُ الدَّرْسَ",
+          "translation": "I understood the lesson.",
+          "tokens": [
+            {
+              "word": "فَهِمْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض",
+              "fullIrab": "فَهِمْتُ: فعل ماض، والتاء ضمير متصل في محل رفع فاعل."
+            },
+            {
+              "word": "الدَّرْسَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch5-l2-irab2",
+          "lessonId": "ch5-l2",
+          "level": 4,
+          "sentenceArabic": "أَكْرَمُوا الضَّيْفَ",
+          "translation": "They honoured the guest.",
+          "tokens": [
+            {
+              "word": "أَكْرَمُوا",
+              "wordType": "فعل",
+              "role": "فعل ماض",
+              "fullIrab": "أَكْرَمُوا: فعل ماض، والواو ضمير متصل في محل رفع فاعل."
+            },
+            {
+              "word": "الضَّيْفَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الضَّيْفَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,75 +1,60 @@
 import { create } from 'zustand'
-import { createJSONStorage, persist } from 'zustand/middleware'
-import type { StudySessionRecord, StudySessionStep } from '@/types'
-import { zustandKvStorage } from '@/lib/zustandStorage'
-import { STORAGE_KEYS } from '@/lib/storage'
+import { persist } from 'zustand/middleware'
+import type { StudySession, StudySessionRecord, StudySessionStep } from '@/types'
+import { dateKey } from '@/lib/date'
+import { STORAGE_KEYS, persistStorage } from '@/lib/storage'
 
 interface SessionState {
   history: StudySessionRecord[]
-  active: StudySessionRecord | null
-
-  startSession: () => void
-  completeStep: (step: StudySessionStep) => void
-  recordItemResult: (correct: boolean) => void
-  finishSession: (reflectionNote?: string) => void
-  abandonSession: () => void
+  /** Saved after every change, so a refresh continues where the student stopped. */
+  active: StudySession | null
+  start: (lessonId: string | null, step: StudySessionStep, now?: Date) => void
+  goTo: (step: StudySessionStep) => void
+  recordResult: (correct: boolean) => void
+  finish: (reflectionNote: string, now?: Date) => void
 }
+
+/** Yesterday's unfinished session is not worth resuming: different reviews are due today. */
+export const isResumable = (s: StudySession | null, now: Date = new Date()): s is StudySession =>
+  s !== null && dateKey(new Date(s.startedAt)) === dateKey(now)
 
 export const useSessionStore = create<SessionState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       history: [],
       active: null,
-
-      startSession: () => {
-        const active: StudySessionRecord = {
-          id: `session:${Date.now()}`,
-          date: new Date().toISOString(),
-          startedAt: new Date().toISOString(),
-          stepsCompleted: [],
-          durationMinutes: 0,
-          itemsReviewed: 0,
-          itemsCorrect: 0,
-        }
-        set({ active })
-      },
-
-      completeStep: (step) => {
-        const active = get().active
-        if (!active) return
-        if (active.stepsCompleted.includes(step)) return
-        set({ active: { ...active, stepsCompleted: [...active.stepsCompleted, step] } })
-      },
-
-      recordItemResult: (correct) => {
-        const active = get().active
-        if (!active) return
+      start: (lessonId, step, now = new Date()) =>
         set({
-          active: {
-            ...active,
-            itemsReviewed: active.itemsReviewed + 1,
-            itemsCorrect: active.itemsCorrect + (correct ? 1 : 0),
-          },
-        })
-      },
-
-      finishSession: (reflectionNote) => {
-        const active = get().active
-        if (!active) return
-        const completedAt = new Date().toISOString()
-        const durationMinutes = Math.max(
-          1,
-          Math.round((new Date(completedAt).getTime() - new Date(active.startedAt).getTime()) / 60000),
-        )
-        const finished: StudySessionRecord = { ...active, completedAt, durationMinutes, reflectionNote }
-        set((s) => ({ history: [...s.history, finished], active: null }))
-      },
-
-      abandonSession: () => set({ active: null }),
+          active: { id: `session:${now.getTime()}`, startedAt: now.toISOString(), lessonId, step, itemsReviewed: 0, itemsCorrect: 0 },
+        }),
+      goTo: (step) => set((s) => (s.active ? { active: { ...s.active, step } } : s)),
+      recordResult: (correct) =>
+        set((s) =>
+          s.active
+            ? {
+                active: {
+                  ...s.active,
+                  itemsReviewed: s.active.itemsReviewed + 1,
+                  itemsCorrect: s.active.itemsCorrect + (correct ? 1 : 0),
+                },
+              }
+            : s,
+        ),
+      finish: (reflectionNote, now = new Date()) =>
+        set((s) =>
+          s.active
+            ? { active: null, history: [...s.history, { ...s.active, completedAt: now.toISOString(), reflectionNote: reflectionNote.trim() }] }
+            : s,
+        ),
     }),
     {
       name: STORAGE_KEYS.sessions,
-      storage: createJSONStorage(() => zustandKvStorage),
+      storage: persistStorage(),
+      version: 1,
+      migrate: (old) => {
+        const history = ((old as SessionState).history ?? []).map((h) => ({ ...h, reflectionNote: h.reflectionNote ?? '' }))
+        return { history, active: null } as unknown as SessionState
+      },
     },
   ),
 )

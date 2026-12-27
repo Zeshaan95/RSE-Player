@@ -1,0 +1,183 @@
+{
+  "id": "zarf",
+  "number": 17,
+  "titleArabic": "بَابُ ظَرْفِ الزَّمَانِ وَظَرْفِ الْمَكَانِ",
+  "titleEnglish": "Adverbs of Time and Place",
+  "description": "Nouns that say when or where, with the meaning of \"in\".",
+  "lessons": [
+    {
+      "id": "zarf-l1",
+      "chapterId": "zarf",
+      "order": 1,
+      "titleArabic": "ظرف الزمان وظرف المكان",
+      "titleEnglish": "When and Where",
+      "matnArabic": "ظَرْفُ الزَّمَانِ هُوَ: اسْمُ الزَّمَانِ الْمَنْصُوبُ بِتَقْدِيرِ \"فِي\" نَحْوُ: الْيَوْمَ، وَاللَّيْلَةَ، وَغُدْوَةً، وَبُكْرَةً، وَسَحَرًا، وَغَدًا، وَعَتَمَةً، وَصَبَاحًا، وَمَسَاءً، وَأَبَدًا، وَأَمَدًا، وَحِينًا، وَمَا أَشْبَهَ ذَلِكَ. وَظَرْفُ الْمَكَانِ هُوَ: اسْمُ الْمَكَانِ الْمَنْصُوبُ بِتَقْدِيرِ \"فِي\" نَحْوُ: أَمَامَ، وَخَلْفَ، وَقُدَّامَ، وَوَرَاءَ، وَفَوْقَ، وَتَحْتَ، وَعِنْدَ، وَمَعَ، وَإِزَاءَ، وَحِذَاءَ، وَتِلْقَاءَ، وَهُنَا، وَثَمَّ، وَمَا أَشْبَهَ ذَلِكَ.",
+      "translation": "The adverb of time is the noun of time that is manṣūb with the meaning of \"in\", such as: today, tonight, in the early morning, at daybreak, before dawn, tomorrow, at nightfall, in the morning, in the evening, for ever, for a period, for a while, and what resembles that. The adverb of place is the noun of place that is manṣūb with the meaning of \"in\", such as: in front of, behind, ahead of, beyond, above, below, at, with, facing, beside, opposite, here, there, and what resembles that.",
+      "explanation": "The test for both is the hidden \"in\". صُمْتُ الْيَوْمَ means \"I fasted in this day\", so اليوم is a ẓarf. If the meaning of \"in\" does not fit, the word is not a ẓarf even if it names a time: in اليومُ جميلٌ (\"today is beautiful\") the word اليوم is simply the mubtadaʾ. Place words usually come with a noun after them in khafḍ, as in أمامَ البيتِ. Be careful with ثَمَّ (\"there\"), which differs from the joining particle ثُمَّ (\"then\") only in its vowel.",
+      "keyTerms": [
+        {
+          "id": "zarf-l1-kt1",
+          "arabic": "ظَرْفُ الزَّمَانِ",
+          "transliteration": "ẓarf al-zamān",
+          "english": "Adverb of time",
+          "definition": "A manṣūb noun saying when."
+        },
+        {
+          "id": "zarf-l1-kt2",
+          "arabic": "ظَرْفُ الْمَكَانِ",
+          "transliteration": "ẓarf al-makān",
+          "english": "Adverb of place",
+          "definition": "A manṣūb noun saying where."
+        },
+        {
+          "id": "zarf-l1-kt3",
+          "arabic": "بِتَقْدِيرِ فِي",
+          "transliteration": "bi-taqdīr fī",
+          "english": "With an estimated \"in\"",
+          "definition": "The word \"in\" is understood but not spoken."
+        }
+      ],
+      "examples": [
+        {
+          "id": "zarf-l1-ex1",
+          "lessonId": "zarf-l1",
+          "arabicSentence": "صُمْتُ الْيَوْمَ",
+          "translation": "I fasted today.",
+          "irabAnswer": "الْيَوْمَ: ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "zarf-l1-ex2",
+          "lessonId": "zarf-l1",
+          "arabicSentence": "جَلَسْتُ أَمَامَ الْمُعَلِّمِ",
+          "translation": "I sat in front of the teacher.",
+          "irabAnswer": "أَمَامَ: ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة. الْمُعَلِّمِ: مضاف إليه مجرور.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "zarf-l1-rq1",
+          "lessonId": "zarf-l1",
+          "type": "free",
+          "questionEnglish": "Define the adverb of time.",
+          "questionArabic": "ما ظرف الزمان؟",
+          "correctAnswer": "اسم الزمان المنصوب بتقدير «في»",
+          "hint": "Which small word is understood?"
+        },
+        {
+          "id": "zarf-l1-rq2",
+          "lessonId": "zarf-l1",
+          "type": "free",
+          "questionEnglish": "Name five adverbs of place from the matn.",
+          "correctAnswer": "Any five of: أمام، وخلف، وقدام، ووراء، وفوق، وتحت، وعند، ومع، وإزاء، وحذاء، وتلقاء، وهنا، وثم",
+          "hint": "Start with front, behind, above, below."
+        },
+        {
+          "id": "zarf-l1-rq3",
+          "lessonId": "zarf-l1",
+          "type": "mcq",
+          "questionEnglish": "In which sentence is اليوم an adverb of time?",
+          "options": [
+            "اليومُ جميلٌ",
+            "سافرتُ اليومَ",
+            "هذا اليومُ طويلٌ"
+          ],
+          "correctAnswer": "سافرتُ اليومَ",
+          "hint": "Where does \"in\" fit the meaning?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "zarf-l1-mem1",
+          "lessonId": "zarf-l1",
+          "order": 1,
+          "arabicText": "ظَرْفُ الزَّمَانِ هُوَ: اسْمُ الزَّمَانِ الْمَنْصُوبُ بِتَقْدِيرِ \"فِي\" نَحْوُ: الْيَوْمَ، وَاللَّيْلَةَ، وَغُدْوَةً، وَبُكْرَةً، وَسَحَرًا، وَغَدًا، وَعَتَمَةً، وَصَبَاحًا، وَمَسَاءً، وَأَبَدًا، وَأَمَدًا، وَحِينًا، وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "The adverb of time is the noun of time that is manṣūb with the meaning of \"in\", such as: today, tonight, in the early morning, at daybreak, before dawn, tomorrow, at nightfall, in the morning, in the evening, for ever, for a period, for a while, and what resembles that."
+        },
+        {
+          "id": "zarf-l1-mem2",
+          "lessonId": "zarf-l1",
+          "order": 2,
+          "arabicText": "وَظَرْفُ الْمَكَانِ هُوَ: اسْمُ الْمَكَانِ الْمَنْصُوبُ بِتَقْدِيرِ \"فِي\" نَحْوُ: أَمَامَ، وَخَلْفَ، وَقُدَّامَ، وَوَرَاءَ، وَفَوْقَ، وَتَحْتَ، وَعِنْدَ، وَمَعَ، وَإِزَاءَ، وَحِذَاءَ، وَتِلْقَاءَ، وَهُنَا، وَثَمَّ، وَمَا أَشْبَهَ ذَلِكَ.",
+          "translation": "The adverb of place is the noun of place that is manṣūb with the meaning of \"in\", such as: in front of, behind, ahead of, beyond, above, below, at, with, facing, beside, opposite, here, there, and what resembles that."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "zarf-l1-irab1",
+          "lessonId": "zarf-l1",
+          "level": 3,
+          "sentenceArabic": "سَافَرَ زَيْدٌ لَيْلًا",
+          "translation": "Zayd travelled by night.",
+          "tokens": [
+            {
+              "word": "سَافَرَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "لَيْلًا",
+              "wordType": "اسم",
+              "role": "ظرف زمان",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "لَيْلًا: ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "zarf-l1-irab2",
+          "lessonId": "zarf-l1",
+          "level": 4,
+          "sentenceArabic": "وَقَفَ الْإِمَامُ أَمَامَ الْمُصَلِّينَ",
+          "translation": "The imam stood in front of the worshippers.",
+          "tokens": [
+            {
+              "word": "وَقَفَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْإِمَامُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْإِمَامُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "أَمَامَ",
+              "wordType": "اسم",
+              "role": "ظرف مكان",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "أَمَامَ: ظرف مكان منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الْمُصَلِّينَ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الياء",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُصَلِّينَ: مضاف إليه مجرور وعلامة جره الياء، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

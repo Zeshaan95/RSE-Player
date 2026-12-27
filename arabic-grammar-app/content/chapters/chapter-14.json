@@ -1,0 +1,128 @@
+{
+  "id": "mansubat",
+  "number": 14,
+  "titleArabic": "بَابُ مَنْصُوبَاتِ الْأَسْمَاءِ",
+  "titleEnglish": "The Nouns That Take Naṣb",
+  "description": "A map of the positions in which a noun is manṣūb. The next chapters take them one by one.",
+  "lessons": [
+    {
+      "id": "mansubat-l1",
+      "chapterId": "mansubat",
+      "order": 1,
+      "titleArabic": "المنصوبات",
+      "titleEnglish": "The Manṣūb Nouns",
+      "matnArabic": "الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ، وَهِيَ: الْمَفْعُولُ بِهِ، وَالْمَصْدَرُ، وَظَرْفُ الزَّمَانِ، وَظَرْفُ الْمَكَانِ، وَالْحَالُ، وَالتَّمْيِيزُ، وَالْمُسْتَثْنَى، وَاسْمُ لَا، وَالْمُنَادَى، وَالْمَفْعُولُ مِنْ أَجْلِهِ، وَالْمَفْعُولُ مَعَهُ، وَخَبَرُ كَانَ وَأَخَوَاتِهَا، وَاسْمُ إِنَّ وَأَخَوَاتِهَا. وَالتَّابِعُ لِلْمَنْصُوبِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+      "translation": "The manṣūb nouns are fifteen: the direct object, the verbal noun, the adverb of time, the adverb of place, the ḥāl, the tamyīz, the excepted noun, the noun of lā, the one called, the object of reason, the object of accompaniment, the khabar of kāna and its sisters, the noun of inna and its sisters, and the follower of a manṣūb word, which is four things: the adjective, the joined word, the emphasis and the substitute.",
+      "explanation": "This is the second map of the book, and it matches the map of the marfūʿ nouns. You already know several of these: the khabar of kāna, the noun of inna, and the four followers. The rest each get a short chapter of their own. If you count the names in the list you will reach fourteen, not fifteen. Commentators usually explain the missing one as the two objects of ẓanantu, which the matn has already covered.",
+      "keyTerms": [
+        {
+          "id": "mansubat-l1-kt1",
+          "arabic": "الْمَنْصُوبَاتُ",
+          "transliteration": "al-manṣūbāt",
+          "english": "The manṣūb nouns",
+          "definition": "The positions in which a noun takes naṣb."
+        }
+      ],
+      "examples": [
+        {
+          "id": "mansubat-l1-ex1",
+          "lessonId": "mansubat-l1",
+          "arabicSentence": "قَرَأَ زَيْدٌ الْكِتَابَ",
+          "translation": "Zayd read the book. (direct object)",
+          "irabAnswer": "الْكِتَابَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "mansubat-l1-ex2",
+          "lessonId": "mansubat-l1",
+          "arabicSentence": "جَاءَ زَيْدٌ مُسْرِعًا",
+          "translation": "Zayd came hurrying. (ḥāl)",
+          "irabAnswer": "مُسْرِعًا: حال منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "mansubat-l1-rq1",
+          "lessonId": "mansubat-l1",
+          "type": "free",
+          "questionEnglish": "List as many of the manṣūb nouns as you can.",
+          "questionArabic": "ما المنصوبات؟",
+          "correctAnswer": "المفعول به، والمصدر، وظرف الزمان، وظرف المكان، والحال، والتمييز، والمستثنى، واسم لا، والمنادى، والمفعول من أجله، والمفعول معه، وخبر كان وأخواتها، واسم إن وأخواتها، والتابع للمنصوب",
+          "hint": "Objects, adverbs, descriptions, exceptions, calling, and what kāna and inna leave behind."
+        },
+        {
+          "id": "mansubat-l1-rq2",
+          "lessonId": "mansubat-l1",
+          "type": "mcq",
+          "questionEnglish": "Which of these is manṣūb?",
+          "options": [
+            "اسم كان",
+            "خبر كان",
+            "خبر إن"
+          ],
+          "correctAnswer": "خبر كان",
+          "hint": "kāna changes the second half."
+        },
+        {
+          "id": "mansubat-l1-rq3",
+          "lessonId": "mansubat-l1",
+          "type": "free",
+          "questionEnglish": "Which two manṣūb nouns come from a nominal sentence that has been changed?",
+          "correctAnswer": "خبر كان وأخواتها، واسم إن وأخواتها",
+          "hint": "One from kāna and one from inna."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "mansubat-l1-mem1",
+          "lessonId": "mansubat-l1",
+          "order": 1,
+          "arabicText": "الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ، وَهِيَ: الْمَفْعُولُ بِهِ، وَالْمَصْدَرُ، وَظَرْفُ الزَّمَانِ، وَظَرْفُ الْمَكَانِ، وَالْحَالُ، وَالتَّمْيِيزُ، وَالْمُسْتَثْنَى، وَاسْمُ لَا، وَالْمُنَادَى،",
+          "translation": "The manṣūb nouns are fifteen: the direct object, the verbal noun, the adverb of time, the adverb of place, the ḥāl, the tamyīz, the excepted noun, the noun of lā, the one called,"
+        },
+        {
+          "id": "mansubat-l1-mem2",
+          "lessonId": "mansubat-l1",
+          "order": 2,
+          "arabicText": "وَالْمَفْعُولُ مِنْ أَجْلِهِ، وَالْمَفْعُولُ مَعَهُ، وَخَبَرُ كَانَ وَأَخَوَاتِهَا، وَاسْمُ إِنَّ وَأَخَوَاتِهَا. وَالتَّابِعُ لِلْمَنْصُوبِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+          "translation": "the object of reason, the object of accompaniment, the khabar of kāna and its sisters, the noun of inna and its sisters, and the follower of a manṣūb word, which is four things: the adjective, the joined word, the emphasis and the substitute."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "mansubat-l1-irab1",
+          "lessonId": "mansubat-l1",
+          "level": 3,
+          "sentenceArabic": "كَتَبَ الْوَلَدُ الرِّسَالَةَ",
+          "translation": "The boy wrote the letter.",
+          "tokens": [
+            {
+              "word": "كَتَبَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْوَلَدُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْوَلَدُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "الرِّسَالَةَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الرِّسَالَةَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "tawkid",
+  "number": 12,
+  "titleArabic": "بَابُ التَّوْكِيدِ",
+  "titleEnglish": "Emphasis (al-Tawkīd)",
+  "description": "The third follower: words that remove doubt about who or how many.",
+  "lessons": [
+    {
+      "id": "tawkid-l1",
+      "chapterId": "tawkid",
+      "order": 1,
+      "titleArabic": "التوكيد وألفاظه",
+      "titleEnglish": "Emphasis and Its Words",
+      "matnArabic": "التَّوْكِيدُ: \"تَابِعٌ لِلْمُؤَكَّدِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ\". وَيَكُونُ بِأَلْفَاظٍ مَعْلُومَةٍ، وَهِيَ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَأَجْمَعُ، وَتَوَابِعُ أَجْمَعَ، وَهِيَ: أَكْتَعُ، وَأَبْتَعُ، وَأَبْصَعُ، تَقُولُ: قَامَ زَيْدٌ نَفْسُهُ، وَرَأَيْتُ الْقَوْمَ كُلَّهُمْ، وَمَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ.",
+      "translation": "The emphasis follows the emphasised word in its rafʿ, its naṣb, its khafḍ and its being definite. It is made with known words, which are: al-nafs, al-ʿayn, kull, ajmaʿ, and the followers of ajmaʿ, which are: aktaʿ, abtaʿ and abṣaʿ. You say: \"Zayd himself stood\", \"I saw the people, all of them\" and \"I passed by the people, all together\".",
+      "explanation": "If you say \"the minister came\", a listener might think you mean his messenger. الوزيرُ نفسُه removes that doubt. نفس and عين confirm the person, while كل and أجمع confirm that nobody is left out. Notice that the matn does not mention \"indefinite\" here, as it did with the adjective, because the word being emphasised must be definite. أكتع, أبتع and أبصع only come after أجمع, to strengthen it further, and you will rarely meet them.",
+      "keyTerms": [
+        {
+          "id": "tawkid-l1-kt1",
+          "arabic": "التَّوْكِيدُ",
+          "transliteration": "al-tawkīd",
+          "english": "Emphasis",
+          "definition": "A follower that removes doubt about the word before it."
+        },
+        {
+          "id": "tawkid-l1-kt2",
+          "arabic": "الْمُؤَكَّدُ",
+          "transliteration": "al-muʾakkad",
+          "english": "The emphasised word",
+          "definition": "The word that the emphasis follows."
+        }
+      ],
+      "examples": [
+        {
+          "id": "tawkid-l1-ex1",
+          "lessonId": "tawkid-l1",
+          "arabicSentence": "جَاءَ الْأَمِيرُ نَفْسُهُ",
+          "translation": "The prince himself came.",
+          "irabAnswer": "نَفْسُهُ: توكيد مرفوع وعلامة رفعه الضمة الظاهرة، لأنه تابع لمرفوع.",
+          "difficulty": 2
+        },
+        {
+          "id": "tawkid-l1-ex2",
+          "lessonId": "tawkid-l1",
+          "arabicSentence": "حَفِظْتُ الْمَتْنَ كُلَّهُ",
+          "translation": "I memorised the whole matn.",
+          "irabAnswer": "كُلَّهُ: توكيد منصوب وعلامة نصبه الفتحة الظاهرة، لأنه تابع لمنصوب.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "tawkid-l1-rq1",
+          "lessonId": "tawkid-l1",
+          "type": "free",
+          "questionEnglish": "Which words are used for emphasis?",
+          "questionArabic": "ما ألفاظ التوكيد؟",
+          "correctAnswer": "النفس، والعين، وكل، وأجمع، وتوابع أجمع، وهي أكتع وأبتع وأبصع",
+          "hint": "Two for the person, two for the whole, three that strengthen."
+        },
+        {
+          "id": "tawkid-l1-rq2",
+          "lessonId": "tawkid-l1",
+          "type": "free",
+          "questionEnglish": "Why does the matn not say the emphasis follows in being indefinite?",
+          "correctAnswer": "Because the emphasised word is always definite.",
+          "hint": "Compare it with the definition of the adjective."
+        },
+        {
+          "id": "tawkid-l1-rq3",
+          "lessonId": "tawkid-l1",
+          "type": "mcq",
+          "questionEnglish": "Complete: مررتُ بالقومِ ...",
+          "options": [
+            "كلُّهم",
+            "كلَّهم",
+            "كلِّهم"
+          ],
+          "correctAnswer": "كلِّهم",
+          "hint": "القوم is makhfūḍ here."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "tawkid-l1-mem1",
+          "lessonId": "tawkid-l1",
+          "order": 1,
+          "arabicText": "التَّوْكِيدُ: \"تَابِعٌ لِلْمُؤَكَّدِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ\".",
+          "translation": "The emphasis follows the emphasised word in its rafʿ, its naṣb, its khafḍ and its being definite."
+        },
+        {
+          "id": "tawkid-l1-mem2",
+          "lessonId": "tawkid-l1",
+          "order": 2,
+          "arabicText": "وَيَكُونُ بِأَلْفَاظٍ مَعْلُومَةٍ، وَهِيَ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَأَجْمَعُ، وَتَوَابِعُ أَجْمَعَ، وَهِيَ: أَكْتَعُ، وَأَبْتَعُ، وَأَبْصَعُ،",
+          "translation": "It is made with known words, which are: al-nafs, al-ʿayn, kull, ajmaʿ, and the followers of ajmaʿ, which are: aktaʿ, abtaʿ and abṣaʿ."
+        },
+        {
+          "id": "tawkid-l1-mem3",
+          "lessonId": "tawkid-l1",
+          "order": 3,
+          "arabicText": "تَقُولُ: قَامَ زَيْدٌ نَفْسُهُ، وَرَأَيْتُ الْقَوْمَ كُلَّهُمْ، وَمَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ.",
+          "translation": "You say: \"Zayd himself stood\", \"I saw the people, all of them\" and \"I passed by the people, all together\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "tawkid-l1-irab1",
+          "lessonId": "tawkid-l1",
+          "level": 3,
+          "sentenceArabic": "حَضَرَ الْمُدِيرُ نَفْسُهُ",
+          "translation": "The headteacher himself attended.",
+          "tokens": [
+            {
+              "word": "حَضَرَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْمُدِيرُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْمُدِيرُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "نَفْسُهُ",
+              "wordType": "اسم",
+              "role": "توكيد",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "نَفْسُهُ: توكيد مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "tawkid-l1-irab2",
+          "lessonId": "tawkid-l1",
+          "level": 4,
+          "sentenceArabic": "أَكْرَمْتُ الطُّلَّابَ أَجْمَعِينَ",
+          "translation": "I honoured the students, all of them.",
+          "tokens": [
+            {
+              "word": "أَكْرَمْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الطُّلَّابَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه جمع تكسير",
+              "fullIrab": "الطُّلَّابَ: مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، لأنه جمع تكسير."
+            },
+            {
+              "word": "أَجْمَعِينَ",
+              "wordType": "اسم",
+              "role": "توكيد",
+              "grammaticalCase": "منصوب",
+              "sign": "الياء",
+              "reason": "لأنه ملحق بجمع المذكر السالم",
+              "fullIrab": "أَجْمَعِينَ: توكيد منصوب وعلامة نصبه الياء، لأنه ملحق بجمع المذكر السالم."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

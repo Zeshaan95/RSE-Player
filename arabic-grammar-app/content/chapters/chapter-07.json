@@ -1,29 +1,291 @@
 {
-  "id": "ch7",
+  "id": "ch6",
   "number": 7,
-  "titleArabic": "بَابُ الْمُبْتَدَأِ وَالْخَبَرِ",
-  "titleEnglish": "The Chapter of the Topic and Predicate (al-Mubtadaʾ wa-l-Khabar)",
-  "description": "PLACEHOLDER CHAPTER - the authentic matn text for this chapter has not yet been inserted into the curriculum. This entry exists to show the intended shape of the curriculum and should not be memorised or quoted as the actual text of al-Ājurrūmiyyah.",
-  "isPlaceholder": true,
+  "titleArabic": "بَابُ الْمَفْعُولِ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ",
+  "titleEnglish": "The Object Whose Doer Is Not Named",
+  "description": "The passive: how the verb changes, and how the object takes the place of the doer. Later books call it nāʾib al-fāʿil.",
   "lessons": [
     {
-      "id": "ch7-l1",
-      "chapterId": "ch7",
+      "id": "ch6-l1",
+      "chapterId": "ch6",
       "order": 1,
-      "titleArabic": "المبتدأ والخبر",
-      "titleEnglish": "The Topic and the Predicate (Placeholder)",
-      "matnArabic": "[PLACEHOLDER - the authentic Arabic matn for this section has not yet been added. Replace this field with the verified text before using this lesson for memorisation.]",
-      "translation": "[Placeholder - awaiting the authentic matn text above before a translation can be finalised.]",
-      "explanation": "This chapter of al-Ājurrūmiyyah traditionally introduces the nominal sentence: the مبتدأ (topic, e.g. زيدٌ in زيدٌ قائمٌ) and its خبر (predicate, e.g. قائمٌ), both marfūʿ. As with the previous placeholder chapter, the real matn wording is intentionally omitted here rather than reconstructed from memory, so that no invented text is presented as the authentic primer. Insert the verified Arabic text from a reliable printed edition of al-Ājurrūmiyyah to activate this lesson.",
+      "titleArabic": "تعريفه وتغيير فعله",
+      "titleEnglish": "Its Definition and How Its Verb Changes",
+      "matnArabic": "وَهُوَ الِاسْمُ الْمَرْفُوعُ، الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ. فَإِنْ كَانَ الْفِعْلُ مَاضِيًا: ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ، وَإِنْ كَانَ مُضَارِعًا: ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ.",
+      "translation": "It is the marfūʿ noun whose doer is not mentioned with it. If the verb is past, its first letter takes ḍammah and the letter before its last takes kasrah. If it is present, its first letter takes ḍammah and the letter before its last takes fatḥah.",
+      "explanation": "In ضَرَبَ عَمْرٌو زَيْدًا we know who did the striking. If we leave عمرو out, the verb changes its vowels and زيد moves up into the empty place of the doer: ضُرِبَ زَيْدٌ. It was manṣūb as an object, and now it is marfūʿ. The change in the verb is what tells the listener that the noun received the action and did not do it.",
       "keyTerms": [
-        { "id": "kt-mubtada", "arabic": "الْمُبْتَدَأُ", "transliteration": "al-mubtadaʾ", "english": "Topic", "definition": "The marfūʿ noun that a nominal sentence opens with." },
-        { "id": "kt-khabar", "arabic": "الْخَبَرُ", "transliteration": "al-khabar", "english": "Predicate", "definition": "The marfūʿ complement that completes the meaning of the mubtadaʾ." }
+        {
+          "id": "ch6-l1-kt1",
+          "arabic": "نَائِبُ الْفَاعِلِ",
+          "transliteration": "nāʾib al-fāʿil",
+          "english": "Deputy of the doer",
+          "definition": "The later and more common name for the object whose doer is not named."
+        },
+        {
+          "id": "ch6-l1-kt2",
+          "arabic": "الْمَبْنِيُّ لِلْمَجْهُولِ",
+          "transliteration": "al-mabnī li-l-majhūl",
+          "english": "Passive verb",
+          "definition": "A verb whose doer is not named."
+        }
       ],
-      "examples": [],
-      "recallQuestions": [],
-      "memorisationSections": [],
-      "irabExercises": [],
-      "isPlaceholder": true
+      "examples": [
+        {
+          "id": "ch6-l1-ex1",
+          "lessonId": "ch6-l1",
+          "arabicSentence": "كُتِبَ الدَّرْسُ",
+          "translation": "The lesson was written.",
+          "irabAnswer": "الدَّرْسُ: نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        },
+        {
+          "id": "ch6-l1-ex2",
+          "lessonId": "ch6-l1",
+          "arabicSentence": "يُفْتَحُ الْبَابُ",
+          "translation": "The door is opened.",
+          "irabAnswer": "الْبَابُ: نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch6-l1-rq1",
+          "lessonId": "ch6-l1",
+          "type": "free",
+          "questionEnglish": "Define the object whose doer is not named.",
+          "questionArabic": "ما المفعول الذي لم يسم فاعله؟",
+          "correctAnswer": "الاسم المرفوع الذي لم يذكر معه فاعله",
+          "hint": "It is marfūʿ, and something is missing."
+        },
+        {
+          "id": "ch6-l1-rq2",
+          "lessonId": "ch6-l1",
+          "type": "free",
+          "questionEnglish": "How does a past-tense verb change for the passive?",
+          "correctAnswer": "Its first letter takes ḍammah and the letter before the last takes kasrah: ضَرَبَ becomes ضُرِبَ.",
+          "hint": "Two letters change."
+        },
+        {
+          "id": "ch6-l1-rq3",
+          "lessonId": "ch6-l1",
+          "type": "mcq",
+          "questionEnglish": "Which is the passive of يَكْتُبُ?",
+          "options": [
+            "يُكْتِبُ",
+            "يُكْتَبُ",
+            "كُتِبَ"
+          ],
+          "correctAnswer": "يُكْتَبُ",
+          "hint": "In the present, the letter before the last takes fatḥah."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch6-l1-mem1",
+          "lessonId": "ch6-l1",
+          "order": 1,
+          "arabicText": "وَهُوَ الِاسْمُ الْمَرْفُوعُ، الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ.",
+          "translation": "It is the marfūʿ noun whose doer is not mentioned with it."
+        },
+        {
+          "id": "ch6-l1-mem2",
+          "lessonId": "ch6-l1",
+          "order": 2,
+          "arabicText": "فَإِنْ كَانَ الْفِعْلُ مَاضِيًا: ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ، وَإِنْ كَانَ مُضَارِعًا: ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ.",
+          "translation": "If the verb is past, its first letter takes ḍammah and the letter before its last takes kasrah. If it is present, its first letter takes ḍammah and the letter before its last takes fatḥah."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch6-l1-irab1",
+          "lessonId": "ch6-l1",
+          "level": 3,
+          "sentenceArabic": "كُتِبَ الدَّرْسُ",
+          "translation": "The lesson was written.",
+          "tokens": [
+            {
+              "word": "كُتِبَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الدَّرْسُ",
+              "wordType": "اسم",
+              "role": "نائب فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الدَّرْسُ: نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch6-l1-irab2",
+          "lessonId": "ch6-l1",
+          "level": 4,
+          "sentenceArabic": "أُكْرِمَ الْمُجْتَهِدُونَ",
+          "translation": "The diligent were honoured.",
+          "tokens": [
+            {
+              "word": "أُكْرِمَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْمُجْتَهِدُونَ",
+              "wordType": "اسم",
+              "role": "نائب فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الواو",
+              "reason": "لأنه جمع مذكر سالم",
+              "fullIrab": "الْمُجْتَهِدُونَ: نائب فاعل مرفوع وعلامة رفعه الواو، لأنه جمع مذكر سالم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6-l2",
+      "chapterId": "ch6",
+      "order": 2,
+      "titleArabic": "الظاهر والمضمر",
+      "titleEnglish": "Explicit and Pronoun",
+      "matnArabic": "وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٍ، وَمُضْمَرٍ؛ فَالظَّاهِرُ نَحْوُ قَوْلِكَ: \"ضُرِبَ زَيْدٌ\" وَ\"يُضْرَبُ زَيْدٌ\" وَ\"أُكْرِمَ عَمْرٌو\" وَ\"يُكْرَمُ عَمْرٌو\". وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: \"ضُرِبْتُ، وَضُرِبْنَا، وَضُرِبْتَ، وَضُرِبْتِ، وَضُرِبْتُمَا، وَضُرِبْتُمْ، وَضُرِبْتُنَّ، وَضُرِبَ، وَضُرِبَتْ، وَضُرِبَا، وَضُرِبُوا، وَضُرِبْنَ\".",
+      "translation": "It is of two kinds: explicit and pronoun. The explicit is like your saying: Zayd was struck, Zayd is struck, ʿAmr was honoured, ʿAmr is honoured. The pronoun is twelve, like your saying: I was struck, we were struck, you (m.) were struck, you (f.) were struck, you two were struck, you (m. pl.) were struck, you (f. pl.) were struck, he was struck, she was struck, they two were struck, they (m.) were struck, they (f.) were struck.",
+      "explanation": "These are the same two kinds and the same twelve pronouns you met in the chapter of the doer. Only the vowels of the verb have changed. That is why the deputy is so easy to parse once you know the doer: whatever rule applied to the doer applies to it too. Read the two lists of twelve side by side, ضَرَبْتُ with ضُرِبْتُ, and listen for the difference.",
+      "keyTerms": [
+        {
+          "id": "ch6-l2-kt1",
+          "arabic": "الظَّاهِرُ",
+          "transliteration": "al-ẓāhir",
+          "english": "Explicit noun",
+          "definition": "A noun written as a word of its own, not a pronoun."
+        }
+      ],
+      "examples": [
+        {
+          "id": "ch6-l2-ex1",
+          "lessonId": "ch6-l2",
+          "arabicSentence": "أُكْرِمْتُ",
+          "translation": "I was honoured.",
+          "irabAnswer": "التاء: ضمير متصل مبني في محل رفع نائب فاعل.",
+          "difficulty": 3
+        },
+        {
+          "id": "ch6-l2-ex2",
+          "lessonId": "ch6-l2",
+          "arabicSentence": "يُكْرَمُ عَمْرٌو",
+          "translation": "ʿAmr is honoured.",
+          "irabAnswer": "عَمْرٌو: نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "ch6-l2-rq1",
+          "lessonId": "ch6-l2",
+          "type": "free",
+          "questionEnglish": "Say \"I struck\" and \"I was struck\" using the verb of the matn.",
+          "correctAnswer": "ضَرَبْتُ، ضُرِبْتُ",
+          "hint": "Only the vowels change."
+        },
+        {
+          "id": "ch6-l2-rq2",
+          "lessonId": "ch6-l2",
+          "type": "mcq",
+          "questionEnglish": "In ضُرِبُوا, what is the wāw?",
+          "options": [
+            "فاعل",
+            "نائب فاعل",
+            "مفعول به"
+          ],
+          "correctAnswer": "نائب فاعل",
+          "hint": "Look at the first vowel of the verb."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "ch6-l2-mem1",
+          "lessonId": "ch6-l2",
+          "order": 1,
+          "arabicText": "وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٍ، وَمُضْمَرٍ؛ فَالظَّاهِرُ نَحْوُ قَوْلِكَ: \"ضُرِبَ زَيْدٌ\" وَ\"يُضْرَبُ زَيْدٌ\" وَ\"أُكْرِمَ عَمْرٌو\" وَ\"يُكْرَمُ عَمْرٌو\".",
+          "translation": "It is of two kinds: explicit and pronoun. The explicit is like your saying: Zayd was struck, Zayd is struck, ʿAmr was honoured, ʿAmr is honoured."
+        },
+        {
+          "id": "ch6-l2-mem2",
+          "lessonId": "ch6-l2",
+          "order": 2,
+          "arabicText": "وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: \"ضُرِبْتُ، وَضُرِبْنَا، وَضُرِبْتَ، وَضُرِبْتِ، وَضُرِبْتُمَا، وَضُرِبْتُمْ، وَضُرِبْتُنَّ، وَضُرِبَ، وَضُرِبَتْ، وَضُرِبَا، وَضُرِبُوا، وَضُرِبْنَ\".",
+          "translation": "The pronoun is twelve, like your saying: I was struck, we were struck, you (m.) were struck, you (f.) were struck, you two were struck, you (m. pl.) were struck, you (f. pl.) were struck, he was struck, she was struck, they two were struck, they (m.) were struck, they (f.) were struck."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "ch6-l2-irab1",
+          "lessonId": "ch6-l2",
+          "level": 3,
+          "sentenceArabic": "يُضْرَبُ زَيْدٌ",
+          "translation": "Zayd is struck.",
+          "tokens": [
+            {
+              "word": "يُضْرَبُ",
+              "wordType": "فعل",
+              "role": "فعل مضارع",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه فعل مضارع لم يتصل بآخره شيء",
+              "fullIrab": "يُضْرَبُ: فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة، لأنه فعل مضارع لم يتصل بآخره شيء."
+            },
+            {
+              "word": "زَيْدٌ",
+              "wordType": "اسم",
+              "role": "نائب فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٌ: نائب فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "ch6-l2-irab2",
+          "lessonId": "ch6-l2",
+          "level": 5,
+          "sentenceArabic": "قُرِئَ الْكِتَابَانِ فِي الْمَجْلِسِ",
+          "translation": "The two books were read in the gathering.",
+          "tokens": [
+            {
+              "word": "قُرِئَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "الْكِتَابَانِ",
+              "wordType": "اسم",
+              "role": "نائب فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الألف",
+              "reason": "لأنه مثنى",
+              "fullIrab": "الْكِتَابَانِ: نائب فاعل مرفوع وعلامة رفعه الألف، لأنه مثنى."
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْمَجْلِسِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْمَجْلِسِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,142 +1,105 @@
-import { useMemo } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { StatTile } from '@/components/StatTile'
-import { ProgressBar } from '@/components/ProgressBar'
-import { ArabicInline } from '@/components/ArabicText'
+import { Link } from 'react-router-dom'
+import { ArabicText } from '@/components/ArabicText'
+import { PageHeader, ProgressBar, Stat } from '@/components/ui'
+import { useItems } from '@/hooks/useItems'
+import { lessonItems } from '@/lib/cards'
+import { getChapter, getLesson, getNextLesson } from '@/lib/content'
+import { dateKey, daysBetween } from '@/lib/date'
+import { LEVELS } from '@/lib/irabPractice'
+import { currentStreak, minutesOn, percent, summarise } from '@/lib/progressStats'
+import { dueByBucket, nextDueAt } from '@/lib/reviewQueue'
 import { useProgressStore } from '@/store/progressStore'
-import { useReviewStore } from '@/store/reviewStore'
-import { chapters, getChapter, getLesson, getNextLesson, lessons } from '@/lib/content'
-import { dueCounts, newCount, nextDue } from '@/lib/reviewQueue'
+import { isResumable, useSessionStore } from '@/store/sessionStore'
 
-function formatRelative(iso: string): string {
-  const diffMs = new Date(iso).getTime() - Date.now()
-  const diffMin = Math.round(diffMs / 60000)
-  if (diffMin <= 0) return 'now'
-  if (diffMin < 60) return `in ${diffMin} min`
-  const diffHr = Math.round(diffMin / 60)
-  if (diffHr < 24) return `in ${diffHr}h`
-  const diffDay = Math.round(diffHr / 24)
-  return `in ${diffDay}d`
+function describeDay(iso: string | undefined): string {
+  if (!iso) return 'None yet'
+  const days = daysBetween(dateKey(), dateKey(new Date(iso)))
+  return days === 0 ? 'Later today' : days === 1 ? 'Tomorrow' : `In ${days} days`
 }
 
 export function DashboardPage() {
-  const navigate = useNavigate()
   const progress = useProgressStore()
-  const itemsMap = useReviewStore((s) => s.items)
-  const items = useMemo(() => Object.values(itemsMap), [itemsMap])
+  const items = useItems()
+  const active = useSessionStore((s) => s.active)
+  const resuming = isResumable(active)
 
-  const realLessons = lessons.filter((l) => !l.isPlaceholder)
-  const currentLesson = progress.currentLessonId ? getLesson(progress.currentLessonId) : undefined
-  const currentChapter = progress.currentChapterId ? getChapter(progress.currentChapterId) : undefined
-  const upNext = getNextLesson(progress.currentLessonId)
-
-  const due = dueCounts(items)
-  const fresh = newCount(items)
-  const next = nextDue(items)
-
-  const memItems = items.filter((i) => i.itemType === 'memorisation')
-  const memMastered = memItems.filter((i) => i.status === 'mastered').length
-
-  const todayMinutes = progress.todayStudyMinutes()
-
-  const irabAcc = progress.irabAccuracyOverall
-  const irabPct = irabAcc.attempts ? Math.round((irabAcc.correct / irabAcc.attempts) * 100) : null
+  const next = resuming && active.lessonId ? getLesson(active.lessonId) : getNextLesson(progress.lessonsCompleted)
+  const stats = summarise(progress, items)
+  const due = dueByBucket(items)
+  const minutes = minutesOn(progress)
+  const irab = LEVELS.reduce(
+    (sum, l) => ({
+      attempts: sum.attempts + progress.irabSkillProgress[l].attempts,
+      correct: sum.correct + progress.irabSkillProgress[l].correct,
+    }),
+    { attempts: 0, correct: 0 },
+  )
+  const streak = currentStreak(progress)
 
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-1">
-        <h1 className="text-2xl font-semibold text-[var(--color-ink)]">Dashboard</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Your study companion for <ArabicInline>الآجرومية</ArabicInline>, the classical primer of Arabic
-          grammar.
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Dashboard" />
+
+      <section className="card flex flex-col gap-4">
+        {next ? (
+          <div className="flex flex-col gap-1">
+            <span className="label">
+              {resuming ? 'Session in progress' : 'Next lesson'} · Chapter {getChapter(next.chapterId)?.number}
+            </span>
+            <ArabicText size="xl" className="text-left">
+              {next.titleArabic}
+            </ArabicText>
+            <span className="text-sm text-soft">{next.titleEnglish}</span>
+          </div>
+        ) : (
+          <p>You have studied every lesson of the matn. Your sessions now keep it fresh.</p>
+        )}
+        <Link to="/study" className="btn-primary self-start px-6 py-3 text-base">
+          Continue studying
+        </Link>
+        <div className="flex flex-col gap-1.5">
+          <div className="flex justify-between text-sm">
+            <span>Today's goal: {progress.dailyGoalMinutes} minutes</span>
+            <span className="text-soft tabular-nums">{minutes} done</span>
+          </div>
+          <ProgressBar value={minutes} max={progress.dailyGoalMinutes} label="Today's goal" />
+        </div>
+      </section>
+
+      <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <Stat label="Due for review today" value={due.total} note={due.total > 0 ? <Link to="/review" className="underline">Start review</Link> : 'Nothing waiting'} />
+        <Stat label="Next scheduled review" value={<span className="text-lg">{describeDay(nextDueAt(items))}</span>} />
+        <Stat label="New items in the next lesson" value={next ? lessonItems(next).length : 0} />
+        <Stat label="Study streak" value={`${streak} day${streak === 1 ? '' : 's'}`} />
+      </section>
+
+      <section className="card flex flex-col gap-4">
+        <h2 className="font-medium">Progress through al-Ājurrūmiyyah</h2>
+        {(
+          [
+            ['Lessons studied', stats.lessonsDone, stats.lessonsTotal],
+            ['Matn passages memorised', stats.passagesMemorised, stats.passagesTotal],
+            ['Grammar concepts mastered', stats.conceptsMastered, stats.lessonsTotal],
+          ] as const
+        ).map(([label, value, max]) => (
+          <div key={label} className="flex flex-col gap-1.5">
+            <div className="flex justify-between text-sm">
+              <span>{label}</span>
+              <span className="text-soft tabular-nums">
+                {value} of {max}
+              </span>
+            </div>
+            <ProgressBar value={value} max={max} label={label} />
+          </div>
+        ))}
+        <p className="text-sm text-soft">
+          Iʿrāb practice:{' '}
+          {irab.attempts ? `${percent(irab.correct, irab.attempts)}% correct over ${irab.attempts} answers` : 'not started'} ·{' '}
+          <Link to="/irab" className="underline">
+            Practise
+          </Link>
         </p>
-      </div>
-
-      <Card className="flex flex-col gap-4 bg-[var(--color-accent-soft)]/40">
-        <div className="flex flex-col gap-1">
-          <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">
-            {currentChapter ? currentChapter.titleEnglish : 'Get started'}
-          </span>
-          <span className="font-arabic text-2xl">
-            {currentLesson ? currentLesson.titleArabic : upNext?.titleArabic ?? 'الكلام'}
-          </span>
-          <span className="text-sm text-[var(--color-ink-soft)]">
-            {currentLesson ? currentLesson.titleEnglish : upNext?.titleEnglish}
-          </span>
-        </div>
-        <button
-          type="button"
-          onClick={() => navigate('/study')}
-          className="w-full rounded-lg bg-[var(--color-accent)] px-4 py-3 text-center font-medium text-white transition-opacity hover:opacity-90 sm:w-auto"
-        >
-          Continue studying →
-        </button>
-      </Card>
-
-      <Card className="flex flex-col gap-2">
-        <div className="flex items-center justify-between">
-          <span className="text-sm font-medium">Today's goal</span>
-          <span className="text-sm text-[var(--color-ink-soft)]">
-            {todayMinutes} / {progress.dailyGoalMinutes} min
-          </span>
-        </div>
-        <ProgressBar value={todayMinutes} max={progress.dailyGoalMinutes} />
-      </Card>
-
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        <StatTile label="Study streak" value={`🔥 ${progress.streakDays}d`} />
-        <StatTile label="Due for review" value={due.total} sub="today" />
-        <StatTile label="New to learn" value={fresh} />
-        <StatTile label="Concepts mastered" value={progress.conceptsMastered.length} />
-        <StatTile
-          label="Iʿrāb accuracy"
-          value={irabPct === null ? '—' : `${irabPct}%`}
-          sub={`${irabAcc.correct}/${irabAcc.attempts} attempts`}
-        />
-        <StatTile
-          label="Next review"
-          value={next ? formatRelative(next.dueAt) : 'All clear'}
-        />
-        <StatTile label="Chapters completed" value={`${progress.chaptersCompleted.length}/${chapters.length}`} />
-        <StatTile label="Total study time" value={`${progress.totalStudyMinutes} min`} />
-      </div>
-
-      <div className="grid gap-4 md:grid-cols-2">
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Matn memorisation progress</h2>
-          <ProgressBar value={memMastered} max={memItems.length || 1} label={`${memMastered} of ${memItems.length} sections mastered`} />
-        </Card>
-        <Card className="flex flex-col gap-3">
-          <h2 className="font-medium">Overall progress through al-Ājurrūmiyyah</h2>
-          <ProgressBar
-            value={progress.lessonsCompleted.length}
-            max={realLessons.length}
-            label={`${progress.lessonsCompleted.length} of ${realLessons.length} lessons`}
-          />
-        </Card>
-      </div>
-
-      <div className="flex flex-wrap gap-3">
-        <Link
-          to="/review"
-          className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2 text-sm font-medium hover:border-[var(--color-accent)]"
-        >
-          Today's Review ({due.total})
-        </Link>
-        <Link
-          to="/curriculum"
-          className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2 text-sm font-medium hover:border-[var(--color-accent)]"
-        >
-          Browse curriculum
-        </Link>
-        <Link
-          to="/irab"
-          className="rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2 text-sm font-medium hover:border-[var(--color-accent)]"
-        >
-          Iʿrāb practice
-        </Link>
-      </div>
+      </section>
     </div>
   )
 }

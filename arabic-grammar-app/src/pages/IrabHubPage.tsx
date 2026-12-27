@@ -1,56 +1,51 @@
 import { Link } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { ProgressBar } from '@/components/ProgressBar'
-import { getAllIrabExercises } from '@/lib/content'
-import { LEVEL_DESCRIPTIONS, buildIrabPrompts } from '@/lib/irabPractice'
+import { PageHeader, ProgressBar } from '@/components/ui'
+import { allExercises } from '@/lib/content'
+import { LEVELS, LEVEL_DESCRIPTIONS, promptsForLevel } from '@/lib/irabPractice'
+import { accuracy, percent } from '@/lib/progressStats'
 import { useProgressStore } from '@/store/progressStore'
-import type { IrabLevel } from '@/types'
+import type { IrabLevel, Tally } from '@/types'
 
-const LEVELS: IrabLevel[] = [1, 2, 3, 4, 5]
+/** The first level the student has not yet shown they can do. */
+function recommendedLevel(skills: Record<IrabLevel, Tally>): IrabLevel {
+  return LEVELS.find((l) => skills[l].attempts < 10 || (accuracy(skills[l]) ?? 0) < 0.8) ?? 5
+}
 
 export function IrabHubPage() {
-  const skillProgress = useProgressStore((s) => s.irabSkillProgress)
-  const exercises = getAllIrabExercises()
+  const skills = useProgressStore((s) => s.irabSkillProgress)
+  const recommended = recommendedLevel(skills)
 
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Iʿrāb Practice</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Progressive levels of practical grammatical analysis (إعراب), from identifying word types to producing a
-          full traditional iʿrāb statement.
-        </p>
-      </div>
-
-      <div className="grid gap-4 sm:grid-cols-2">
-        {LEVELS.map((level) => {
-          const info = LEVEL_DESCRIPTIONS[level]
-          const promptCount = buildIrabPrompts(exercises, level).length
-          const stat = skillProgress[level]
-          const pct = stat.attempts ? Math.round((stat.correct / stat.attempts) * 100) : null
-          return (
-            <Card key={level} className="flex flex-col gap-3">
-              <div className="flex items-center justify-between">
-                <span className="text-xs uppercase tracking-wide text-[var(--color-ink-soft)]">Level {level}</span>
-                {pct !== null && <span className="text-xs text-[var(--color-ink-soft)]">{pct}% accuracy</span>}
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Iʿrāb practice">
+        Work up from naming the type of a word to giving its full iʿrāb. Each level is tracked separately.
+      </PageHeader>
+      {LEVELS.map((level) => {
+        const skill = skills[level]
+        return (
+          <section key={level} className="card flex flex-col gap-3">
+            <div>
+              <span className="label">
+                Level {level}
+                {level === recommended && ' · recommended for you'}
+              </span>
+              <h2 className="font-medium">{LEVEL_DESCRIPTIONS[level].title}</h2>
+              <p className="text-sm text-soft">{LEVEL_DESCRIPTIONS[level].description}</p>
+            </div>
+            {skill.attempts > 0 && (
+              <div className="flex items-center gap-3 text-sm text-soft">
+                <ProgressBar value={skill.correct} max={skill.attempts} label={`Level ${level} accuracy`} />
+                <span className="tabular-nums">
+                  {percent(skill.correct, skill.attempts)}% of {skill.attempts}
+                </span>
               </div>
-              <h2 className="font-medium">{info.title}</h2>
-              <p className="text-sm text-[var(--color-ink-soft)]">{info.description}</p>
-              {stat.attempts > 0 && <ProgressBar value={stat.correct} max={stat.attempts} />}
-              {promptCount === 0 ? (
-                <span className="text-xs text-amber-700">No exercises available yet at this level.</span>
-              ) : (
-                <Link
-                  to={`/irab/${level}`}
-                  className="self-start rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white hover:opacity-90"
-                >
-                  Practice ({promptCount} prompts)
-                </Link>
-              )}
-            </Card>
-          )
-        })}
-      </div>
+            )}
+            <Link to={`/irab/${level}`} className={`${level === recommended ? 'btn-primary' : 'btn-secondary'} self-start`}>
+              Practise ({promptsForLevel(allExercises, level).length} questions)
+            </Link>
+          </section>
+        )
+      })}
     </div>
   )
 }

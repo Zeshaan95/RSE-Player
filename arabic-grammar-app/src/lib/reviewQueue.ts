@@ -1,53 +1,60 @@
-import type { ReviewItem } from '@/types'
-import { getDueItems } from '@/lib/srs'
+import type { Bookmark, ReviewItem } from '@/types'
 import type { ReviewSessionSizes } from '@/store/settingsStore'
+import { buildCard, isCard, type StudyCardData } from './cards'
+import { DIFFICULT_LAPSES, isDue } from './srs'
 
-/**
- * Builds a manageable "Today's Review" session out of everything that is
- * currently due, instead of dumping the whole backlog on the student.
- * Bookmarked/difficult items are surfaced first within each bucket, then
- * whatever has been waiting longest (oldest dueAt).
- */
-export function buildReviewQueue(
+export type ReviewBucket = keyof ReviewSessionSizes
+
+const bucketOf = (item: ReviewItem): ReviewBucket =>
+  item.itemType === 'memorisation' ? 'memorisation' : item.itemType === 'irab' ? 'irab' : 'grammar'
+
+/** Bookmarks can point at an item, at a whole lesson, or at an iʿrāb sentence. */
+export function isBookmarked(item: ReviewItem, bookmarks: Bookmark[]): boolean {
+  return bookmarks.some(
+    (b) =>
+      b.refId === item.refId ||
+      (b.itemType === 'lesson' && b.refId === item.lessonId) ||
+      // An example is practised through the questions of the lesson it belongs to.
+      (b.itemType === 'example' && b.lessonId === item.lessonId),
+  )
+}
+
+export const isDifficult = (item: ReviewItem) =>
+  item.status === 'needs_review' || (item.lapses >= DIFFICULT_LAPSES && item.status !== 'mastered')
+
+/** Items whose content still exists. Everything that counts items should start here. */
+export const usableItems = (items: Record<string, ReviewItem>) =>
+  Object.values(items).filter((i) => buildCard(i.itemType, i.refId))
+
+export function dueByBucket(items: ReviewItem[], now: Date = new Date()) {
+  const due = items.filter((i) => isDue(i, now))
+  const count = (b: ReviewBucket) => due.filter((i) => bucketOf(i) === b).length
+  return { total: due.length, memorisation: count('memorisation'), grammar: count('grammar'), irab: count('irab') }
+}
+
+/** A session of a manageable size: difficult and bookmarked items first, then the longest overdue. */
+export function buildReviewSession(
   items: ReviewItem[],
-  difficultRefIds: Set<string>,
+  bookmarks: Bookmark[],
   sizes: ReviewSessionSizes,
   now: Date = new Date(),
-) {
-  const due = getDueItems(items, now)
-
-  const rank = (item: ReviewItem) => (difficultRefIds.has(item.refId) ? 0 : 1)
-  const sortBucket = (bucket: ReviewItem[]) =>
-    [...bucket].sort((a, b) => rank(a) - rank(b) || new Date(a.dueAt).getTime() - new Date(b.dueAt).getTime())
-
-  const memorisation = sortBucket(due.filter((i) => i.itemType === 'memorisation')).slice(0, sizes.memorisation)
-  const grammar = sortBucket(due.filter((i) => i.itemType === 'recall' || i.itemType === 'explain')).slice(
-    0,
-    sizes.grammar,
+): StudyCardData[] {
+  const priority = (i: ReviewItem) => (isDifficult(i) || isBookmarked(i, bookmarks) ? 0 : 1)
+  const due = items
+    .filter((i) => isDue(i, now))
+    .sort((a, b) => priority(a) - priority(b) || Date.parse(a.dueAt) - Date.parse(b.dueAt))
+  return (['memorisation', 'grammar', 'irab'] as const).flatMap((bucket) =>
+    due
+      .filter((i) => bucketOf(i) === bucket)
+      .slice(0, sizes[bucket])
+      .map((i) => buildCard(i.itemType, i.refId))
+      .filter(isCard),
   )
-  const irab = sortBucket(due.filter((i) => i.itemType === 'irab')).slice(0, sizes.irab)
-
-  return { memorisation, grammar, irab }
 }
 
-export function dueCounts(items: ReviewItem[], now: Date = new Date()) {
-  const due = getDueItems(items, now)
-  return {
-    total: due.length,
-    memorisation: due.filter((i) => i.itemType === 'memorisation').length,
-    recall: due.filter((i) => i.itemType === 'recall').length,
-    irab: due.filter((i) => i.itemType === 'irab').length,
-    explain: due.filter((i) => i.itemType === 'explain').length,
-  }
-}
-
-export function newCount(items: ReviewItem[]) {
-  return items.filter((i) => i.status === 'new').length
-}
-
-export function nextDue(items: ReviewItem[], now: Date = new Date()): ReviewItem | undefined {
-  const upcoming = items
-    .filter((i) => new Date(i.dueAt).getTime() > now.getTime())
-    .sort((a, b) => new Date(a.dueAt).getTime() - new Date(b.dueAt).getTime())
-  return upcoming[0]
+export function nextDueAt(items: ReviewItem[], now: Date = new Date()): string | undefined {
+  return items
+    .filter((i) => !isDue(i, now))
+    .map((i) => i.dueAt)
+    .sort()[0]
 }

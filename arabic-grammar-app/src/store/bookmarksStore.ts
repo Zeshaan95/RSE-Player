@@ -1,46 +1,38 @@
 import { create } from 'zustand'
-import { createJSONStorage, persist } from 'zustand/middleware'
-import type { Bookmark, ReviewItemType } from '@/types'
-import { zustandKvStorage } from '@/lib/zustandStorage'
-import { STORAGE_KEYS } from '@/lib/storage'
+import { persist } from 'zustand/middleware'
+import type { Bookmark, BookmarkType } from '@/types'
+import { getLesson } from '@/lib/content'
+import { STORAGE_KEYS, persistStorage } from '@/lib/storage'
 
 interface BookmarksState {
   bookmarks: Bookmark[]
-  toggle: (itemType: ReviewItemType | 'example', refId: string, lessonId: string, note?: string) => void
-  isBookmarked: (itemType: ReviewItemType | 'example', refId: string) => boolean
-  remove: (id: string) => void
+  toggle: (itemType: BookmarkType, refId: string, lessonId: string) => void
 }
 
 export const useBookmarksStore = create<BookmarksState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       bookmarks: [],
-
-      toggle: (itemType, refId, lessonId, note) => {
-        const existing = get().bookmarks.find((b) => b.itemType === itemType && b.refId === refId)
-        if (existing) {
-          set((s) => ({ bookmarks: s.bookmarks.filter((b) => b.id !== existing.id) }))
-        } else {
-          const bookmark: Bookmark = {
-            id: `${itemType}:${refId}:${Date.now()}`,
-            itemType,
-            refId,
-            lessonId,
-            note,
-            createdAt: new Date().toISOString(),
-          }
-          set((s) => ({ bookmarks: [...s.bookmarks, bookmark] }))
-        }
-      },
-
-      isBookmarked: (itemType, refId) =>
-        get().bookmarks.some((b) => b.itemType === itemType && b.refId === refId),
-
-      remove: (id) => set((s) => ({ bookmarks: s.bookmarks.filter((b) => b.id !== id) })),
+      toggle: (itemType, refId, lessonId) =>
+        set((s) => {
+          const id = `${itemType}:${refId}`
+          const without = s.bookmarks.filter((b) => b.id !== id)
+          if (without.length < s.bookmarks.length) return { bookmarks: without }
+          return { bookmarks: [...without, { id, itemType, refId, lessonId, createdAt: new Date().toISOString() }] }
+        }),
     }),
     {
       name: STORAGE_KEYS.bookmarks,
-      storage: createJSONStorage(() => zustandKvStorage),
+      storage: persistStorage(),
+      version: 1,
+      // Version 0 stored lesson bookmarks as recall questions, which matched nothing.
+      migrate: (old) => {
+        const bookmarks = ((old as BookmarksState).bookmarks ?? []).map((b) => {
+          const itemType: BookmarkType = getLesson(b.refId) ? 'lesson' : b.itemType
+          return { ...b, itemType, id: `${itemType}:${b.refId}` }
+        })
+        return { bookmarks } as BookmarksState
+      },
     },
   ),
 )

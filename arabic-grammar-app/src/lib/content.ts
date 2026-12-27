@@ -1,102 +1,72 @@
 import type { Chapter, Example, IrabExercise, Lesson, MemorisationSection, RecallQuestion } from '@/types'
+import { normaliseText } from './arabic'
 
-// Vite statically discovers every chapter JSON file at build time. Adding a
-// new chapter-NN.json file under /content/chapters is enough to make it
-// appear in the app - nothing else needs to change.
-const modules = import.meta.glob('../../content/chapters/*.json', { eager: true }) as Record<
-  string,
-  { default: Chapter }
->
+// Every file in /content/chapters is picked up at build time.
+const modules = import.meta.glob<{ default: Chapter }>('../../content/chapters/*.json', { eager: true })
 
 export const chapters: Chapter[] = Object.values(modules)
   .map((m) => m.default)
   .sort((a, b) => a.number - b.number)
 
 export const lessons: Lesson[] = chapters.flatMap((c) => c.lessons)
+export const studyLessons: Lesson[] = lessons.filter((l) => !l.isPlaceholder)
 
-export function getChapter(chapterId: string): Chapter | undefined {
-  return chapters.find((c) => c.id === chapterId)
+const byId = <T extends { id: string }>(list: T[]) => new Map(list.map((x) => [x.id, x]))
+const lessonMap = byId(lessons)
+const chapterMap = byId(chapters)
+const sectionMap = byId(lessons.flatMap((l) => l.memorisationSections))
+const questionMap = byId(lessons.flatMap((l) => l.recallQuestions))
+const exerciseMap = byId(lessons.flatMap((l) => l.irabExercises))
+const exampleMap = byId(lessons.flatMap((l) => l.examples))
+
+export const allSections: MemorisationSection[] = [...sectionMap.values()]
+export const allExamples: Example[] = [...exampleMap.values()]
+export const allExercises: IrabExercise[] = [...exerciseMap.values()]
+
+export const getLesson = (id: string | null | undefined) => (id ? lessonMap.get(id) : undefined)
+export const getChapter = (id: string | undefined) => (id ? chapterMap.get(id) : undefined)
+export const getSection = (id: string) => sectionMap.get(id)
+export const getQuestion = (id: string) => questionMap.get(id)
+export const getExercise = (id: string) => exerciseMap.get(id)
+
+/** The first lesson, in book order, that has not been completed. */
+export function getNextLesson(completed: string[]): Lesson | undefined {
+  return studyLessons.find((l) => !completed.includes(l.id))
 }
 
-export function getLesson(lessonId: string): Lesson | undefined {
-  return lessons.find((l) => l.id === lessonId)
-}
-
-export function getChapterForLesson(lessonId: string): Chapter | undefined {
-  return chapters.find((c) => c.lessons.some((l) => l.id === lessonId))
-}
-
-export function getAllExamples(): Example[] {
-  return lessons.flatMap((l) => l.examples)
-}
-
-export function getAllRecallQuestions(): RecallQuestion[] {
-  return lessons.flatMap((l) => l.recallQuestions)
-}
-
-export function getAllMemorisationSections(): MemorisationSection[] {
-  return lessons.flatMap((l) => l.memorisationSections)
-}
-
-export function getAllIrabExercises(): IrabExercise[] {
-  return lessons.flatMap((l) => l.irabExercises)
-}
-
-export function getNextLesson(currentLessonId: string | null): Lesson | undefined {
-  if (!currentLessonId) return lessons.filter((l) => !l.isPlaceholder)[0]
-  const idx = lessons.findIndex((l) => l.id === currentLessonId)
-  if (idx === -1) return lessons.filter((l) => !l.isPlaceholder)[0]
-  return lessons.slice(idx + 1).find((l) => !l.isPlaceholder)
-}
-
-/** Best-effort human-readable label for any refId used in bookmarks/SRS,
- * regardless of which kind of content item it points to. */
-export function resolveRefLabel(refId: string): { label: string; lessonId?: string } {
+/** A readable name for whatever a bookmark or review item points at. */
+export function describeRef(refId: string, userExamples: Example[] = []): { label: string; lessonId: string } | undefined {
   const lesson = getLesson(refId)
   if (lesson) return { label: lesson.titleArabic, lessonId: lesson.id }
-
-  const recall = getAllRecallQuestions().find((q) => q.id === refId)
-  if (recall) return { label: recall.questionEnglish, lessonId: recall.lessonId }
-
-  const mem = getAllMemorisationSections().find((m) => m.id === refId)
-  if (mem) return { label: mem.arabicText.slice(0, 40) + (mem.arabicText.length > 40 ? '…' : ''), lessonId: mem.lessonId }
-
-  const irab = getAllIrabExercises().find((e) => e.id === refId)
-  if (irab) return { label: irab.sentenceArabic, lessonId: irab.lessonId }
-
-  const example = getAllExamples().find((e) => e.id === refId)
+  const question: RecallQuestion | undefined = getQuestion(refId)
+  if (question) return { label: question.questionEnglish, lessonId: question.lessonId }
+  const section = getSection(refId)
+  if (section) {
+    const start = section.arabicText.split(' ').slice(0, 8).join(' ')
+    return { label: `${start} …`, lessonId: section.lessonId }
+  }
+  // Iʿrāb prompt ids are "<exercise id>:<word index>:<mode>".
+  const exercise = getExercise(refId.split(':')[0])
+  if (exercise) return { label: exercise.sentenceArabic, lessonId: exercise.lessonId }
+  const example = exampleMap.get(refId) ?? userExamples.find((e) => e.id === refId)
   if (example) return { label: example.arabicSentence, lessonId: example.lessonId }
-
-  return { label: refId }
+  return undefined
 }
 
-export function searchContent(query: string) {
-  const q = query.trim().toLowerCase()
-  if (!q) return { lessons: [], examples: [], keyTerms: [] as { term: (typeof lessons)[number]['keyTerms'][number]; lesson: Lesson }[] }
-
-  const matchedLessons = lessons.filter(
-    (l) =>
-      l.titleArabic.includes(query) ||
-      l.titleEnglish.toLowerCase().includes(q) ||
-      l.matnArabic.includes(query) ||
-      l.translation.toLowerCase().includes(q) ||
-      l.explanation.toLowerCase().includes(q),
-  )
-
-  const matchedExamples = getAllExamples().filter(
-    (e) => e.arabicSentence.includes(query) || e.translation.toLowerCase().includes(q),
-  )
-
-  const matchedKeyTerms = lessons.flatMap((l) =>
-    l.keyTerms
-      .filter(
-        (t) =>
-          t.arabic.includes(query) ||
-          t.english.toLowerCase().includes(q) ||
-          t.definition.toLowerCase().includes(q),
-      )
-      .map((term) => ({ term, lesson: l })),
-  )
-
-  return { lessons: matchedLessons, examples: matchedExamples, keyTerms: matchedKeyTerms }
+export function searchContent(query: string, userExamples: Example[] = []) {
+  const q = normaliseText(query)
+  const hit = (...fields: (string | undefined)[]) => q !== '' && fields.some((f) => f && normaliseText(f).includes(q))
+  return {
+    chapters: chapters.filter((c) => hit(c.titleArabic, c.titleEnglish, c.description)),
+    keyTerms: lessons.flatMap((lesson) =>
+      lesson.keyTerms
+        .filter((t) => hit(t.arabic, t.english, t.definition, t.transliteration))
+        .map((term) => ({ term, lesson })),
+    ),
+    lessons: lessons.filter((l) => hit(l.titleArabic, l.titleEnglish, l.explanation)),
+    sections: allSections.filter((s) => hit(s.arabicText, s.translation)),
+    examples: [...allExamples, ...userExamples].filter((e) => hit(e.arabicSentence, e.translation, e.irabAnswer)),
+    questions: [...questionMap.values()].filter((x) => hit(x.questionEnglish, x.questionArabic, x.correctAnswer)),
+    exercises: allExercises.filter((e) => hit(e.sentenceArabic, e.translation)),
+  }
 }

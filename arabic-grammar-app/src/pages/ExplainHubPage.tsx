@@ -1,44 +1,44 @@
 import { Link } from 'react-router-dom'
-import { Card } from '@/components/Card'
-import { lessons } from '@/lib/content'
+import { ArabicInline } from '@/components/ArabicText'
+import { PageHeader } from '@/components/ui'
+import { studyLessons } from '@/lib/content'
+import { useProgressStore } from '@/store/progressStore'
 import { useReviewStore } from '@/store/reviewStore'
+import type { ConfidenceRating, Lesson } from '@/types'
+
+const CONFIDENCE: Record<ConfidenceRating, string> = { again: 'Not at all', difficult: 'A little', good: 'Mostly', easy: 'Completely' }
+
+function ConceptList({ title, lessons }: { title: string; lessons: Lesson[] }) {
+  const items = useReviewStore((s) => s.items)
+  if (lessons.length === 0) return null
+  return (
+    <section className="card flex flex-col">
+      <h2 className="pb-2 font-medium">{title}</h2>
+      {lessons.map((lesson) => {
+        const last = items[`explain:${lesson.id}`]?.lastConfidence
+        return (
+          <Link key={lesson.id} to={`/explain/${lesson.id}`} className="flex flex-wrap items-baseline justify-between gap-x-4 border-t border-line py-2.5 text-sm hover:text-accent">
+            <span>
+              {lesson.titleEnglish}
+              {last && <span className="text-soft"> · could teach it: {CONFIDENCE[last].toLowerCase()}</span>}
+            </span>
+            <ArabicInline className="text-lg">{lesson.titleArabic}</ArabicInline>
+          </Link>
+        )
+      })}
+    </section>
+  )
+}
 
 export function ExplainHubPage() {
-  const items = useReviewStore((s) => s.items)
-  const realLessons = lessons.filter((l) => !l.isPlaceholder)
-
+  const completed = useProgressStore((s) => s.lessonsCompleted)
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Explain It Yourself</h1>
-        <p className="text-sm text-[var(--color-ink-soft)]">
-          Pick a concept and explain it in your own words before seeing the model explanation. This checks
-          understanding, not just recognition.
-        </p>
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2">
-        {realLessons.map((lesson) => {
-          const record = items[`explain:${lesson.id}`]
-          return (
-            <Card key={lesson.id} className="flex flex-col gap-2">
-              <span className="font-arabic text-lg">{lesson.titleArabic}</span>
-              <span className="text-sm text-[var(--color-ink-soft)]">{lesson.titleEnglish}</span>
-              {record && (
-                <span className="text-xs text-[var(--color-ink-soft)]">
-                  Last self-rating: {record.lastConfidence ?? '—'} · status: {record.status}
-                </span>
-              )}
-              <Link
-                to={`/explain/${lesson.id}`}
-                className="mt-1 self-start rounded-lg border border-[var(--color-border)] px-3 py-1.5 text-sm hover:border-[var(--color-accent)]"
-              >
-                Explain this concept
-              </Link>
-            </Card>
-          )
-        })}
-      </div>
+    <div className="flex flex-col gap-5">
+      <PageHeader title="Explain it yourself">
+        Choose a concept and explain it as if to a beginner. If you can teach it, you understand it.
+      </PageHeader>
+      <ConceptList title="Lessons you have studied" lessons={studyLessons.filter((l) => completed.includes(l.id))} />
+      <ConceptList title="Not studied yet" lessons={studyLessons.filter((l) => !completed.includes(l.id))} />
     </div>
   )
 }

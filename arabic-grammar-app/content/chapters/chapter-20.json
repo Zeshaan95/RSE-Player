@@ -1,0 +1,351 @@
+{
+  "id": "istithna",
+  "number": 20,
+  "titleArabic": "بَابُ الِاسْتِثْنَاءِ",
+  "titleEnglish": "Exception (al-Istithnāʾ)",
+  "description": "How to say \"except\", and which iʿrāb the excepted noun takes.",
+  "lessons": [
+    {
+      "id": "istithna-l1",
+      "chapterId": "istithna",
+      "order": 1,
+      "titleArabic": "المستثنى بإلا",
+      "titleEnglish": "Exception with Illā",
+      "matnArabic": "وَحُرُوفُ الِاسْتِثْنَاءِ ثَمَانِيَةٌ، وَهِيَ: إِلَّا، وَغَيْرُ، وَسِوَى، وَسُوَى، وَسَوَاءٌ، وَخَلَا، وَعَدَا، وَحَاشَا. فَالْمُسْتَثْنَى بِإِلَّا يُنْصَبُ إِذَا كَانَ الْكَلَامُ تَامًّا مُوجَبًا، نَحْوُ: \"قَامَ الْقَوْمُ إِلَّا زَيْدًا\" وَ\"خَرَجَ النَّاسُ إِلَّا عَمْرًا\". وَإِنْ كَانَ الْكَلَامُ مَنْفِيًّا تَامًّا جَازَ فِيهِ الْبَدَلُ وَالنَّصْبُ عَلَى الِاسْتِثْنَاءِ، نَحْوُ: \"مَا قَامَ الْقَوْمُ إِلَّا زَيْدًا\" وَ\"إِلَّا زَيْدٌ\". وَإِنْ كَانَ الْكَلَامُ نَاقِصًا كَانَ عَلَى حَسَبِ الْعَوَامِلِ، نَحْوُ: \"مَا قَامَ إِلَّا زَيْدٌ\" وَ\"مَا ضَرَبْتُ إِلَّا زَيْدًا\" وَ\"مَا مَرَرْتُ إِلَّا بِزَيْدٍ\".",
+      "translation": "The words of exception are eight: illā, ghayr, siwā, suwā, sawāʾ, khalā, ʿadā and ḥāshā. What is excepted with illā takes naṣb when the sentence is complete and affirmative, such as \"The people stood except Zayd\" and \"The people went out except ʿAmr\". If the sentence is negative and complete, it may be a substitute or take naṣb as an exception, such as \"The people did not stand except Zayd\", with naṣb or with rafʿ. If the sentence is incomplete, it follows the governing factors, such as \"None stood but Zayd\", \"I struck none but Zayd\" and \"I passed by none but Zayd\".",
+      "explanation": "Two questions decide the iʿrāb after إلا. First, is the sentence complete, meaning does it mention the group from which someone is excepted? Second, is it affirmative or negative? Complete and affirmative means naṣb, with no choice. Complete and negative allows two readings: naṣb as an exception, or following the group as a badal. If the group is not mentioned, ignore ما and إلا and see what the rest of the sentence needs: ما قام إلا زيدٌ is treated like قام زيدٌ. The digital copy of the matn omits القوم in the third passage. It has been restored here from a printed commentary, because the rule is about a complete sentence.",
+      "keyTerms": [
+        {
+          "id": "istithna-l1-kt1",
+          "arabic": "الْمُسْتَثْنَى",
+          "transliteration": "al-mustathnā",
+          "english": "The excepted noun",
+          "definition": "The noun that is taken out of the ruling before it."
+        },
+        {
+          "id": "istithna-l1-kt2",
+          "arabic": "تَامٌّ",
+          "transliteration": "tāmm",
+          "english": "Complete",
+          "definition": "The group from which the exception is made is mentioned."
+        },
+        {
+          "id": "istithna-l1-kt3",
+          "arabic": "مُوجَبٌ",
+          "transliteration": "mūjab",
+          "english": "Affirmative",
+          "definition": "Not negated."
+        },
+        {
+          "id": "istithna-l1-kt4",
+          "arabic": "نَاقِصٌ",
+          "transliteration": "nāqiṣ",
+          "english": "Incomplete",
+          "definition": "The group is not mentioned."
+        }
+      ],
+      "examples": [
+        {
+          "id": "istithna-l1-ex1",
+          "lessonId": "istithna-l1",
+          "arabicSentence": "حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا",
+          "translation": "The students attended except Khālid.",
+          "irabAnswer": "خَالِدًا: مستثنى منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد.",
+          "difficulty": 2
+        },
+        {
+          "id": "istithna-l1-ex2",
+          "lessonId": "istithna-l1",
+          "arabicSentence": "مَا حَضَرَ إِلَّا خَالِدٌ",
+          "translation": "None attended but Khālid.",
+          "irabAnswer": "خَالِدٌ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأن الكلام ناقص.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "istithna-l1-rq1",
+          "lessonId": "istithna-l1",
+          "type": "free",
+          "questionEnglish": "List the eight words of exception.",
+          "questionArabic": "ما حروف الاستثناء؟",
+          "correctAnswer": "إلا، وغير، وسِوى، وسُوى، وسواء، وخلا، وعدا، وحاشا",
+          "hint": "One particle, four that mean \"other than\", three that can act as verbs."
+        },
+        {
+          "id": "istithna-l1-rq2",
+          "lessonId": "istithna-l1",
+          "type": "free",
+          "questionEnglish": "When must the noun after إلا take naṣb?",
+          "correctAnswer": "When the sentence is complete and affirmative (تاما موجبا).",
+          "hint": "Two conditions."
+        },
+        {
+          "id": "istithna-l1-rq3",
+          "lessonId": "istithna-l1",
+          "type": "mcq",
+          "questionEnglish": "In ما قام إلا زيدٌ, what is زيد?",
+          "options": [
+            "مستثنى منصوب",
+            "فاعل",
+            "بدل"
+          ],
+          "correctAnswer": "فاعل",
+          "hint": "Is the group mentioned?"
+        },
+        {
+          "id": "istithna-l1-rq4",
+          "lessonId": "istithna-l1",
+          "type": "mcq",
+          "questionEnglish": "Which is allowed in ما قام القومُ إلا زيد...؟",
+          "options": [
+            "Only naṣb",
+            "Only rafʿ",
+            "Both naṣb and rafʿ"
+          ],
+          "correctAnswer": "Both naṣb and rafʿ",
+          "hint": "It is complete and negative."
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "istithna-l1-mem1",
+          "lessonId": "istithna-l1",
+          "order": 1,
+          "arabicText": "وَحُرُوفُ الِاسْتِثْنَاءِ ثَمَانِيَةٌ، وَهِيَ: إِلَّا، وَغَيْرُ، وَسِوَى، وَسُوَى، وَسَوَاءٌ، وَخَلَا، وَعَدَا، وَحَاشَا.",
+          "translation": "The words of exception are eight: illā, ghayr, siwā, suwā, sawāʾ, khalā, ʿadā and ḥāshā."
+        },
+        {
+          "id": "istithna-l1-mem2",
+          "lessonId": "istithna-l1",
+          "order": 2,
+          "arabicText": "فَالْمُسْتَثْنَى بِإِلَّا يُنْصَبُ إِذَا كَانَ الْكَلَامُ تَامًّا مُوجَبًا، نَحْوُ: \"قَامَ الْقَوْمُ إِلَّا زَيْدًا\" وَ\"خَرَجَ النَّاسُ إِلَّا عَمْرًا\".",
+          "translation": "What is excepted with illā takes naṣb when the sentence is complete and affirmative, such as \"The people stood except Zayd\" and \"The people went out except ʿAmr\"."
+        },
+        {
+          "id": "istithna-l1-mem3",
+          "lessonId": "istithna-l1",
+          "order": 3,
+          "arabicText": "وَإِنْ كَانَ الْكَلَامُ مَنْفِيًّا تَامًّا جَازَ فِيهِ الْبَدَلُ وَالنَّصْبُ عَلَى الِاسْتِثْنَاءِ، نَحْوُ: \"مَا قَامَ الْقَوْمُ إِلَّا زَيْدًا\" وَ\"إِلَّا زَيْدٌ\".",
+          "translation": "If the sentence is negative and complete, it may be a substitute or take naṣb as an exception, such as \"The people did not stand except Zayd\", with naṣb or with rafʿ."
+        },
+        {
+          "id": "istithna-l1-mem4",
+          "lessonId": "istithna-l1",
+          "order": 4,
+          "arabicText": "وَإِنْ كَانَ الْكَلَامُ نَاقِصًا كَانَ عَلَى حَسَبِ الْعَوَامِلِ، نَحْوُ: \"مَا قَامَ إِلَّا زَيْدٌ\" وَ\"مَا ضَرَبْتُ إِلَّا زَيْدًا\" وَ\"مَا مَرَرْتُ إِلَّا بِزَيْدٍ\".",
+          "translation": "If the sentence is incomplete, it follows the governing factors, such as \"None stood but Zayd\", \"I struck none but Zayd\" and \"I passed by none but Zayd\"."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "istithna-l1-irab1",
+          "lessonId": "istithna-l1",
+          "level": 3,
+          "sentenceArabic": "خَرَجَ النَّاسُ إِلَّا زَيْدًا",
+          "translation": "The people went out except Zayd.",
+          "tokens": [
+            {
+              "word": "خَرَجَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "النَّاسُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "النَّاسُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "إِلَّا",
+              "wordType": "حرف",
+              "role": "حرف استثناء"
+            },
+            {
+              "word": "زَيْدًا",
+              "wordType": "اسم",
+              "role": "مستثنى",
+              "grammaticalCase": "منصوب",
+              "sign": "الفتحة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدًا: مستثنى منصوب وعلامة نصبه الفتحة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        },
+        {
+          "id": "istithna-l1-irab2",
+          "lessonId": "istithna-l1",
+          "level": 5,
+          "sentenceArabic": "مَا رَأَيْتُ فِي الْبَيْتِ إِلَّا أَخَاكَ",
+          "translation": "I saw none in the house but your brother.",
+          "tokens": [
+            {
+              "word": "مَا",
+              "wordType": "حرف",
+              "role": "حرف نفي"
+            },
+            {
+              "word": "رَأَيْتُ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "فِي",
+              "wordType": "حرف",
+              "role": "حرف جر"
+            },
+            {
+              "word": "الْبَيْتِ",
+              "wordType": "اسم",
+              "role": "اسم مجرور",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "الْبَيْتِ: اسم مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "إِلَّا",
+              "wordType": "حرف",
+              "role": "حرف استثناء"
+            },
+            {
+              "word": "أَخَاكَ",
+              "wordType": "اسم",
+              "role": "مفعول به",
+              "grammaticalCase": "منصوب",
+              "sign": "الألف",
+              "reason": "لأنه من الأسماء الخمسة",
+              "fullIrab": "أَخَاكَ: مفعول به منصوب وعلامة نصبه الألف، لأنه من الأسماء الخمسة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "istithna-l2",
+      "chapterId": "istithna",
+      "order": 2,
+      "titleArabic": "غير وسوى وخلا وعدا وحاشا",
+      "titleEnglish": "Exception with the Other Words",
+      "matnArabic": "وَالْمُسْتَثْنَى بِغَيْرٍ، وَسِوًى، وَسُوًى، وَسَوَاءٍ، مَجْرُورٌ لَا غَيْرُ. وَالْمُسْتَثْنَى بِخَلَا، وَعَدَا، وَحَاشَا، يَجُوزُ نَصْبُهُ وَجَرُّهُ، نَحْوُ: \"قَامَ الْقَوْمُ خَلَا زَيْدًا، وَزَيْدٍ\" وَ\"عَدَا عَمْرًا وَعَمْرٍو\" وَ\"حَاشَا بَكْرًا وَبَكْرٍ\".",
+      "translation": "What is excepted with ghayr, siwā, suwā and sawāʾ is majrūr, and nothing else. What is excepted with khalā, ʿadā and ḥāshā may take naṣb or jarr, such as \"The people stood except Zayd\", \"except ʿAmr\" and \"except Bakr\", each read both ways.",
+      "explanation": "غير and سوى are nouns, so the word after them is joined to them in iḍāfah and is always majrūr. خلا, عدا and حاشا can be understood in two ways. If you treat them as verbs, the noun after them is an object and takes naṣb. If you treat them as prepositions, it takes jarr. That is why the matn gives every example twice. Here Ibn Ājurrūm uses the word jarr, which means the same as khafḍ.",
+      "keyTerms": [
+        {
+          "id": "istithna-l2-kt1",
+          "arabic": "الْجَرُّ",
+          "transliteration": "al-jarr",
+          "english": "Another name for khafḍ",
+          "definition": "The term used by most later books."
+        }
+      ],
+      "examples": [
+        {
+          "id": "istithna-l2-ex1",
+          "lessonId": "istithna-l2",
+          "arabicSentence": "قَامَ الْقَوْمُ غَيْرَ زَيْدٍ",
+          "translation": "The people stood, other than Zayd.",
+          "irabAnswer": "زَيْدٍ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "istithna-l2-ex2",
+          "lessonId": "istithna-l2",
+          "arabicSentence": "نَجَحَ الطُّلَّابُ عَدَا خَالِدًا",
+          "translation": "The students passed except Khālid.",
+          "irabAnswer": "خَالِدًا: منصوب، على أن «عدا» فعل.",
+          "difficulty": 3
+        }
+      ],
+      "recallQuestions": [
+        {
+          "id": "istithna-l2-rq1",
+          "lessonId": "istithna-l2",
+          "type": "free",
+          "questionEnglish": "What iʿrāb does the noun after غير and سوى take?",
+          "correctAnswer": "It is always majrūr.",
+          "hint": "They form an iḍāfah."
+        },
+        {
+          "id": "istithna-l2-rq2",
+          "lessonId": "istithna-l2",
+          "type": "mcq",
+          "questionEnglish": "Which can the noun after خلا be?",
+          "options": [
+            "Only manṣūb",
+            "Only majrūr",
+            "Either manṣūb or majrūr"
+          ],
+          "correctAnswer": "Either manṣūb or majrūr",
+          "hint": "It can be treated as a verb or as a preposition."
+        },
+        {
+          "id": "istithna-l2-rq3",
+          "lessonId": "istithna-l2",
+          "type": "free",
+          "questionEnglish": "Why can the noun after عدا be read in two ways?",
+          "correctAnswer": "عدا can be treated as a verb, giving naṣb, or as a preposition, giving jarr.",
+          "hint": "What two kinds of word could it be?"
+        }
+      ],
+      "memorisationSections": [
+        {
+          "id": "istithna-l2-mem1",
+          "lessonId": "istithna-l2",
+          "order": 1,
+          "arabicText": "وَالْمُسْتَثْنَى بِغَيْرٍ، وَسِوًى، وَسُوًى، وَسَوَاءٍ، مَجْرُورٌ لَا غَيْرُ.",
+          "translation": "What is excepted with ghayr, siwā, suwā and sawāʾ is majrūr, and nothing else."
+        },
+        {
+          "id": "istithna-l2-mem2",
+          "lessonId": "istithna-l2",
+          "order": 2,
+          "arabicText": "وَالْمُسْتَثْنَى بِخَلَا، وَعَدَا، وَحَاشَا، يَجُوزُ نَصْبُهُ وَجَرُّهُ، نَحْوُ: \"قَامَ الْقَوْمُ خَلَا زَيْدًا، وَزَيْدٍ\" وَ\"عَدَا عَمْرًا وَعَمْرٍو\" وَ\"حَاشَا بَكْرًا وَبَكْرٍ\".",
+          "translation": "What is excepted with khalā, ʿadā and ḥāshā may take naṣb or jarr, such as \"The people stood except Zayd\", \"except ʿAmr\" and \"except Bakr\", each read both ways."
+        }
+      ],
+      "irabExercises": [
+        {
+          "id": "istithna-l2-irab1",
+          "lessonId": "istithna-l2",
+          "level": 3,
+          "sentenceArabic": "مَا جَاءَ غَيْرُ زَيْدٍ",
+          "translation": "None came other than Zayd.",
+          "tokens": [
+            {
+              "word": "مَا",
+              "wordType": "حرف",
+              "role": "حرف نفي"
+            },
+            {
+              "word": "جَاءَ",
+              "wordType": "فعل",
+              "role": "فعل ماض"
+            },
+            {
+              "word": "غَيْرُ",
+              "wordType": "اسم",
+              "role": "فاعل",
+              "grammaticalCase": "مرفوع",
+              "sign": "الضمة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "غَيْرُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة، لأنه اسم مفرد."
+            },
+            {
+              "word": "زَيْدٍ",
+              "wordType": "اسم",
+              "role": "مضاف إليه",
+              "grammaticalCase": "مجرور",
+              "sign": "الكسرة",
+              "reason": "لأنه اسم مفرد",
+              "fullIrab": "زَيْدٍ: مضاف إليه مجرور وعلامة جره الكسرة الظاهرة، لأنه اسم مفرد."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
