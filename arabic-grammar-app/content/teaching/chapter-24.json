@@ -1,0 +1,131 @@
+{
+  "mafulmaah-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You walk along a river bank."
+        ],
+        "show": [
+          {
+            "arabic": "سِرْتُ [[وَالنَّهْرَ]]",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "What does the sentence mean?",
+          "options": [
+            {
+              "text": "I walked alongside the river",
+              "feedback": "Yes. The river did not go for a walk with you. This wāw means \"with\"."
+            },
+            {
+              "text": "The river and I both walked",
+              "feedback": "A river does not walk. That is the clue that this is not the ordinary wāw."
+            },
+            {
+              "text": "I walked, by the river I swear",
+              "feedback": "The wāw of an oath gives khafḍ. Here you hear a fatḥah."
+            }
+          ],
+          "answer": "I walked alongside the river"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two wāws",
+        "say": [
+          "The joining wāw makes two partners in one action, and the second word copies the first. The wāw of \"with\" only gives company, and the word after it takes naṣb."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ زَيْدٌ [[وَخَالِدٌ]]",
+            "english": "Zayd and Khālid came. (both came)"
+          },
+          {
+            "arabic": "جَاءَ الْأَمِيرُ [[وَالْجَيْشَ]]",
+            "english": "The commander came with the army."
+          }
+        ],
+        "ask": {
+          "question": "What tells you that the wāw means \"with\" in جَاءَ الْأَمِيرُ وَالْجَيْشَ?",
+          "options": [
+            {
+              "text": "The word الْأَمِيرُ",
+              "feedback": "He is simply the doer in both cases."
+            },
+            {
+              "text": "Nothing does",
+              "feedback": "Listen to the last vowel of الْجَيْشَ."
+            },
+            {
+              "text": "The fatḥah on الْجَيْشَ",
+              "feedback": "Right. If it were joined to الْأَمِيرُ it would have a ḍammah."
+            }
+          ],
+          "answer": "The fatḥah on الْجَيْشَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Sometimes only one is possible",
+        "say": [
+          "The army could come too, so there you may choose, and the meaning changes a little. But look at the second example in the matn: the water rises until it is level with a plank. The plank does not rise."
+        ],
+        "show": [
+          {
+            "arabic": "اِسْتَوَى الْمَاءُ [[وَالْخَشَبَةَ]]",
+            "english": "The water became level with the plank."
+          }
+        ],
+        "ask": {
+          "question": "Is there a choice in اِسْتَيْقَظْتُ وَالْفَجْرَ, \"I woke with the dawn\"?",
+          "options": [
+            {
+              "text": "No, it must be khafḍ",
+              "feedback": "Neither of these two wāws gives khafḍ here."
+            },
+            {
+              "text": "No, only naṣb makes sense",
+              "feedback": "Right. The dawn does not wake up."
+            },
+            {
+              "text": "Yes, rafʿ would do as well",
+              "feedback": "Then you would be saying that the dawn also woke up."
+            }
+          ],
+          "answer": "No, only naṣb makes sense"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "سَافَرَ زَيْدٌ وَطُلُوعَ الشَّمْسِ",
+        "english": "Zayd set out with the rising of the sun.",
+        "parts": [
+          {
+            "question": "Did the sunrise set out on a journey?",
+            "answer": "No. So the wāw does not join two partners."
+          },
+          {
+            "question": "What does the wāw mean, then?",
+            "answer": "\"With\": at the same time as."
+          },
+          {
+            "question": "What is طُلُوعَ?",
+            "answer": "The mafʿūl maʿah, manṣūb with fatḥah."
+          },
+          {
+            "question": "Why is الشَّمْسِ majrūr?",
+            "answer": "It is joined to طُلُوعَ in iḍāfah."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The mafʿūl maʿah is a manṣūb noun after a wāw that means \"with\".",
+      "Ask: did the second one do the action too? If it could not, the wāw means \"with\"."
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "masdar-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "The verb already tells you that he struck. So why add another word from the same root?"
+        ],
+        "show": [
+          {
+            "arabic": "ضَرَبْتُهُ [[ضَرْبًا]]",
+            "english": "literally: I struck him a striking."
+          }
+        ],
+        "ask": {
+          "question": "What could ضَرْبًا be adding?",
+          "options": [
+            {
+              "text": "The time",
+              "feedback": "The verb already gives the time."
+            },
+            {
+              "text": "Emphasis",
+              "feedback": "Yes: \"I really struck him.\" The action is repeated as a noun, and that makes it stronger."
+            },
+            {
+              "text": "A second person",
+              "feedback": "ضَرْبًا is not a person. It is the name of the action."
+            }
+          ],
+          "answer": "Emphasis"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The third word in the line",
+        "say": [
+          "Students recite a verb in three steps: past, present, then the name of the action, the مَصْدَر. That is what the matn means by \"it comes third\"."
+        ],
+        "show": [
+          {
+            "arabic": "ضَرَبَ ، يَضْرِبُ ، [[ضَرْبًا]]",
+            "english": "strike"
+          },
+          {
+            "arabic": "نَصَرَ ، يَنْصُرُ ، [[نَصْرًا]]",
+            "english": "help"
+          },
+          {
+            "arabic": "جَلَسَ ، يَجْلِسُ ، [[جُلُوسًا]]",
+            "english": "sit"
+          }
+        ],
+        "ask": {
+          "question": "Which one is a maṣdar?",
+          "options": [
+            {
+              "text": "فَهْمًا",
+              "feedback": "Right: فَهِمَ، يَفْهَمُ، فَهْمًا, \"understanding\"."
+            },
+            {
+              "text": "فَاهِمٌ",
+              "feedback": "That is the person: \"one who understands\"."
+            },
+            {
+              "text": "يَفْهَمُ",
+              "feedback": "That is the second word in the line, the present."
+            }
+          ],
+          "answer": "فَهْمًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "More than emphasis",
+        "say": [
+          "It can also tell you what kind of action it was, or how many times it happened."
+        ],
+        "show": [
+          {
+            "arabic": "صَبَرْتُ [[صَبْرًا]] جَمِيلًا",
+            "english": "I was patient with a beautiful patience. (kind)"
+          },
+          {
+            "arabic": "ضَرَبْتُهُ [[ضَرْبَتَيْنِ]]",
+            "english": "I struck him twice. (number)"
+          }
+        ],
+        "ask": {
+          "question": "What does the maṣdar tell you in نِمْتُ نَوْمًا طَوِيلًا, \"I slept a long sleep\"?",
+          "options": [
+            {
+              "text": "How many times",
+              "feedback": "It says long. It does not count."
+            },
+            {
+              "text": "Why I slept",
+              "feedback": "No reason is given."
+            },
+            {
+              "text": "The kind of sleep",
+              "feedback": "Right. طَوِيلًا describes it."
+            }
+          ],
+          "answer": "The kind of sleep"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Same letters, or only the same meaning",
+        "say": [
+          "If the maṣdar shares the letters of its verb, it is called لَفْظِيّ, \"in wording\". If it only shares the meaning, it is مَعْنَوِيّ, \"in meaning\"."
+        ],
+        "show": [
+          {
+            "arabic": "قَتَلْتُهُ [[قَتْلًا]]",
+            "english": "same letters"
+          },
+          {
+            "arabic": "جَلَسْتُ [[قُعُودًا]]",
+            "english": "different letters, same meaning"
+          }
+        ],
+        "ask": {
+          "question": "Which one is \"in meaning\" only?",
+          "options": [
+            {
+              "text": "فَتَحْتُ الْبَابَ فَتْحًا",
+              "feedback": "The letters ف ت ح are in both words."
+            },
+            {
+              "text": "قُمْتُ وُقُوفًا",
+              "feedback": "Right. ق و م and و ق ف are different roots, but both mean standing."
+            },
+            {
+              "text": "نَصَرْتُهُ نَصْرًا",
+              "feedback": "The letters ن ص ر are in both words."
+            }
+          ],
+          "answer": "قُمْتُ وُقُوفًا"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "حَفِظَ زَيْدٌ الْمَتْنَ حِفْظًا جَيِّدًا",
+        "english": "Zayd memorised the matn well.",
+        "parts": [
+          {
+            "question": "Memorised what?",
+            "answer": "الْمَتْنَ. It is the object."
+          },
+          {
+            "question": "What is حِفْظًا?",
+            "answer": "The maṣdar of حَفِظَ. It is manṣūb with fatḥah."
+          },
+          {
+            "question": "Is it \"in wording\" or \"in meaning\"?",
+            "answer": "In wording. Both have ح ف ظ."
+          },
+          {
+            "question": "Does it stress, show the kind, or count?",
+            "answer": "It shows the kind. جَيِّدًا describes it: a good memorising."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The maṣdar is the name of the action, the third word in ضَرَبَ يَضْرِبُ ضَرْبًا.",
+      "After its verb it is manṣūb. It stresses, shows the kind, or counts.",
+      "Same letters: لفظي. Only the same meaning: معنوي."
+    ]
+  }
+}

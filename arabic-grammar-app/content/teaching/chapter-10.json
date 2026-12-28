@@ -1,0 +1,262 @@
+{
+  "nat-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Two phrases with the same two words."
+        ],
+        "show": [
+          {
+            "arabic": "الرَّجُلُ الْعَاقِلُ",
+            "english": "?"
+          },
+          {
+            "arabic": "الرَّجُلُ عَاقِلٌ",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "Which one is a complete sentence?",
+          "options": [
+            {
+              "text": "Both",
+              "feedback": "Say each one and stop. One of them leaves you waiting."
+            },
+            {
+              "text": "الرَّجُلُ عَاقِلٌ",
+              "feedback": "Yes: \"The man is wise.\" The other, \"the wise man…\", leaves you waiting."
+            },
+            {
+              "text": "الرَّجُلُ الْعَاقِلُ",
+              "feedback": "This only says \"the wise man…\" What about him?"
+            }
+          ],
+          "answer": "الرَّجُلُ عَاقِلٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "A description copies",
+        "say": [
+          "When a word only describes the noun before it, it is a نَعْت, and it copies that noun. In الرَّجُلُ الْعَاقِلُ both have الـ, so the second describes the first. In الرَّجُلُ عَاقِلٌ they do not match, so the second is news."
+        ],
+        "show": [
+          {
+            "arabic": "رَجُلٌ [[عَاقِلٌ]]",
+            "english": "a wise man (both indefinite)"
+          },
+          {
+            "arabic": "الرَّجُلُ [[الْعَاقِلُ]]",
+            "english": "the wise man (both definite)"
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"a new book\"?",
+          "options": [
+            {
+              "text": "كِتَابٌ جَدِيدٌ",
+              "feedback": "Right. Both are indefinite."
+            },
+            {
+              "text": "الْكِتَابُ جَدِيدٌ",
+              "feedback": "That is a sentence: \"The book is new.\""
+            },
+            {
+              "text": "كِتَابٌ الْجَدِيدُ",
+              "feedback": "They must match: both with الـ or both without."
+            }
+          ],
+          "answer": "كِتَابٌ جَدِيدٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "It follows the iʿrāb too",
+        "say": [
+          "Whatever happens to the noun happens to its description. A name such as زَيْد is definite without الـ, so its description takes الـ."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ [[الْعَاقِلُ]]",
+            "english": "rafʿ"
+          },
+          {
+            "arabic": "رَأَيْتُ زَيْدًا [[الْعَاقِلَ]]",
+            "english": "naṣb"
+          },
+          {
+            "arabic": "مَرَرْتُ بِزَيْدٍ [[الْعَاقِلِ]]",
+            "english": "khafḍ"
+          }
+        ],
+        "ask": {
+          "question": "Complete it: سَكَنْتُ فِي بَيْتٍ …, \"I lived in a big house\".",
+          "options": [
+            {
+              "text": "كَبِيرٌ",
+              "feedback": "It must copy بَيْتٍ, which has khafḍ."
+            },
+            {
+              "text": "الْكَبِيرِ",
+              "feedback": "The khafḍ is right, but بَيْتٍ is indefinite."
+            },
+            {
+              "text": "كَبِيرٍ",
+              "feedback": "Right: khafḍ like بَيْتٍ, and indefinite like it."
+            }
+          ],
+          "answer": "كَبِيرٍ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "رَأَيْتُ الطَّالِبَيْنِ الْمُجْتَهِدَيْنِ فِي مَسْجِدٍ قَدِيمٍ",
+        "english": "I saw the two hard-working students in an old mosque.",
+        "parts": [
+          {
+            "question": "What is الْمُجْتَهِدَيْنِ describing?",
+            "answer": "الطَّالِبَيْنِ."
+          },
+          {
+            "question": "In what does it copy it?",
+            "answer": "Naṣb with yāʾ, and being definite. It is dual too."
+          },
+          {
+            "question": "What is قَدِيمٍ describing?",
+            "answer": "مَسْجِدٍ."
+          },
+          {
+            "question": "In what does it copy it?",
+            "answer": "Khafḍ with kasrah, and being indefinite."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A naʿt copies its noun in iʿrāb and in being definite or indefinite.",
+      "If the two do not match in الـ, the second is probably news, not a description."
+    ]
+  },
+  "nat-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "A description must match its noun in being definite. But not every definite word has الـ."
+        ],
+        "ask": {
+          "question": "Which of these points to one particular thing?",
+          "options": [
+            {
+              "text": "كِتَابٌ",
+              "feedback": "\"A book\": it could be any book."
+            },
+            {
+              "text": "مَكَّةُ",
+              "feedback": "Yes. There is only one Makkah in your mind. A name is definite without any الـ."
+            },
+            {
+              "text": "مَدِينَةٌ",
+              "feedback": "\"A city\": it could be any city."
+            }
+          ],
+          "answer": "مَكَّةُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Five kinds of definite word",
+        "say": [
+          "Pronouns: أَنَا، هُوَ. Names: زَيْد، مَكَّة. Pointing words: هَذَا, \"this\". Words with الـ: الرَّجُل.",
+          "The fifth borrows its definiteness. A noun joined in iḍāfah to one of these becomes definite too."
+        ],
+        "show": [
+          {
+            "arabic": "[[كِتَابُ]] زَيْدٍ",
+            "english": "Zayd's book: definite through زيد"
+          },
+          {
+            "arabic": "[[كِتَابُ]] رَجُلٍ",
+            "english": "a man's book: رجل is indefinite"
+          }
+        ],
+        "ask": {
+          "question": "Is بَيْتِي, \"my house\", definite?",
+          "options": [
+            {
+              "text": "Yes, it is joined to a pronoun",
+              "feedback": "Right. بيت is muḍāf to the yāʾ, \"my\"."
+            },
+            {
+              "text": "No, it has no الـ",
+              "feedback": "الـ is only one of the five ways. What does \"my\" do to \"house\"?"
+            },
+            {
+              "text": "No, it is not a name",
+              "feedback": "Names are only one of the five. Look at the yāʾ on the end."
+            }
+          ],
+          "answer": "Yes, it is joined to a pronoun"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "A test for the indefinite",
+        "say": [
+          "An indefinite word could be any member of its kind. \"A man\" could be any man.",
+          "The quick test: can you put الـ on it? رَجُل can become الرَّجُل, so it was indefinite."
+        ],
+        "ask": {
+          "question": "Which word is indefinite?",
+          "options": [
+            {
+              "text": "هَذَا",
+              "feedback": "You cannot put الـ on it, and it already points at something."
+            },
+            {
+              "text": "فَرَسُ زَيْدٍ",
+              "feedback": "\"Zayd's horse\" is one particular horse."
+            },
+            {
+              "text": "فَرَسٌ",
+              "feedback": "Right, \"a horse\". You can say الْفَرَس."
+            }
+          ],
+          "answer": "فَرَسٌ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "هَذَا كِتَابُ الْمُعَلِّمِ وَهُوَ كِتَابٌ نَافِعٌ",
+        "english": "This is the teacher's book, and it is a useful book.",
+        "parts": [
+          {
+            "question": "Which words are definite by themselves?",
+            "answer": "هَذَا (pointing), الْمُعَلِّمِ (with الـ), هُوَ (pronoun)."
+          },
+          {
+            "question": "Is the first كِتَابُ definite?",
+            "answer": "Yes. It is joined to الْمُعَلِّمِ."
+          },
+          {
+            "question": "And the second, كِتَابٌ?",
+            "answer": "Indefinite. You could add الـ."
+          },
+          {
+            "question": "So why is نَافِعٌ without الـ?",
+            "answer": "It describes an indefinite noun, and it must match."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Five kinds are definite: pronouns, names, pointing words, words with الـ, and what is joined to one of them.",
+      "If a word accepts الـ, it was indefinite."
+    ]
+  }
+}

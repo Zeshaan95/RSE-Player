@@ -1,0 +1,157 @@
+{
+  "zarf-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "The same word twice, with two endings."
+        ],
+        "show": [
+          {
+            "arabic": "صُمْتُ [[الْيَوْمَ]]",
+            "english": "I fasted today."
+          },
+          {
+            "arabic": "[[الْيَوْمُ]] جَمِيلٌ",
+            "english": "Today is beautiful."
+          }
+        ],
+        "ask": {
+          "question": "Why does only the first have a fatḥah?",
+          "options": [
+            {
+              "text": "There, something happened in the day",
+              "feedback": "Yes. \"I fasted in this day.\" In the second the day is what we are talking about."
+            },
+            {
+              "text": "Because it comes last",
+              "feedback": "Position alone is not the reason. Ask what the word is doing."
+            },
+            {
+              "text": "Because it is a time",
+              "feedback": "It is a time in both sentences."
+            }
+          ],
+          "answer": "There, something happened in the day"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The hidden \"in\"",
+        "say": [
+          "A ظَرْف is a container for the action. Test it by putting \"in\" before it. If it fits the meaning, you have a ẓarf, and it is manṣūb."
+        ],
+        "show": [
+          {
+            "arabic": "سَافَرْتُ [[لَيْلًا]]",
+            "english": "I travelled (in) the night."
+          },
+          {
+            "arabic": "أَزُورُكَ [[غَدًا]]",
+            "english": "I will visit you tomorrow."
+          }
+        ],
+        "ask": {
+          "question": "In which sentence is يَوْم a ẓarf?",
+          "options": [
+            {
+              "text": "يَوْمُ الْجُمُعَةِ مُبَارَكٌ",
+              "feedback": "Here the day is being described: \"Friday is blessed.\" It is the mubtadaʾ."
+            },
+            {
+              "text": "أُحِبُّ يَوْمَ الْجُمُعَةِ",
+              "feedback": "Careful: \"I love Friday.\" You do not love \"in\" it. The day is what you love, so it is the object."
+            },
+            {
+              "text": "صُمْتُ يَوْمًا",
+              "feedback": "Right. The fasting happened in a day."
+            }
+          ],
+          "answer": "صُمْتُ يَوْمًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Words of place",
+        "say": [
+          "The same idea works for place: أَمَامَ (in front of), خَلْفَ (behind), فَوْقَ (above), تَحْتَ (under), عِنْدَ (at), مَعَ (with). A noun usually follows, and it takes khafḍ."
+        ],
+        "show": [
+          {
+            "arabic": "جَلَسْتُ [[تَحْتَ]] الشَّجَرَةِ",
+            "english": "I sat under the tree."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: وَقَفْتُ خَلْفَ …, \"I stood behind the imam\".",
+          "options": [
+            {
+              "text": "الْإِمَامُ",
+              "feedback": "He is not the doer here. \"I\" am."
+            },
+            {
+              "text": "الْإِمَامِ",
+              "feedback": "Right. خَلْفَ has the naṣb, and the noun after it has khafḍ."
+            },
+            {
+              "text": "الْإِمَامَ",
+              "feedback": "The fatḥah belongs to خَلْفَ. The noun after it is joined to it, so it takes khafḍ."
+            }
+          ],
+          "answer": "الْإِمَامِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "One vowel to watch",
+        "say": [
+          "ثَمَّ means \"there\", a word of place. ثُمَّ means \"then\", a joining particle. Only the first vowel is different."
+        ],
+        "ask": {
+          "question": "Which one is in قَامَ زَيْدٌ … جَلَسَ, \"Zayd stood, then sat\"?",
+          "options": [
+            {
+              "text": "ثُمَّ",
+              "feedback": "Right. It joins two actions."
+            },
+            {
+              "text": "ثَمَّ",
+              "feedback": "That means \"there\": جَلَسْتُ ثَمَّ, \"I sat there\"."
+            }
+          ],
+          "answer": "ثُمَّ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "صَلَّيْتُ الْفَجْرَ أَمَامَ الْبَيْتِ وَرَجَعْتُ مَسَاءً",
+        "english": "I prayed Fajr in front of the house, and returned in the evening.",
+        "parts": [
+          {
+            "question": "Is الْفَجْرَ a ẓarf here?",
+            "answer": "No. Here it is the name of the prayer: \"I prayed Fajr.\" It is what was prayed, not when."
+          },
+          {
+            "question": "What is أَمَامَ?",
+            "answer": "A ẓarf of place, manṣūb with fatḥah."
+          },
+          {
+            "question": "Why is الْبَيْتِ majrūr?",
+            "answer": "It is joined to أَمَامَ in iḍāfah."
+          },
+          {
+            "question": "What is مَسَاءً?",
+            "answer": "A ẓarf of time. \"I returned in the evening.\""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A ẓarf is a manṣūb noun of time or place with a hidden \"in\".",
+      "If \"in\" does not fit, it is something else.",
+      "The noun after a word of place takes khafḍ."
+    ]
+  }
+}

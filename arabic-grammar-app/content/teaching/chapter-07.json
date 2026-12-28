@@ -1,0 +1,267 @@
+{
+  "ch6-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "A window is broken. You do not know who did it, or you would rather not say."
+        ],
+        "show": [
+          {
+            "arabic": "كَسَرَ الْوَلَدُ الزُّجَاجَ",
+            "english": "The boy broke the glass."
+          },
+          {
+            "arabic": "[[كُسِرَ الزُّجَاجُ]]",
+            "english": "The glass was broken."
+          }
+        ],
+        "ask": {
+          "question": "When the boy left the sentence, what changed?",
+          "options": [
+            {
+              "text": "Only the noun",
+              "feedback": "Read the verb aloud before and after: kasara, kusira."
+            },
+            {
+              "text": "The verb's vowels, and the glass became marfūʿ",
+              "feedback": "Yes, two changes: كَسَرَ became كُسِرَ, and الزُّجَاجَ became الزُّجَاجُ."
+            },
+            {
+              "text": "Only the verb",
+              "feedback": "Look at the last vowel of the glass, before and after."
+            }
+          ],
+          "answer": "The verb's vowels, and the glass became marfūʿ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The deputy takes the empty seat",
+        "say": [
+          "A verb must have something in the seat of the doer. When the doer is not mentioned, the object moves into that seat and takes its rafʿ.",
+          "That is why it is called نَائِبُ الْفَاعِلِ, \"the deputy of the doer\". It did not do anything. It only sits in his place."
+        ],
+        "ask": {
+          "question": "Turn شَرِبَ زَيْدٌ الْمَاءَ around, without mentioning Zayd.",
+          "options": [
+            {
+              "text": "شُرِبَ الْمَاءُ",
+              "feedback": "Right: \"The water was drunk.\" New vowels in the verb, and rafʿ for the water."
+            },
+            {
+              "text": "شُرِبَ الْمَاءَ",
+              "feedback": "The verb is right. But the water now sits in the doer's seat, so it needs rafʿ."
+            },
+            {
+              "text": "شَرِبَ الْمَاءُ",
+              "feedback": "That says \"The water drank\". The verb must change too."
+            }
+          ],
+          "answer": "شُرِبَ الْمَاءُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "How the verb changes",
+        "say": [
+          "The first letter always takes a ḍammah. Then look at the letter before the last. In the past it takes a kasrah. In the present it takes a fatḥah."
+        ],
+        "show": [
+          {
+            "arabic": "كَتَبَ ← [[كُتِبَ]]",
+            "english": "he wrote → it was written"
+          },
+          {
+            "arabic": "يَكْتُبُ ← [[يُكْتَبُ]]",
+            "english": "he writes → it is written"
+          }
+        ],
+        "ask": {
+          "question": "What is \"it is opened\", from يَفْتَحُ?",
+          "options": [
+            {
+              "text": "يُفْتِحُ",
+              "feedback": "The kasrah before the last letter is for the past: فُتِحَ."
+            },
+            {
+              "text": "فُتِحَ",
+              "feedback": "That is the past: \"it was opened\"."
+            },
+            {
+              "text": "يُفْتَحُ",
+              "feedback": "Right. Ḍammah first, fatḥah before the last letter."
+            }
+          ],
+          "answer": "يُفْتَحُ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "خُلِقَ الْإِنْسَانُ وَيُرْزَقُ كُلَّ يَوْمٍ",
+        "english": "Man was created, and he is provided for every day.",
+        "parts": [
+          {
+            "question": "Read the vowels of خُلِقَ. What do they tell you?",
+            "answer": "Ḍammah then kasrah: past, and the doer is not mentioned."
+          },
+          {
+            "question": "So what is الْإِنْسَانُ?",
+            "answer": "The deputy of the doer, marfūʿ with ḍammah."
+          },
+          {
+            "question": "Did man do the creating?",
+            "answer": "No, he received it. We know the Creator without naming Him."
+          },
+          {
+            "question": "And يُرْزَقُ?",
+            "answer": "Ḍammah first, fatḥah before the last letter: present, doer not mentioned. Its deputy is a hidden هُوَ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "When the doer is not mentioned, the object takes his seat and his rafʿ.",
+      "Past: ḍammah first, kasrah before the end. Present: ḍammah first, fatḥah before the end."
+    ]
+  },
+  "ch6-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "One vowel can turn a sentence round completely."
+        ],
+        "show": [
+          {
+            "arabic": "ضَرَبْتُ",
+            "english": "I struck."
+          },
+          {
+            "arabic": "[[ضُرِبْتُ]]",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "What does ضُرِبْتُ mean?",
+          "options": [
+            {
+              "text": "He was struck",
+              "feedback": "That is ضُرِبَ. Here the تُ means \"I\"."
+            },
+            {
+              "text": "I was struck",
+              "feedback": "Yes. The same تُ, but now it is the deputy of the doer."
+            },
+            {
+              "text": "I struck him",
+              "feedback": "That would need هُ: ضَرَبْتُهُ."
+            }
+          ],
+          "answer": "I was struck"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Nothing new to memorise",
+        "say": [
+          "The deputy is of two kinds, just like the doer: a visible noun, or a pronoun. The twelve pronouns are the same ones, in the same order. Only the vowels of the verb are different."
+        ],
+        "show": [
+          {
+            "arabic": "أَكْرَمْتَ ← [[أُكْرِمْتَ]]",
+            "english": "you honoured → you were honoured"
+          },
+          {
+            "arabic": "نَصَرُوا ← [[نُصِرُوا]]",
+            "english": "they helped → they were helped"
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"We were helped\"?",
+          "options": [
+            {
+              "text": "نُصِرْنَا",
+              "feedback": "Right: نُصِرَ with نَا."
+            },
+            {
+              "text": "نَصَرْنَا",
+              "feedback": "That is \"we helped\". The vowels at the start decide who did it."
+            },
+            {
+              "text": "نُصِرُوا",
+              "feedback": "That is \"they were helped\"."
+            }
+          ],
+          "answer": "نُصِرْنَا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Hidden here too",
+        "say": [
+          "In زَيْدٌ أُكْرِمَ you see no pronoun. The deputy is a hidden هُوَ, just as the doer was hidden in زَيْدٌ قَامَ."
+        ],
+        "show": [
+          {
+            "arabic": "أُكْرِمَ [[زَيْدٌ]]",
+            "english": "the deputy is visible"
+          },
+          {
+            "arabic": "زَيْدٌ [[أُكْرِمَ]]",
+            "english": "the deputy is hidden"
+          }
+        ],
+        "ask": {
+          "question": "What is زَيْدٌ in the sentence زَيْدٌ أُكْرِمَ?",
+          "options": [
+            {
+              "text": "نائب فاعل",
+              "feedback": "It would be, if the verb came first: أُكْرِمَ زَيْدٌ. Here the deputy is hidden in the verb."
+            },
+            {
+              "text": "فاعل",
+              "feedback": "He did no honouring, and his verb does not come before him."
+            },
+            {
+              "text": "مبتدأ",
+              "feedback": "Right. It comes before its verb, the same rule as for the doer."
+            }
+          ],
+          "answer": "مبتدأ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "سُئِلْتُ عَنِ الدَّرْسِ وَأُكْرِمَ الطَّالِبَانِ",
+        "english": "I was asked about the lesson, and the two students were honoured.",
+        "parts": [
+          {
+            "question": "Did \"I\" ask the question?",
+            "answer": "No. سُئِلْتُ has ḍammah then kasrah: \"I was asked\"."
+          },
+          {
+            "question": "So what is the تُ?",
+            "answer": "The deputy of the doer, in the place of rafʿ."
+          },
+          {
+            "question": "Who was honoured?",
+            "answer": "الطَّالِبَانِ. A visible deputy."
+          },
+          {
+            "question": "What is its sign of rafʿ?",
+            "answer": "The alif, because it is dual."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The deputy can be a visible noun or one of the same twelve pronouns.",
+      "ضَرَبْتُ: I struck. ضُرِبْتُ: I was struck. Listen to the vowels of the verb."
+    ]
+  }
+}

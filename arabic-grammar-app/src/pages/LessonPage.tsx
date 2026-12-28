@@ -5,6 +5,7 @@ import { ExampleCard } from '@/components/ExampleCard'
 import { LessonContent } from '@/components/LessonContent'
 import { Message } from '@/components/ui'
 import { getChapter, getLesson, studyLessons } from '@/lib/content'
+import { getTeachingSteps } from '@/lib/teaching'
 import { useProgressStore } from '@/store/progressStore'
 import { itemId, useReviewStore } from '@/store/reviewStore'
 import type { Lesson } from '@/types'
@@ -81,6 +82,15 @@ export function LessonPage() {
           <BookmarkButton itemType="lesson" refId={lesson.id} lessonId={lesson.id} />
         </div>
       </header>
+
+      {getTeachingSteps(lesson.id) && (
+        <section className="card flex flex-wrap items-center justify-between gap-3">
+          <p className="text-sm">Learn it step by step, with questions along the way. The full notes are below.</p>
+          <Link to="learn" className="btn-primary">
+            Teach me this lesson
+          </Link>
+        </section>
+      )}
 
       <LessonContent lesson={lesson} />
 

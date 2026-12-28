@@ -10,6 +10,7 @@ interface SessionState {
   active: StudySession | null
   start: (lessonId: string | null, step: StudySessionStep, now?: Date) => void
   goTo: (step: StudySessionStep) => void
+  goToTeachingStep: (teachingStep: number) => void
   recordResult: (correct: boolean) => void
   finish: (reflectionNote: string, now?: Date) => void
 }
@@ -28,6 +29,7 @@ export const useSessionStore = create<SessionState>()(
           active: { id: `session:${now.getTime()}`, startedAt: now.toISOString(), lessonId, step, itemsReviewed: 0, itemsCorrect: 0 },
         }),
       goTo: (step) => set((s) => (s.active ? { active: { ...s.active, step } } : s)),
+      goToTeachingStep: (teachingStep) => set((s) => (s.active ? { active: { ...s.active, teachingStep } } : s)),
       recordResult: (correct) =>
         set((s) =>
           s.active

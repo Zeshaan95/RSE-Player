@@ -1,0 +1,165 @@
+{
+  "tamyiz-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Someone says, \"I bought twenty.\""
+        ],
+        "show": [
+          {
+            "arabic": "اِشْتَرَيْتُ عِشْرِينَ…",
+            "english": "I bought twenty…"
+          }
+        ],
+        "ask": {
+          "question": "What do you ask?",
+          "options": [
+            {
+              "text": "Why twenty?",
+              "feedback": "You may wonder that too, but first: twenty of what?"
+            },
+            {
+              "text": "Twenty what?",
+              "feedback": "Yes. The word that answers you is the تَمْيِيز: it clears up something unclear."
+            },
+            {
+              "text": "How did you buy them?",
+              "feedback": "That asks about a state. But first you need to know what they are."
+            }
+          ],
+          "answer": "Twenty what?"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "After numbers and amounts",
+        "say": [
+          "After the numbers 11 to 99, the thing counted is singular and manṣūb. This surprises English speakers: \"twenty book\"."
+        ],
+        "show": [
+          {
+            "arabic": "عِشْرُونَ [[كِتَابًا]]",
+            "english": "twenty books"
+          },
+          {
+            "arabic": "أَحَدَ عَشَرَ [[كَوْكَبًا]]",
+            "english": "eleven stars (Yūsuf 12:4)"
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"ninety men\"?",
+          "options": [
+            {
+              "text": "تِسْعُونَ رَجُلًا",
+              "feedback": "Right. Singular and manṣūb."
+            },
+            {
+              "text": "تِسْعُونَ رِجَالًا",
+              "feedback": "The naṣb is right, but after these numbers the noun is singular."
+            },
+            {
+              "text": "تِسْعُونَ رَجُلٍ",
+              "feedback": "It must be manṣūb here."
+            }
+          ],
+          "answer": "تِسْعُونَ رَجُلًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Clearing up a whole sentence",
+        "say": [
+          "Sometimes the sentence itself is vague. \"Zayd is better than you\": in what? In wealth, in age, in knowledge? The tamyīz tells you in what respect."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ أَكْثَرُ مِنْكَ [[عِلْمًا]]",
+            "english": "Zayd has more than you in knowledge."
+          },
+          {
+            "arabic": "طَابَ زَيْدٌ [[نَفْسًا]]",
+            "english": "Zayd was content in his soul."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: خَالِدٌ أَحْسَنُ مِنِّي …, \"Khālid is better than me in character\".",
+          "options": [
+            {
+              "text": "خُلُقٌ",
+              "feedback": "It must be manṣūb."
+            },
+            {
+              "text": "الْخُلُقَ",
+              "feedback": "The tamyīz is always indefinite."
+            },
+            {
+              "text": "خُلُقًا",
+              "feedback": "Right. It tells you in what respect."
+            }
+          ],
+          "answer": "خُلُقًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Ḥāl or tamyīz?",
+        "say": [
+          "Both are indefinite, manṣūb, and come after a complete sentence. So ask which question is answered. \"How was he?\" is a ḥāl. \"Of what?\" or \"in what respect?\" is a tamyīz."
+        ],
+        "ask": {
+          "question": "What is رَاكِعًا in رَأَيْتُ زَيْدًا رَاكِعًا, \"I saw Zayd bowing\"?",
+          "options": [
+            {
+              "text": "نعت",
+              "feedback": "زيد is definite and رَاكِعًا is indefinite, so they do not match."
+            },
+            {
+              "text": "حال",
+              "feedback": "Right. It shows the state he was in."
+            },
+            {
+              "text": "تمييز",
+              "feedback": "Ask \"of what?\". It does not answer that. It tells you how he was."
+            }
+          ],
+          "answer": "حال"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "قَرَأْتُ ثَلَاثِينَ صَفْحَةً وَازْدَدْتُ عِلْمًا",
+        "english": "I read thirty pages, and increased in knowledge.",
+        "parts": [
+          {
+            "question": "What is unclear after ثَلَاثِينَ?",
+            "answer": "Thirty of what?"
+          },
+          {
+            "question": "Which word clears it up?",
+            "answer": "صَفْحَةً. Tamyīz, singular and manṣūb."
+          },
+          {
+            "question": "What is unclear after اِزْدَدْتُ, \"I increased\"?",
+            "answer": "In what?"
+          },
+          {
+            "question": "Which word answers?",
+            "answer": "عِلْمًا, a tamyīz too."
+          },
+          {
+            "question": "Why is it not a ḥāl?",
+            "answer": "It does not say what state I was in. It says in what respect I increased."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The tamyīz answers \"of what?\" or \"in what respect?\".",
+      "It is manṣūb and indefinite, and comes after a complete sentence.",
+      "After 11 to 99 it is singular: عِشْرُونَ كِتَابًا."
+    ]
+  }
+}

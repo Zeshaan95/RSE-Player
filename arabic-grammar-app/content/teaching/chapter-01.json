@@ -1,0 +1,617 @@
+{
+  "ch1-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Someone puts their head round the door, says a few words, and leaves. Sometimes you are left satisfied. Sometimes you want to run after them and ask, \"What about it?\""
+        ],
+        "ask": {
+          "question": "Which of these leaves you satisfied?",
+          "options": [
+            {
+              "text": "زَيْدٌ فِي الْمَسْجِدِ",
+              "feedback": "Yes. \"Zayd is in the mosque.\" You could put a full stop there. Arabic grammar is about speech like this."
+            },
+            {
+              "text": "إِنْ جَاءَ زَيْدٌ",
+              "feedback": "\"If Zayd comes…\" Then what? You are still waiting."
+            },
+            {
+              "text": "كِتَابُ زَيْدٍ",
+              "feedback": "\"Zayd's book…\" What about it? Nothing has been said about the book yet."
+            }
+          ],
+          "answer": "زَيْدٌ فِي الْمَسْجِدِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Speech must inform you",
+        "say": [
+          "What you just felt has a name. Speech that leaves nothing hanging is مُفِيد, \"giving a benefit\".",
+          "To do that it normally needs at least two words put together. That is called مُرَكَّب, \"composed\". But two words are not enough by themselves, as you saw with \"Zayd's book\"."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ",
+            "english": "Zayd stood. (composed, and complete)"
+          },
+          {
+            "arabic": "غُلَامُ زَيْدٍ",
+            "english": "Zayd's servant… (composed, but not complete)"
+          }
+        ],
+        "ask": {
+          "question": "What is wrong with إِنْ قَامَ زَيْدٌ, \"if Zayd stood\"?",
+          "options": [
+            {
+              "text": "It is not composed",
+              "feedback": "Count the words: إن، قام، زيد. There are three, so it is composed. Something else is missing."
+            },
+            {
+              "text": "Nothing, it is complete",
+              "feedback": "Say it to a friend and stop. They will ask, \"If he stood, then what?\""
+            },
+            {
+              "text": "It is composed, but not مُفِيد",
+              "feedback": "Right. It has three words, so length is not the problem. The listener is still waiting for the rest."
+            }
+          ],
+          "answer": "It is composed, but not مُفِيد"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Speech must be spoken, in real Arabic words",
+        "say": [
+          "Two conditions are left. It must be لَفْظ, sound that comes out of the mouth. And it must be بِالْوَضْعِ, using words the way the Arabs use them, so that they carry a known meaning."
+        ],
+        "ask": {
+          "question": "A man waves his hand and you understand perfectly: \"Come here.\" Why is this not kalām?",
+          "options": [
+            {
+              "text": "It is kalām, because you understood",
+              "feedback": "In everyday language, perhaps. But the grammarian's kalām must be spoken."
+            },
+            {
+              "text": "It is not لَفْظ",
+              "feedback": "Right. The meaning is complete, but nothing was pronounced."
+            },
+            {
+              "text": "It is not مُفِيد",
+              "feedback": "You understood him completely, so he did inform you. Look at how he told you."
+            }
+          ],
+          "answer": "It is not لَفْظ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Every word is one of three things",
+        "say": [
+          "Now look inside the sentence. Ask of each word: does it have a meaning by itself?",
+          "If it does not, and needs another word to complete it, it is a حَرْف, a particle. If it does, ask whether it is tied to a time. If it is, it is a فِعْل, a verb. If not, it is an اِسْم, a noun."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ",
+            "english": "a person: no time → اسم"
+          },
+          {
+            "arabic": "ذَهَبَ",
+            "english": "he went: past time → فعل"
+          },
+          {
+            "arabic": "إِلَى",
+            "english": "to…: needs another word → حرف"
+          }
+        ],
+        "ask": {
+          "question": "What is أَمْسِ, \"yesterday\"?",
+          "options": [
+            {
+              "text": "اسم",
+              "feedback": "Right, and this is a hard one. \"Yesterday\" is the name of a time. It is not an action happening in a time."
+            },
+            {
+              "text": "فعل",
+              "feedback": "It is about time, but what action is done? A verb is an action together with its time."
+            },
+            {
+              "text": "حرف",
+              "feedback": "Does it mean something by itself? Yes, \"yesterday\" is clear without another word."
+            }
+          ],
+          "answer": "اسم"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "ذَهَبَ زَيْدٌ إِلَى الْمَسْجِدِ",
+        "english": "Zayd went to the mosque.",
+        "parts": [
+          {
+            "question": "Could the speaker stop here?",
+            "answer": "Yes. It is مفيد, and it is more than one word, so it is مركّب."
+          },
+          {
+            "question": "Is it spoken, in words the Arabs use?",
+            "answer": "Yes. So all four conditions are met, and this is kalām."
+          },
+          {
+            "question": "Which word is an action with a time?",
+            "answer": "ذَهَبَ. It is the فعل."
+          },
+          {
+            "question": "Which word means nothing until you add another?",
+            "answer": "إِلَى, \"to\". It is the حرف."
+          },
+          {
+            "question": "What are the two that are left?",
+            "answer": "زَيْدٌ and الْمَسْجِدِ. A person and a place: both are اسم."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Kalām is spoken, composed, complete in meaning, and in real Arabic words.",
+      "The test for \"complete\": could the speaker stop there?",
+      "It is built from three kinds of word: اسم، فعل، حرف."
+    ]
+  },
+  "ch1-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You do not need to know a word's meaning to know that it is a noun. Suppose you meet the word الْقِسْطَاسُ and have never seen it before."
+        ],
+        "ask": {
+          "question": "What could tell you that الْقِسْطَاسُ is a noun?",
+          "options": [
+            {
+              "text": "It is long",
+              "feedback": "Verbs can be long too, such as يَسْتَخْرِجُونَ."
+            },
+            {
+              "text": "Nothing, I need a dictionary",
+              "feedback": "A dictionary helps with the meaning. But one part of this word never appears on a verb or a particle."
+            },
+            {
+              "text": "The الـ at the front",
+              "feedback": "Yes. Only a noun can take الـ. You recognised it without knowing that it means \"the balance\"."
+            }
+          ],
+          "answer": "The الـ at the front"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Signs on the word itself",
+        "say": [
+          "Ibn Ājurrūm gives signs that you can see. Two are on the word: الـ at the front, and تَنْوِين, the extra \"n\" sound at the end (ـٌ ـً ـٍ).",
+          "They do the same kind of job, so they never meet: a word has one or the other."
+        ],
+        "show": [
+          {
+            "arabic": "[[كِتَابٌ]]",
+            "english": "a book"
+          },
+          {
+            "arabic": "[[الْكِتَابُ]]",
+            "english": "the book"
+          }
+        ],
+        "ask": {
+          "question": "Which word is certainly a noun?",
+          "options": [
+            {
+              "text": "عَلَى",
+              "feedback": "It takes neither الـ nor tanwīn. It is a particle."
+            },
+            {
+              "text": "رَجُلٌ",
+              "feedback": "Right. The tanwīn proves it."
+            },
+            {
+              "text": "يَرْجِعُ",
+              "feedback": "No الـ and no tanwīn. It means \"he returns\", and it is a verb."
+            }
+          ],
+          "answer": "رَجُلٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Signs from the neighbours",
+        "say": [
+          "Sometimes the sign is the word before. After a particle such as مِنْ، إِلَى، عَنْ، عَلَى or فِي, the next word must be a noun, and its ending becomes khafḍ, usually a kasrah.",
+          "The oath particles work the same way: وَ، بِ، تَ, as in وَاللَّهِ."
+        ],
+        "show": [
+          {
+            "arabic": "مِنَ [[الْبَيْتِ]]",
+            "english": "from the house"
+          },
+          {
+            "arabic": "[[وَاللَّهِ]]",
+            "english": "By Allah!"
+          }
+        ],
+        "ask": {
+          "question": "How many signs of the noun can you see in فِي الْبَيْتِ?",
+          "options": [
+            {
+              "text": "Three: فِي before it, الـ, and khafḍ",
+              "feedback": "Right. One sign is enough, but here you have three."
+            },
+            {
+              "text": "One: the الـ",
+              "feedback": "That is one of them. Now look at the word before it and at its last vowel."
+            },
+            {
+              "text": "None",
+              "feedback": "Look at the front of the second word, at its last vowel, and at the word before it."
+            }
+          ],
+          "answer": "Three: فِي before it, الـ, and khafḍ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Be careful with look-alikes",
+        "say": [
+          "A sign has to be the real thing. The لـ that begins لَعِبَ, \"he played\", is part of the word, not a particle. A word needs only one sign, but it must be a true one."
+        ],
+        "ask": {
+          "question": "Which word follows a particle of khafḍ?",
+          "options": [
+            {
+              "text": "كَتَبَ",
+              "feedback": "Here the ك is the first letter of \"he wrote\". Take it off and no word is left."
+            },
+            {
+              "text": "بَدَأَ",
+              "feedback": "The ب belongs to the word \"he began\"."
+            },
+            {
+              "text": "كَالْأَسَدِ",
+              "feedback": "Right. كَـ means \"like\", and الْأَسَدِ took kasrah because of it: \"like the lion\"."
+            }
+          ],
+          "answer": "كَالْأَسَدِ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "خَرَجْتُ مِنَ الْبَيْتِ إِلَى مَسْجِدٍ",
+        "english": "I went out of the house to a mosque.",
+        "parts": [
+          {
+            "question": "Which words follow a particle of khafḍ?",
+            "answer": "الْبَيْتِ after مِن, and مَسْجِدٍ after إلى. So both are nouns."
+          },
+          {
+            "question": "What other signs does الْبَيْتِ have?",
+            "answer": "الـ, and the kasrah of khafḍ."
+          },
+          {
+            "question": "And مَسْجِدٍ?",
+            "answer": "Khafḍ and tanwīn together: ـٍ."
+          },
+          {
+            "question": "Why does الْبَيْتِ have no tanwīn?",
+            "answer": "Because it has الـ. The two never meet."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A noun is known by khafḍ, tanwīn, الـ, or a particle of khafḍ before it.",
+      "One sign is enough.",
+      "الـ and tanwīn never appear on the same word."
+    ]
+  },
+  "ch1-l3": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Compare these two. One small letter at the front has changed something."
+        ],
+        "show": [
+          {
+            "arabic": "يَكْتُبُ",
+            "english": "he writes"
+          },
+          {
+            "arabic": "[[سَيَكْتُبُ]]",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "What did the سَـ add?",
+          "options": [
+            {
+              "text": "It made it a question",
+              "feedback": "A question uses هَلْ or أَ. This letter changes the time."
+            },
+            {
+              "text": "It moved the action to the future",
+              "feedback": "Yes: \"he will write\". Since it deals with time, it can only be put on a verb."
+            },
+            {
+              "text": "It made it negative",
+              "feedback": "Negation uses words such as لَا or لَمْ. This letter changes the time."
+            }
+          ],
+          "answer": "It moved the action to the future"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two signs for the future",
+        "say": [
+          "سَـ and سَوْفَ both go before a present-tense verb and make it future. سَـ is joined to the verb, and سَوْفَ stands alone.",
+          "They never go before a past verb. You cannot make \"he stood\" happen tomorrow."
+        ],
+        "show": [
+          {
+            "arabic": "سَيَقُومُ زَيْدٌ",
+            "english": "Zayd will stand."
+          },
+          {
+            "arabic": "سَوْفَ يَقُومُ زَيْدٌ",
+            "english": "Zayd will stand."
+          }
+        ],
+        "ask": {
+          "question": "Which one is possible?",
+          "options": [
+            {
+              "text": "سَوْفَ تَعْلَمُ",
+              "feedback": "Right: \"you will know\". A present verb after سوف."
+            },
+            {
+              "text": "سَوْفَ عَلِمَ",
+              "feedback": "عَلِمَ is past, \"he knew\". You cannot push it into the future."
+            },
+            {
+              "text": "سَوْفَ الْعِلْمُ",
+              "feedback": "الْعِلْمُ has الـ, so it is a noun. سوف only goes with verbs."
+            }
+          ],
+          "answer": "سَوْفَ تَعْلَمُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The sign that takes both",
+        "say": [
+          "قَدْ goes before the past and the present. Before the past it stresses that the thing has happened. Before the present it often means \"sometimes\" or \"perhaps\", though it can also give emphasis."
+        ],
+        "show": [
+          {
+            "arabic": "قَدْ قَامَ زَيْدٌ",
+            "english": "Zayd has indeed stood."
+          },
+          {
+            "arabic": "قَدْ يَقُومُ زَيْدٌ",
+            "english": "Zayd may stand."
+          }
+        ],
+        "ask": {
+          "question": "What does قَدْ يَصْدُقُ الْكَاذِبُ most naturally mean?",
+          "options": [
+            {
+              "text": "The liar has certainly told the truth",
+              "feedback": "That would suit a past verb: قَدْ صَدَقَ. Look again at the tense."
+            },
+            {
+              "text": "The liar will tell the truth",
+              "feedback": "For the future you need سَـ or سَوْفَ."
+            },
+            {
+              "text": "A liar may sometimes tell the truth",
+              "feedback": "Right. قد came before a present verb, and the meaning calls for \"sometimes\"."
+            }
+          ],
+          "answer": "A liar may sometimes tell the truth"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The sign at the end",
+        "say": [
+          "The last sign is a silent tāʾ on the end of a past verb: ـَتْ. It tells you that the doer is feminine.",
+          "\"Silent\" matters. This tāʾ has a sukūn. A tāʾ with a vowel, as in قُمْتُ, is something else: it is the pronoun \"I\"."
+        ],
+        "show": [
+          {
+            "arabic": "[[قَامَتْ]] هِنْدٌ",
+            "english": "Hind stood."
+          },
+          {
+            "arabic": "[[قُمْتُ]]",
+            "english": "I stood."
+          }
+        ],
+        "ask": {
+          "question": "Which word has the silent tāʾ of the feminine?",
+          "options": [
+            {
+              "text": "جَلَسْتَ",
+              "feedback": "This tāʾ has a fatḥah. It means \"you\", so it is the doer itself."
+            },
+            {
+              "text": "جَلَسَتْ",
+              "feedback": "Right: \"she sat\". A past verb with a silent tāʾ at the end."
+            },
+            {
+              "text": "بَيْتٌ",
+              "feedback": "This tāʾ carries tanwīn, so the word is a noun: \"a house\"."
+            }
+          ],
+          "answer": "جَلَسَتْ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "قَدْ جَلَسَتْ هِنْدٌ وَسَيَجْلِسُ زَيْدٌ",
+        "english": "Hind has sat, and Zayd will sit.",
+        "parts": [
+          {
+            "question": "Find a verb by the word before it.",
+            "answer": "جَلَسَتْ comes after قَدْ."
+          },
+          {
+            "question": "Does جَلَسَتْ have another sign?",
+            "answer": "Yes, the silent tāʾ. The doer, Hind, is feminine."
+          },
+          {
+            "question": "Which verb is about the future, and how do you know?",
+            "answer": "سَيَجْلِسُ, because of the سَـ."
+          },
+          {
+            "question": "How do you know that زَيْدٌ is not a verb?",
+            "answer": "It has tanwīn, which is a sign of the noun."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Four signs show a verb: قَدْ، سَـ، سَوْفَ, and the silent tāʾ.",
+      "سَـ and سَوْفَ go only with the present, the silent tāʾ only with the past, and قَدْ with both."
+    ]
+  },
+  "ch1-l4": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You know the signs of the noun and the signs of the verb. Try them on هَلْ."
+        ],
+        "ask": {
+          "question": "Which of these can you say in Arabic?",
+          "options": [
+            {
+              "text": "None of them",
+              "feedback": "Yes. هل refuses every sign. That refusal is how you will recognise a particle."
+            },
+            {
+              "text": "الْهَلْ",
+              "feedback": "الـ is for nouns, and هل is not one."
+            },
+            {
+              "text": "قَدْ هَلْ",
+              "feedback": "قد is for verbs, and هل is not one."
+            }
+          ],
+          "answer": "None of them"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Known by having no sign",
+        "say": [
+          "A noun has signs and a verb has signs. The sign of the particle is that it has none.",
+          "Think of three letters: ج has a dot below, خ has a dot above, and ح has no dot. The missing dot is exactly how you know the ح. This is an old comparison that teachers still use."
+        ],
+        "ask": {
+          "question": "You test a word. It will not take الـ, tanwīn, قَدْ or سَـ. What do you conclude?",
+          "options": [
+            {
+              "text": "It is a noun",
+              "feedback": "A noun would accept at least one of the noun signs."
+            },
+            {
+              "text": "It is not a word",
+              "feedback": "It may well have a meaning, such as \"in\" or \"from\". It is a word, just of the third kind."
+            },
+            {
+              "text": "It is a حرف",
+              "feedback": "Right. It failed both sets of tests."
+            }
+          ],
+          "answer": "It is a حرف"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Meaning that needs company",
+        "say": [
+          "Remember how the first lesson described it: حَرْفٌ جَاءَ لِمَعْنًى, a particle that comes for a meaning. فِي means \"in\", but in what? You only find out from the next word.",
+          "So a letter of the alphabet inside a word, like the ز in زَيْد, is not a حرف in this sense. It brings no meaning."
+        ],
+        "show": [
+          {
+            "arabic": "هَلْ",
+            "english": "makes a question"
+          },
+          {
+            "arabic": "لَمْ",
+            "english": "makes a negative"
+          },
+          {
+            "arabic": "وَ",
+            "english": "joins two things"
+          }
+        ],
+        "ask": {
+          "question": "Which of these is a حرف in the sense of this lesson?",
+          "options": [
+            {
+              "text": "قَلَم",
+              "feedback": "It takes الـ and tanwīn, so it is a noun."
+            },
+            {
+              "text": "the بِـ in بِالْقَلَمِ",
+              "feedback": "Right. It adds a meaning: \"with the pen\"."
+            },
+            {
+              "text": "the ق in قَلَم",
+              "feedback": "It is only one of the letters of \"pen\". It has no meaning of its own."
+            }
+          ],
+          "answer": "the بِـ in بِالْقَلَمِ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "هَلْ قَامَ الرَّجُلُ",
+        "english": "Did the man stand?",
+        "parts": [
+          {
+            "question": "Try the noun signs on هَلْ.",
+            "answer": "No الـ, no tanwīn, no khafḍ. Not a noun."
+          },
+          {
+            "question": "Try the verb signs on it.",
+            "answer": "No قد, no سـ, no silent tāʾ. Not a verb. So it is a حرف."
+          },
+          {
+            "question": "Try قَدْ with قَامَ.",
+            "answer": "قَدْ قَامَ works. So قَامَ is a فعل."
+          },
+          {
+            "question": "And الرَّجُلُ?",
+            "answer": "It has الـ. So it is an اسم."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A particle accepts no sign of the noun and no sign of the verb.",
+      "Its meaning only becomes clear with another word."
+    ]
+  }
+}

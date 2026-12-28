@@ -1,0 +1,136 @@
+{
+  "tawkid-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Someone tells you, \"The king came.\" You wonder: did he come himself, or was it only his messenger?"
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ الْمَلِكُ [[نَفْسُهُ]]",
+            "english": "The king himself came."
+          }
+        ],
+        "ask": {
+          "question": "What does نَفْسُهُ do?",
+          "options": [
+            {
+              "text": "It removes your doubt",
+              "feedback": "Yes. It adds no new person. It only confirms the first word. This is emphasis, تَوْكِيد."
+            },
+            {
+              "text": "It adds a second person",
+              "feedback": "نفسه is \"himself\", the same king."
+            },
+            {
+              "text": "It describes the king",
+              "feedback": "A description tells you what he is like. This only says that it was really him."
+            }
+          ],
+          "answer": "It removes your doubt"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two kinds of doubt",
+        "say": [
+          "You may doubt who: use نَفْس or عَيْن. You may doubt how many: did all of them come, or only most? Use كُلّ or أَجْمَع."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ [[نَفْسُهُ]]",
+            "english": "Zayd himself stood."
+          },
+          {
+            "arabic": "جَاءَ الْقَوْمُ [[كُلُّهُمْ]]",
+            "english": "The people came, all of them."
+          }
+        ],
+        "ask": {
+          "question": "You want to make clear that you read the whole book. Which is it?",
+          "options": [
+            {
+              "text": "قَرَأْتُ الْكِتَابَ نَفْسَهُ",
+              "feedback": "That says \"I read the book itself\", not another one."
+            },
+            {
+              "text": "قَرَأْتُ الْكِتَابَ كُلُّهُ",
+              "feedback": "The word is right, but it must copy الْكِتَابَ, which is manṣūb."
+            },
+            {
+              "text": "قَرَأْتُ الْكِتَابَ كُلَّهُ",
+              "feedback": "Right: \"I read the book, all of it.\""
+            }
+          ],
+          "answer": "قَرَأْتُ الْكِتَابَ كُلَّهُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "It copies, and it carries a pronoun",
+        "say": [
+          "The emphasis follows its word in iʿrāb. نَفْس، عَيْن and كُلّ also carry a pronoun that goes back to that word. أَجْمَعُ does not need one."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ الْقَوْمَ [[كُلَّهُمْ]]",
+            "english": "naṣb"
+          },
+          {
+            "arabic": "مَرَرْتُ بِالْقَوْمِ [[أَجْمَعِينَ]]",
+            "english": "khafḍ, with yāʾ"
+          }
+        ],
+        "ask": {
+          "question": "Complete it: سَلَّمْتُ عَلَى الْأَمِيرِ …, \"I greeted the prince himself\".",
+          "options": [
+            {
+              "text": "نَفْسِهَا",
+              "feedback": "The iʿrāb is right, but the pronoun must refer to a man."
+            },
+            {
+              "text": "نَفْسِهِ",
+              "feedback": "Right. Khafḍ, like الْأَمِيرِ."
+            },
+            {
+              "text": "نَفْسُهُ",
+              "feedback": "It must copy الْأَمِيرِ. What iʿrāb does that have?"
+            }
+          ],
+          "answer": "نَفْسِهِ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "حَضَرَ الطُّلَّابُ كُلُّهُمْ وَرَأَيْتُ الْمُعَلِّمَ عَيْنَهُ",
+        "english": "All the students attended, and I saw the teacher himself.",
+        "parts": [
+          {
+            "question": "Which doubt does كُلُّهُمْ remove?",
+            "answer": "That some of them may have been missing."
+          },
+          {
+            "question": "Why does it have rafʿ?",
+            "answer": "It follows الطُّلَّابُ, the doer."
+          },
+          {
+            "question": "Which doubt does عَيْنَهُ remove?",
+            "answer": "That it may have been someone else."
+          },
+          {
+            "question": "Why does it have naṣb?",
+            "answer": "It follows الْمُعَلِّمَ, the object."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Tawkīd removes doubt and adds no new information.",
+      "نَفْس and عَيْن confirm who. كُلّ and أَجْمَع confirm that all are included.",
+      "It copies the iʿrāb of the word it stresses."
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "marfuat-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You know how rafʿ looks. Now the question changes: when does a noun deserve it?"
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ [[زَيْدٌ]]",
+            "english": "Zayd stood."
+          },
+          {
+            "arabic": "[[زَيْدٌ قَائِمٌ]]",
+            "english": "Zayd is standing."
+          }
+        ],
+        "ask": {
+          "question": "What do the marfūʿ nouns here have in common?",
+          "options": [
+            {
+              "text": "They are all names",
+              "feedback": "قَائِمٌ is not a name. It means \"standing\"."
+            },
+            {
+              "text": "The sentence is about them, or says something about them",
+              "feedback": "Yes. They are the pillars of the sentence. Take one away and it falls down."
+            },
+            {
+              "text": "They all come first",
+              "feedback": "In قَامَ زَيْدٌ the verb comes first."
+            }
+          ],
+          "answer": "The sentence is about them, or says something about them"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two kinds of sentence",
+        "say": [
+          "Almost the whole list grows out of two sentences. One begins with a verb: verb and doer. The other begins with a noun: someone, and news about them.",
+          "From the first come the فَاعِل, \"doer\", and its deputy, used when the doer is not named. From the second come the مُبْتَدَأ, \"the one begun with\", and its خَبَر, \"news\"."
+        ],
+        "show": [
+          {
+            "arabic": "كَتَبَ [[زَيْدٌ]]",
+            "english": "verb + doer"
+          },
+          {
+            "arabic": "كُتِبَ [[الدَّرْسُ]]",
+            "english": "verb + deputy of the doer"
+          },
+          {
+            "arabic": "[[الدَّرْسُ سَهْلٌ]]",
+            "english": "mubtadaʾ + khabar"
+          }
+        ],
+        "ask": {
+          "question": "In الْبَابُ مَفْتُوحٌ, \"The door is open\", what is مَفْتُوحٌ?",
+          "options": [
+            {
+              "text": "خبر",
+              "feedback": "Right. It is the news about the door."
+            },
+            {
+              "text": "فاعل",
+              "feedback": "A doer needs a verb before it, and this sentence has no verb."
+            },
+            {
+              "text": "مبتدأ",
+              "feedback": "The mubtadaʾ is what the sentence begins with: الْبَابُ."
+            }
+          ],
+          "answer": "خبر"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two that survive a change",
+        "say": [
+          "Words such as كَانَ and إِنَّ enter upon the second kind of sentence and change one half of it. The half that stays marfūʿ is in our list: the noun of كان, and the khabar of إنّ."
+        ],
+        "show": [
+          {
+            "arabic": "كَانَ [[زَيْدٌ]] قَائِمًا",
+            "english": "Zayd was standing."
+          },
+          {
+            "arabic": "إِنَّ زَيْدًا [[قَائِمٌ]]",
+            "english": "Indeed, Zayd is standing."
+          }
+        ],
+        "ask": {
+          "question": "Which word is marfūʿ in إِنَّ الدَّرْسَ سَهْلٌ?",
+          "options": [
+            {
+              "text": "الدَّرْسَ",
+              "feedback": "It has a fatḥah. It is the noun of إنّ, which becomes manṣūb."
+            },
+            {
+              "text": "Both",
+              "feedback": "Look at the two endings: ـَ and ـٌ."
+            },
+            {
+              "text": "سَهْلٌ",
+              "feedback": "Right. It is the khabar of إنّ."
+            }
+          ],
+          "answer": "سَهْلٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The followers",
+        "say": [
+          "The seventh place is a group of four. They have no iʿrāb of their own. They copy the word before them, like a shadow: a description, a joined word, an emphasis and a substitute."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ زَيْدٌ [[الْكَرِيمُ]]",
+            "english": "Zayd the generous came."
+          },
+          {
+            "arabic": "جَاءَ زَيْدٌ [[وَخَالِدٌ]]",
+            "english": "Zayd and Khālid came."
+          }
+        ],
+        "ask": {
+          "question": "In رَأَيْتُ زَيْدًا الْكَرِيمَ, is الْكَرِيمَ marfūʿ?",
+          "options": [
+            {
+              "text": "It has no iʿrāb",
+              "feedback": "It does. It takes it from the word before."
+            },
+            {
+              "text": "No, it follows a manṣūb word, so it is manṣūb",
+              "feedback": "Right. A follower belongs to this list only when the word before it is marfūʿ."
+            },
+            {
+              "text": "Yes, a description is always marfūʿ",
+              "feedback": "It copies. Here it copies زَيْدًا."
+            }
+          ],
+          "answer": "No, it follows a manṣūb word, so it is manṣūb"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَانَ الْجَوُّ بَارِدًا وَخَرَجَ زَيْدٌ وَخَالِدٌ",
+        "english": "The weather was cold, and Zayd and Khālid went out.",
+        "parts": [
+          {
+            "question": "Why is الْجَوُّ marfūʿ?",
+            "answer": "It is the noun of كان."
+          },
+          {
+            "question": "Is بَارِدًا in our list?",
+            "answer": "No. It is the khabar of كان, and it is manṣūb."
+          },
+          {
+            "question": "Why is زَيْدٌ marfūʿ?",
+            "answer": "It is the doer of خَرَجَ."
+          },
+          {
+            "question": "Why is خَالِدٌ marfūʿ?",
+            "answer": "It is a follower. The wāw joined it to زَيْدٌ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Seven places give a noun rafʿ. Every marfūʿ noun fits one of them.",
+      "Verb and doer; doer's deputy; mubtadaʾ and khabar; noun of كان; khabar of إنّ; and the followers."
+    ]
+  }
+}

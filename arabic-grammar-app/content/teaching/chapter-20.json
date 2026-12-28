@@ -1,0 +1,319 @@
+{
+  "istithna-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Three sentences with إِلَّا, \"except\", and three different endings."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ الْقَوْمُ إِلَّا [[زَيْدًا]]",
+            "english": "The people stood except Zayd."
+          },
+          {
+            "arabic": "مَا قَامَ إِلَّا [[زَيْدٌ]]",
+            "english": "Only Zayd stood."
+          },
+          {
+            "arabic": "مَا مَرَرْتُ إِلَّا [[بِزَيْدٍ]]",
+            "english": "I passed by nobody but Zayd."
+          }
+        ],
+        "ask": {
+          "question": "So does إِلَّا always give naṣb?",
+          "options": [
+            {
+              "text": "No, it depends on the sentence",
+              "feedback": "Right. You will need just two questions to get it right every time."
+            },
+            {
+              "text": "Yes",
+              "feedback": "Look at the second sentence: زَيْدٌ is marfūʿ."
+            },
+            {
+              "text": "It always gives rafʿ",
+              "feedback": "Look at the first: زَيْدًا."
+            }
+          ],
+          "answer": "No, it depends on the sentence"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Question one: is the group mentioned?",
+        "say": [
+          "In \"the people stood except Zayd\", the group is there: الْقَوْمُ. Such a sentence is called complete, تَامّ. In مَا قَامَ إِلَّا زَيْدٌ nobody is mentioned before إلا. It is called نَاقِص, \"lacking\"."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ [[الْقَوْمُ]] إِلَّا زَيْدًا",
+            "english": "complete"
+          },
+          {
+            "arabic": "مَا قَامَ إِلَّا زَيْدٌ",
+            "english": "lacking"
+          }
+        ],
+        "ask": {
+          "question": "Is حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا complete?",
+          "options": [
+            {
+              "text": "Yes, الطُّلَّابُ is the group",
+              "feedback": "Right. Khālid is taken out of them."
+            },
+            {
+              "text": "No",
+              "feedback": "Who attended? الطُّلَّابُ. That is the group."
+            }
+          ],
+          "answer": "Yes, الطُّلَّابُ is the group"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Question two: affirmative or negative?",
+        "say": [
+          "Complete and affirmative: it must be naṣb.",
+          "Complete and negative: you have a choice. Naṣb as an exception, or follow the group, as a badal."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ الْقَوْمُ إِلَّا [[زَيْدًا]]",
+            "english": "affirmative: only naṣb"
+          },
+          {
+            "arabic": "مَا قَامَ الْقَوْمُ إِلَّا [[زَيْدًا]] ، إِلَّا [[زَيْدٌ]]",
+            "english": "negative: both"
+          }
+        ],
+        "ask": {
+          "question": "Which is wrong?",
+          "options": [
+            {
+              "text": "مَا خَرَجَ النَّاسُ إِلَّا زَيْدًا",
+              "feedback": "This is allowed too: naṣb as an exception."
+            },
+            {
+              "text": "خَرَجَ النَّاسُ إِلَّا زَيْدٌ",
+              "feedback": "Right, this one is wrong. It is complete and affirmative, so it must be زَيْدًا."
+            },
+            {
+              "text": "مَا خَرَجَ النَّاسُ إِلَّا زَيْدٌ",
+              "feedback": "This is allowed. It is negative, so زَيْدٌ may follow النَّاسُ."
+            }
+          ],
+          "answer": "خَرَجَ النَّاسُ إِلَّا زَيْدٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "If the group is missing",
+        "say": [
+          "Then cover مَا and إِلَّا with your hand, and read what is left. The word takes the ending it would have in that sentence."
+        ],
+        "show": [
+          {
+            "arabic": "مَا قَامَ إِلَّا [[زَيْدٌ]]",
+            "english": "like قَامَ زَيْدٌ"
+          },
+          {
+            "arabic": "مَا ضَرَبْتُ إِلَّا [[زَيْدًا]]",
+            "english": "like ضَرَبْتُ زَيْدًا"
+          }
+        ],
+        "ask": {
+          "question": "Complete it: مَا رَأَيْتُ إِلَّا …",
+          "options": [
+            {
+              "text": "أَخَاكَ",
+              "feedback": "Right. Cover ما and إلا: رَأَيْتُ أَخَاكَ."
+            },
+            {
+              "text": "أَخُوكَ",
+              "feedback": "Cover ما and إلا. Would you say رَأَيْتُ أَخُوكَ?"
+            },
+            {
+              "text": "أَخِيكَ",
+              "feedback": "Nothing here gives khafḍ."
+            }
+          ],
+          "answer": "أَخَاكَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "مَا نَجَحَ الطُّلَّابُ إِلَّا خَالِدًا وَمَا حَضَرَ إِلَّا الْمُعَلِّمُ",
+        "english": "The students did not pass except Khālid, and only the teacher attended.",
+        "parts": [
+          {
+            "question": "First part: is the group mentioned?",
+            "answer": "Yes, الطُّلَّابُ. It is complete."
+          },
+          {
+            "question": "Affirmative or negative?",
+            "answer": "Negative, because of مَا."
+          },
+          {
+            "question": "So could it also be خَالِدٌ?",
+            "answer": "Yes, as a badal of الطُّلَّابُ."
+          },
+          {
+            "question": "Second part: is the group mentioned?",
+            "answer": "No. So cover مَا and إِلَّا."
+          },
+          {
+            "question": "What is left?",
+            "answer": "حَضَرَ الْمُعَلِّمُ. He is the doer, so rafʿ is the only choice."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Ask first: is the group mentioned? Then: affirmative or negative?",
+      "Complete and affirmative: naṣb. Complete and negative: naṣb or follow the group.",
+      "No group: ignore مَا and إِلَّا, and see what the sentence needs."
+    ]
+  },
+  "istithna-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "\"Except\" can also be said with غَيْر."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ الْقَوْمُ إِلَّا [[زَيْدًا]]",
+            "english": "The people stood except Zayd."
+          },
+          {
+            "arabic": "قَامَ الْقَوْمُ غَيْرَ [[زَيْدٍ]]",
+            "english": "The people stood, other than Zayd."
+          }
+        ],
+        "ask": {
+          "question": "Why might زَيْدٍ have khafḍ after غَيْرَ?",
+          "options": [
+            {
+              "text": "غَيْر is a particle like مِنْ",
+              "feedback": "The effect looks the same. But غير changes its own ending, and a particle never does."
+            },
+            {
+              "text": "It is a mistake",
+              "feedback": "It is correct. After غير it is always khafḍ."
+            },
+            {
+              "text": "غَيْر is a noun, and زَيْدٍ is joined to it",
+              "feedback": "Yes. إلا is a particle, but غير is a noun. The word after it is in an iḍāfah."
+            }
+          ],
+          "answer": "غَيْر is a noun, and زَيْدٍ is joined to it"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "غَيْر and سِوَى",
+        "say": [
+          "After these the word is always majrūr. There is nothing to decide.",
+          "So where did the choices from the last lesson go? غَيْر itself takes them: it has the ending that the word after إلا would have had."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ الْقَوْمُ [[غَيْرَ]] زَيْدٍ",
+            "english": "like إِلَّا زَيْدًا"
+          },
+          {
+            "arabic": "مَا قَامَ [[غَيْرُ]] زَيْدٍ",
+            "english": "like إِلَّا زَيْدٌ"
+          }
+        ],
+        "ask": {
+          "question": "Complete it: حَضَرَ الطُّلَّابُ سِوَى …",
+          "options": [
+            {
+              "text": "خَالِدٌ",
+              "feedback": "After سوى nothing but khafḍ is possible."
+            },
+            {
+              "text": "خَالِدٍ",
+              "feedback": "Right. Always khafḍ after سوى."
+            },
+            {
+              "text": "خَالِدًا",
+              "feedback": "That is after إِلَّا. سوى is a noun."
+            }
+          ],
+          "answer": "خَالِدٍ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Three with two faces",
+        "say": [
+          "خَلَا، عَدَا and حَاشَا can be used as verbs or as particles of khafḍ. As verbs, the word after them is an object, so naṣb. As particles, it is khafḍ. Both are correct."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ الْقَوْمُ عَدَا [[زَيْدًا]]",
+            "english": "as a verb"
+          },
+          {
+            "arabic": "قَامَ الْقَوْمُ عَدَا [[زَيْدٍ]]",
+            "english": "as a particle"
+          }
+        ],
+        "ask": {
+          "question": "Which is not possible?",
+          "options": [
+            {
+              "text": "جَاءَ النَّاسُ خَلَا زَيْدٌ",
+              "feedback": "Right. Naṣb and khafḍ are both allowed, but never rafʿ."
+            },
+            {
+              "text": "جَاءَ النَّاسُ خَلَا زَيْدًا",
+              "feedback": "This is correct, with خلا as a verb."
+            },
+            {
+              "text": "جَاءَ النَّاسُ خَلَا زَيْدٍ",
+              "feedback": "This is correct, with خلا as a particle."
+            }
+          ],
+          "answer": "جَاءَ النَّاسُ خَلَا زَيْدٌ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "نَجَحَ الطُّلَّابُ غَيْرَ خَالِدٍ وَحَضَرُوا عَدَا أَخَاكَ",
+        "english": "The students passed other than Khālid, and they attended except your brother.",
+        "parts": [
+          {
+            "question": "Why is خَالِدٍ majrūr?",
+            "answer": "It is joined to غَيْر in iḍāfah."
+          },
+          {
+            "question": "Why is غَيْرَ itself manṣūb?",
+            "answer": "The sentence is complete and affirmative, so it takes what follows إلا: naṣb."
+          },
+          {
+            "question": "What does the alif in أَخَاكَ show?",
+            "answer": "Naṣb. So عَدَا is used as a verb here."
+          },
+          {
+            "question": "What else could you say?",
+            "answer": "عَدَا أَخِيكَ, with khafḍ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "After غَيْر and سِوَى: always khafḍ.",
+      "After خَلَا، عَدَا، حَاشَا: naṣb or khafḍ.",
+      "غَيْر itself takes the ending that the word after إلا would have."
+    ]
+  }
+}

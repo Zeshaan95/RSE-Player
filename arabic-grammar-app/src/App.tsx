@@ -10,6 +10,7 @@ import { ExampleBankPage } from '@/pages/ExampleBankPage'
 import { ExplainHubPage } from '@/pages/ExplainHubPage'
 import { IrabHubPage } from '@/pages/IrabHubPage'
 import { IrabPracticePage } from '@/pages/IrabPracticePage'
+import { LessonLearnPage } from '@/pages/LessonLearnPage'
 import { LessonPage } from '@/pages/LessonPage'
 import { LessonPracticePage } from '@/pages/LessonPracticePage'
 import { ProgressPage } from '@/pages/ProgressPage'
@@ -33,6 +34,7 @@ export function AppRoutes() {
         <Route path="/review" element={<TodaysReviewPage />} />
         <Route path="/curriculum" element={<CurriculumPage />} />
         <Route path="/lesson/:lessonId" element={<LessonPage />} />
+        <Route path="/lesson/:lessonId/learn" element={<LessonLearnPage />} />
         <Route path="/lesson/:lessonId/memorise" element={<LessonPracticePage mode="memorise" />} />
         <Route path="/lesson/:lessonId/recall" element={<LessonPracticePage mode="recall" />} />
         <Route path="/explain" element={<ExplainHubPage />} />

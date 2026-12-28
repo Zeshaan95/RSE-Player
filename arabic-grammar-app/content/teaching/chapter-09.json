@@ -1,0 +1,457 @@
+{
+  "awamil-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "زَيْدٌ قَائِمٌ does not say when. Now put كَانَ in front of it."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ قَائِمٌ",
+            "english": "Zayd is standing."
+          },
+          {
+            "arabic": "كَانَ زَيْدٌ [[قَائِمًا]]",
+            "english": "Zayd was standing."
+          }
+        ],
+        "ask": {
+          "question": "Which half of the sentence did كَانَ change?",
+          "options": [
+            {
+              "text": "The first half",
+              "feedback": "زَيْدٌ still has its ḍammah."
+            },
+            {
+              "text": "Both halves",
+              "feedback": "Compare them one at a time. زَيْدٌ is the same in both."
+            },
+            {
+              "text": "The second half, the khabar",
+              "feedback": "Yes: قَائِمٌ became قَائِمًا. And كان brought the past with it."
+            }
+          ],
+          "answer": "The second half, the khabar"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "New names",
+        "say": [
+          "The mubtadaʾ stays marfūʿ and is now called اِسْمُ كَانَ, \"the noun of كان\". The khabar becomes manṣūb and is called خَبَرُ كَانَ."
+        ],
+        "show": [
+          {
+            "arabic": "كَانَ [[الْجَوُّ]] بَارِدًا",
+            "english": "noun of كان: rafʿ"
+          },
+          {
+            "arabic": "كَانَ الْجَوُّ [[بَارِدًا]]",
+            "english": "khabar of كان: naṣb"
+          }
+        ],
+        "ask": {
+          "question": "Put كَانَ before الْمُسْلِمُونَ صَابِرُونَ, \"The Muslims are patient\".",
+          "options": [
+            {
+              "text": "كَانَ الْمُسْلِمُونَ صَابِرُونَ",
+              "feedback": "The khabar must become manṣūb."
+            },
+            {
+              "text": "كَانَ الْمُسْلِمُونَ صَابِرِينَ",
+              "feedback": "Right. The first keeps its wāw, and the khabar takes yāʾ for naṣb."
+            },
+            {
+              "text": "كَانَ الْمُسْلِمِينَ صَابِرُونَ",
+              "feedback": "It is the other way round. كان leaves the first half alone."
+            }
+          ],
+          "answer": "كَانَ الْمُسْلِمُونَ صَابِرِينَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Her sisters",
+        "say": [
+          "Twelve more do the same. Learn them in groups. Times of day: أَصْبَحَ (morning), أَضْحَى (forenoon), ظَلَّ (day), أَمْسَى (evening), بَاتَ (night). Change: صَارَ, \"became\". Denial: لَيْسَ, \"is not\".",
+          "The rest begin with مَا. Four mean \"still\": مَا زَالَ and its companions. The last, مَا دَامَ, means \"as long as\"."
+        ],
+        "show": [
+          {
+            "arabic": "لَيْسَ الدَّرْسُ [[صَعْبًا]]",
+            "english": "The lesson is not difficult."
+          },
+          {
+            "arabic": "مَا زَالَ الْمَطَرُ [[نَازِلًا]]",
+            "english": "The rain is still falling."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"The water became ice\"?",
+          "options": [
+            {
+              "text": "صَارَ الْمَاءُ ثَلْجًا",
+              "feedback": "Right. The noun is marfūʿ and the khabar manṣūb."
+            },
+            {
+              "text": "صَارَ الْمَاءَ ثَلْجٌ",
+              "feedback": "The endings are swapped. كان and her sisters give the noun rafʿ."
+            },
+            {
+              "text": "لَيْسَ الْمَاءُ ثَلْجًا",
+              "feedback": "The endings are right, but this means \"The water is not ice\"."
+            }
+          ],
+          "answer": "صَارَ الْمَاءُ ثَلْجًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "In other forms too",
+        "say": [
+          "They act in all their forms: past, present and command. So do not look only for the shape كَانَ."
+        ],
+        "show": [
+          {
+            "arabic": "يَكُونُ الْجَوُّ [[بَارِدًا]]",
+            "english": "The weather will be cold."
+          },
+          {
+            "arabic": "كُنْ [[صَادِقًا]]",
+            "english": "Be truthful!"
+          }
+        ],
+        "ask": {
+          "question": "In كُنْ صَابِرًا, \"Be patient\", where is the noun of كان?",
+          "options": [
+            {
+              "text": "صَابِرًا",
+              "feedback": "It is manṣūb, so it is the khabar."
+            },
+            {
+              "text": "There is none",
+              "feedback": "There must be one. Who is being told to be patient?"
+            },
+            {
+              "text": "A hidden أَنْتَ",
+              "feedback": "Right. A command has a hidden \"you\", as you saw with the doer."
+            }
+          ],
+          "answer": "A hidden أَنْتَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَانَ أَبُوكَ عَالِمًا وَلَيْسَ الطَّرِيقُ بَعِيدًا",
+        "english": "Your father was a scholar, and the road is not far.",
+        "parts": [
+          {
+            "question": "What was the first sentence before كان?",
+            "answer": "أَبُوكَ عَالِمٌ."
+          },
+          {
+            "question": "What is أَبُوكَ now, and its sign?",
+            "answer": "The noun of كان, marfūʿ with wāw."
+          },
+          {
+            "question": "What is عَالِمًا?",
+            "answer": "The khabar of كان, manṣūb with fatḥah."
+          },
+          {
+            "question": "What does لَيْسَ add in meaning?",
+            "answer": "It denies."
+          },
+          {
+            "question": "And in iʿrāb?",
+            "answer": "The same as كان: الطَّرِيقُ marfūʿ, بَعِيدًا manṣūb."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "كان and her sisters keep the noun marfūʿ and make the khabar manṣūb.",
+      "They add time, change, denial or continuing.",
+      "They act in every form: كَانَ، يَكُونُ، كُنْ."
+    ]
+  },
+  "awamil-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "كان changed the second half. Now watch إِنَّ."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ قَائِمٌ",
+            "english": "Zayd is standing."
+          },
+          {
+            "arabic": "إِنَّ [[زَيْدًا]] قَائِمٌ",
+            "english": "Indeed, Zayd is standing."
+          }
+        ],
+        "ask": {
+          "question": "How does إِنَّ compare with كَانَ?",
+          "options": [
+            {
+              "text": "It changes both",
+              "feedback": "قَائِمٌ has not changed."
+            },
+            {
+              "text": "It does the opposite",
+              "feedback": "Yes. The noun becomes manṣūb and the khabar stays marfūʿ."
+            },
+            {
+              "text": "It does the same",
+              "feedback": "كان left the first half alone. Look at زَيْدًا."
+            }
+          ],
+          "answer": "It does the opposite"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Six particles",
+        "say": [
+          "إِنَّ and أَنَّ stress what you say. لَكِنَّ means \"but\". كَأَنَّ means \"as if\". لَيْتَ is \"if only\". لَعَلَّ is \"perhaps\", or \"I hope\"."
+        ],
+        "show": [
+          {
+            "arabic": "كَأَنَّ [[زَيْدًا]] أَسَدٌ",
+            "english": "It is as if Zayd were a lion."
+          },
+          {
+            "arabic": "زَيْدٌ غَنِيٌّ لَكِنَّ [[أَخَاهُ]] فَقِيرٌ",
+            "english": "Zayd is rich, but his brother is poor."
+          }
+        ],
+        "ask": {
+          "question": "Put إِنَّ before أَخُوكَ كَرِيمٌ.",
+          "options": [
+            {
+              "text": "إِنَّ أَخَاكَ كَرِيمٌ",
+              "feedback": "Right. The five nouns take alif for naṣb."
+            },
+            {
+              "text": "إِنَّ أَخُوكَ كَرِيمٌ",
+              "feedback": "The noun of إنّ must be manṣūb. How does أخوك show naṣb?"
+            },
+            {
+              "text": "إِنَّ أَخَاكَ كَرِيمًا",
+              "feedback": "The first word is right. But the khabar of إنّ stays marfūʿ."
+            }
+          ],
+          "answer": "إِنَّ أَخَاكَ كَرِيمٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Wishing and hoping",
+        "say": [
+          "لَيْتَ is for what is impossible or very unlikely. لَعَلَّ is for what could well happen."
+        ],
+        "show": [
+          {
+            "arabic": "لَيْتَ [[الشَّبَابَ]] يَعُودُ",
+            "english": "If only youth would return."
+          },
+          {
+            "arabic": "لَعَلَّ [[اللَّهَ]] يَرْحَمُنَا",
+            "english": "I hope that Allah has mercy on us."
+          }
+        ],
+        "ask": {
+          "question": "Your friend is on the way and should arrive soon. Which do you use?",
+          "options": [
+            {
+              "text": "لَيْتَهُ قَرِيبٌ",
+              "feedback": "That sounds as if you have little hope: \"If only he were near.\""
+            },
+            {
+              "text": "كَأَنَّهُ قَرِيبٌ",
+              "feedback": "That compares: \"It is as if he were near.\""
+            },
+            {
+              "text": "لَعَلَّهُ قَرِيبٌ",
+              "feedback": "Right. You expect it: \"Perhaps he is near.\""
+            }
+          ],
+          "answer": "لَعَلَّهُ قَرِيبٌ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "إِنَّ الْمُسْلِمِينَ إِخْوَةٌ وَلَعَلَّ الْفَرَجَ قَرِيبٌ",
+        "english": "Indeed the Muslims are brothers, and perhaps relief is near.",
+        "parts": [
+          {
+            "question": "What does إِنَّ add to the meaning?",
+            "answer": "Stress: \"indeed\"."
+          },
+          {
+            "question": "What is الْمُسْلِمِينَ, and its sign?",
+            "answer": "The noun of إنّ, manṣūb with yāʾ."
+          },
+          {
+            "question": "And إِخْوَةٌ?",
+            "answer": "The khabar of إنّ, marfūʿ with ḍammah."
+          },
+          {
+            "question": "Is relief hoped for, or wished for without hope?",
+            "answer": "Hoped for: لَعَلَّ."
+          },
+          {
+            "question": "What if you replaced إِنَّ with كَانَ?",
+            "answer": "كَانَ الْمُسْلِمُونَ إِخْوَةً: the endings swap."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "إنّ and her sisters make the noun manṣūb and keep the khabar marfūʿ, the opposite of كان.",
+      "لَيْتَ wishes, لَعَلَّ hopes, كَأَنَّ compares, لَكِنَّ corrects, إِنَّ and أَنَّ stress."
+    ]
+  },
+  "awamil-l3": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "كان changes one half and إنّ the other. What if you say what you think about the sentence?"
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ قَائِمٌ",
+            "english": "Zayd is standing."
+          },
+          {
+            "arabic": "ظَنَنْتُ [[زَيْدًا قَائِمًا]]",
+            "english": "I thought Zayd was standing."
+          }
+        ],
+        "ask": {
+          "question": "What did ظَنَنْتُ change?",
+          "options": [
+            {
+              "text": "Only the second half",
+              "feedback": "Look at زَيْدًا as well."
+            },
+            {
+              "text": "Both halves",
+              "feedback": "Yes. Both became manṣūb."
+            },
+            {
+              "text": "Only the first half",
+              "feedback": "Look at قَائِمًا as well."
+            }
+          ],
+          "answer": "Both halves"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two objects",
+        "say": [
+          "Why both? ظَنَنْتُ already has its doer, the تُ. So the two halves become its objects: the first object and the second object.",
+          "To check, take the verb away. If a nominal sentence is left, you have understood it: زَيْدٌ قَائِمٌ."
+        ],
+        "show": [
+          {
+            "arabic": "وَجَدْتُ [[الْعِلْمَ نَافِعًا]]",
+            "english": "I found knowledge beneficial."
+          }
+        ],
+        "ask": {
+          "question": "What sentence is hiding inside عَلِمْتُ الصَّبْرَ جَمِيلًا?",
+          "options": [
+            {
+              "text": "الصَّبْرُ جَمِيلٌ",
+              "feedback": "Right: \"Patience is beautiful.\" Back to mubtadaʾ and khabar, both marfūʿ."
+            },
+            {
+              "text": "الصَّبْرَ جَمِيلًا",
+              "feedback": "The words are right. But without the verb nothing gives them naṣb."
+            },
+            {
+              "text": "عَلِمَ الصَّبْرُ",
+              "feedback": "Keep the two nouns and remove the verb."
+            }
+          ],
+          "answer": "الصَّبْرُ جَمِيلٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Mostly verbs of the mind",
+        "say": [
+          "The matn lists ten. Most say what you think or know: ظَنَنْتُ، حَسِبْتُ، خِلْتُ (I thought), زَعَمْتُ (I claimed), رَأَيْتُ، عَلِمْتُ، وَجَدْتُ (I considered, knew, found). اِتَّخَذْتُ and جَعَلْتُ mean that you made one thing into another. The last is سَمِعْتُ, \"I heard\".",
+          "رَأَيْتُ has two uses. With your eyes, it has one object. As an opinion, it has two."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ [[الْهِلَالَ]]",
+            "english": "I saw the crescent. (one object)"
+          },
+          {
+            "arabic": "رَأَيْتُ [[الصِّدْقَ نَجَاةً]]",
+            "english": "I consider truthfulness a rescue. (two)"
+          }
+        ],
+        "ask": {
+          "question": "Which رَأَيْتُ takes two objects?",
+          "options": [
+            {
+              "text": "رَأَيْتُ زَيْدًا",
+              "feedback": "Only one object: \"I saw Zayd.\""
+            },
+            {
+              "text": "رَأَيْتُ زَيْدًا وَخَالِدًا",
+              "feedback": "Two people, but joined by a wāw. \"Zayd Khālid\" is not a sentence."
+            },
+            {
+              "text": "رَأَيْتُ الْعِلْمَ نُورًا",
+              "feedback": "Right. \"I consider knowledge to be light.\" Remove the verb, and الْعِلْمُ نُورٌ is left."
+            }
+          ],
+          "answer": "رَأَيْتُ الْعِلْمَ نُورًا"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَانَ الدَّرْسُ سَهْلًا ، إِنَّ الدَّرْسَ سَهْلٌ ، ظَنَنْتُ الدَّرْسَ سَهْلًا",
+        "english": "The lesson was easy. Indeed, the lesson is easy. I thought the lesson was easy.",
+        "parts": [
+          {
+            "question": "What is the original sentence behind all three?",
+            "answer": "الدَّرْسُ سَهْلٌ."
+          },
+          {
+            "question": "Which half did كان change?",
+            "answer": "The khabar."
+          },
+          {
+            "question": "Which half did إنّ change?",
+            "answer": "The noun."
+          },
+          {
+            "question": "And ظَنَنْتُ?",
+            "answer": "Both. They are now its first and second objects."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "ظننتُ and her sisters make both halves manṣūb, as two objects.",
+      "To check: remove the verb, and a mubtadaʾ and khabar are left.",
+      "كان changes the khabar, إنّ the noun, ظننتُ both."
+    ]
+  }
+}

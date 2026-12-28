@@ -1,0 +1,136 @@
+{
+  "mafulliajlih-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You see Zayd stand up when ʿAmr walks in."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ [[إِجْلَالًا]] لِعَمْرٍو",
+            "english": "Zayd stood out of respect for ʿAmr."
+          }
+        ],
+        "ask": {
+          "question": "Which question does إِجْلَالًا answer?",
+          "options": [
+            {
+              "text": "Why did he stand?",
+              "feedback": "Yes. This noun gives the reason for the action."
+            },
+            {
+              "text": "How did he stand?",
+              "feedback": "That would be a ḥāl, such as \"quickly\"."
+            },
+            {
+              "text": "How often did he stand?",
+              "feedback": "It does not count."
+            }
+          ],
+          "answer": "Why did he stand?"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "What kind of word is it?",
+        "say": [
+          "It is a maṣdar, the name of an action, and it usually comes from the heart: respect, fear, hope, seeking. To test it, put \"because of\" before it."
+        ],
+        "show": [
+          {
+            "arabic": "سَكَتَ الْوَلَدُ [[خَوْفًا]]",
+            "english": "The boy fell silent out of fear."
+          },
+          {
+            "arabic": "صُمْتُ [[طَلَبًا]] لِلْأَجْرِ",
+            "english": "I fasted seeking reward."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: \"I came out of love for knowledge\": جِئْتُ …",
+          "options": [
+            {
+              "text": "مُحِبٌّ لِلْعِلْمِ",
+              "feedback": "That is a person, \"a lover of knowledge\", and it is marfūʿ."
+            },
+            {
+              "text": "حُبٌّ لِلْعِلْمِ",
+              "feedback": "The word is right, but it needs naṣb."
+            },
+            {
+              "text": "حُبًّا لِلْعِلْمِ",
+              "feedback": "Right. A manṣūb maṣdar that gives the reason."
+            }
+          ],
+          "answer": "حُبًّا لِلْعِلْمِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two maṣdars, two jobs",
+        "say": [
+          "You have met a maṣdar before, the one that repeats its verb. Ask: is it the same action as the verb, or the reason for it?"
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ [[قِيَامًا]]",
+            "english": "the same action: emphasis"
+          },
+          {
+            "arabic": "قَامَ زَيْدٌ [[إِكْرَامًا]] لَكَ",
+            "english": "another word: the reason"
+          }
+        ],
+        "ask": {
+          "question": "Which maṣdar gives the reason?",
+          "options": [
+            {
+              "text": "ضَرَبْتُهُ ضَرْبًا",
+              "feedback": "This repeats the verb to stress it."
+            },
+            {
+              "text": "هَرَبَ اللِّصُّ خَوْفًا",
+              "feedback": "Right: \"The thief fled out of fear.\" Fear is not fleeing. It caused it."
+            },
+            {
+              "text": "هَرَبَ اللِّصُّ هَرَبًا",
+              "feedback": "This repeats the verb to stress it."
+            }
+          ],
+          "answer": "هَرَبَ اللِّصُّ خَوْفًا"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "تَصَدَّقَ زَيْدٌ سِرًّا ابْتِغَاءَ وَجْهِ اللَّهِ",
+        "english": "Zayd gave charity secretly, seeking the face of Allah.",
+        "parts": [
+          {
+            "question": "Why did he give?",
+            "answer": "ابْتِغَاءَ وَجْهِ اللَّهِ: \"seeking\". That word is the mafʿūl li-ajlih."
+          },
+          {
+            "question": "Why does it have no tanwīn?",
+            "answer": "It is joined to وَجْهِ in iḍāfah."
+          },
+          {
+            "question": "Does سِرًّا answer \"why\"?",
+            "answer": "No. \"Secretly\" tells you how he gave."
+          },
+          {
+            "question": "What is the sign of naṣb in ابْتِغَاءَ?",
+            "answer": "The fatḥah."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The mafʿūl li-ajlih is a manṣūb maṣdar that answers \"why?\".",
+      "Test it with \"because of\".",
+      "It is not the same action as the verb. It is the reason for it."
+    ]
+  }
+}

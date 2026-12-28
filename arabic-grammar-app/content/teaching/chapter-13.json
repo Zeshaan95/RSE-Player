@@ -1,0 +1,162 @@
+{
+  "badal-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Try removing one word at a time."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[زَيْدٌ أَخُوكَ]]",
+            "english": "Zayd, your brother, came."
+          }
+        ],
+        "ask": {
+          "question": "If you remove زَيْدٌ, what happens?",
+          "options": [
+            {
+              "text": "The meaning stays: جَاءَ أَخُوكَ",
+              "feedback": "Yes. The second word can stand in for the first. It is called بَدَل, \"substitute\"."
+            },
+            {
+              "text": "The sentence collapses",
+              "feedback": "Read it: جَاءَ أَخُوكَ, \"Your brother came.\" It is complete."
+            },
+            {
+              "text": "It becomes about someone else",
+              "feedback": "Your brother is Zayd. It is the same man."
+            }
+          ],
+          "answer": "The meaning stays: جَاءَ أَخُوكَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The whole, or a part",
+        "say": [
+          "In the first kind the two are the same thing: Zayd is your brother. In the second, the substitute is a part of the first."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ زَيْدٌ [[أَخُوكَ]]",
+            "english": "the same person"
+          },
+          {
+            "arabic": "أَكَلْتُ الرَّغِيفَ [[ثُلُثَهُ]]",
+            "english": "I ate the loaf, a third of it."
+          }
+        ],
+        "ask": {
+          "question": "Which kind is قَرَأْتُ الْكِتَابَ نِصْفَهُ, \"I read the book, half of it\"?",
+          "options": [
+            {
+              "text": "The same thing",
+              "feedback": "Half a book is not the same as the book."
+            },
+            {
+              "text": "A slip of the tongue",
+              "feedback": "Nothing is being corrected."
+            },
+            {
+              "text": "Part of the whole",
+              "feedback": "Right. Half is a part of the book."
+            }
+          ],
+          "answer": "Part of the whole"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Something that belongs to it, or a slip",
+        "say": [
+          "In the third kind the substitute is neither the thing nor a part of it, but something connected with it: his knowledge, his character.",
+          "The fourth corrects a slip. You meant to say \"horse\", and \"Zayd\" came out."
+        ],
+        "show": [
+          {
+            "arabic": "نَفَعَنِي زَيْدٌ [[عِلْمُهُ]]",
+            "english": "Zayd benefited me, his knowledge did."
+          },
+          {
+            "arabic": "رَأَيْتُ زَيْدًا [[الْفَرَسَ]]",
+            "english": "I saw Zayd, I mean the horse."
+          }
+        ],
+        "ask": {
+          "question": "Which kind is أَعْجَبَتْنِي هِنْدٌ خُلُقُهَا, \"I admired Hind, her character\"?",
+          "options": [
+            {
+              "text": "The same thing",
+              "feedback": "Her character is not Hind herself."
+            },
+            {
+              "text": "Something that belongs to her",
+              "feedback": "Right. Her character is not a part of her body, but it is hers."
+            },
+            {
+              "text": "Part of the whole",
+              "feedback": "Her hand would be a part. Character is not a part you can point to."
+            }
+          ],
+          "answer": "Something that belongs to her"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "It follows in iʿrāb",
+        "say": [
+          "Like the other followers, the substitute takes the iʿrāb of the word before it. In the examples: أَخُوكَ is marfūʿ like زَيْدٌ, and ثُلُثَهُ is manṣūb like الرَّغِيفَ."
+        ],
+        "ask": {
+          "question": "Complete it: مَرَرْتُ بِزَيْدٍ …, \"I passed by Zayd, your brother\".",
+          "options": [
+            {
+              "text": "أَخِيكَ",
+              "feedback": "Right. Khafḍ with yāʾ."
+            },
+            {
+              "text": "أَخُوكَ",
+              "feedback": "That suits قَامَ زَيْدٌ. Here زَيْدٍ has khafḍ."
+            },
+            {
+              "text": "أَخَاكَ",
+              "feedback": "That suits رَأَيْتُ زَيْدًا."
+            }
+          ],
+          "answer": "أَخِيكَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "جَاءَ الْخَلِيفَةُ عُمَرُ وَحَفِظْتُ الْمَتْنَ نِصْفَهُ",
+        "english": "The caliph ʿUmar came, and I memorised the matn, half of it.",
+        "parts": [
+          {
+            "question": "Can عُمَرُ replace الْخَلِيفَةُ?",
+            "answer": "Yes: جَاءَ عُمَرُ. So it is a badal of the first kind."
+          },
+          {
+            "question": "What iʿrāb does it have, and why?",
+            "answer": "Rafʿ, like الْخَلِيفَةُ."
+          },
+          {
+            "question": "What is نِصْفَهُ compared with الْمَتْنَ?",
+            "answer": "A part of it: the second kind."
+          },
+          {
+            "question": "Its iʿrāb?",
+            "answer": "Naṣb, like الْمَتْنَ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The badal is what you really mean. The word before it prepares the way.",
+      "Four kinds: the same thing, a part, something belonging to it, a corrected slip.",
+      "It copies the iʿrāb of the word before it."
+    ]
+  }
+}

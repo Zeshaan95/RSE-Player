@@ -1,0 +1,174 @@
+{
+  "munada-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You are calling two people."
+        ],
+        "show": [
+          {
+            "arabic": "يَا [[زَيْدُ]]",
+            "english": "O Zayd!"
+          },
+          {
+            "arabic": "يَا [[عَبْدَ]] اللَّهِ",
+            "english": "O ʿAbdullāh!"
+          }
+        ],
+        "ask": {
+          "question": "What is different about the second name?",
+          "options": [
+            {
+              "text": "He is far away",
+              "feedback": "Distance does not change the ending."
+            },
+            {
+              "text": "It is made of two words joined together",
+              "feedback": "Yes. عَبْد is joined to اللَّه in iḍāfah. That is why it is called differently."
+            },
+            {
+              "text": "He is more important",
+              "feedback": "Rank does not change the ending."
+            }
+          ],
+          "answer": "It is made of two words joined together"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two kinds on ḍammah",
+        "say": [
+          "A single name, and a common noun when you mean a particular person in front of you. Both are fixed on ḍammah with no tanwīn.",
+          "\"Single\" here means \"not joined to another word\"."
+        ],
+        "show": [
+          {
+            "arabic": "يَا [[خَالِدُ]]",
+            "english": "a name"
+          },
+          {
+            "arabic": "يَا [[رَجُلُ]]",
+            "english": "you there, man!"
+          }
+        ],
+        "ask": {
+          "question": "How do you call Muḥammad?",
+          "options": [
+            {
+              "text": "يَا مُحَمَّدُ",
+              "feedback": "Right. Ḍammah without tanwīn."
+            },
+            {
+              "text": "يَا مُحَمَّدٌ",
+              "feedback": "No tanwīn when you call him."
+            },
+            {
+              "text": "يَا مُحَمَّدًا",
+              "feedback": "A single name is fixed on ḍammah."
+            }
+          ],
+          "answer": "يَا مُحَمَّدُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Three that are manṣūb",
+        "say": [
+          "A word in iḍāfah. A word that resembles it, because it needs something after it to be complete. And a common noun when you mean nobody in particular."
+        ],
+        "show": [
+          {
+            "arabic": "يَا [[رَسُولَ]] اللَّهِ",
+            "english": "iḍāfah"
+          },
+          {
+            "arabic": "يَا [[طَالِعًا]] جَبَلًا",
+            "english": "O you climbing a mountain"
+          },
+          {
+            "arabic": "يَا [[رَجُلًا]] خُذْ بِيَدِي",
+            "english": "Somebody, take my hand! (said by a blind man)"
+          }
+        ],
+        "ask": {
+          "question": "A teacher looks at one boy and calls him. Which is it?",
+          "options": [
+            {
+              "text": "يَا وَلَدًا",
+              "feedback": "That is for calling any boy, whoever may hear."
+            },
+            {
+              "text": "يَا وَلَدٌ",
+              "feedback": "No tanwīn with the ḍammah."
+            },
+            {
+              "text": "يَا وَلَدُ",
+              "feedback": "Right. He means that boy, so ḍammah."
+            }
+          ],
+          "answer": "يَا وَلَدُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The five nouns again",
+        "say": [
+          "Iḍāfah gives naṣb, and naṣb shows itself in the usual ways. You often hear يَا أَبَا بَكْرٍ. Now you can explain it."
+        ],
+        "ask": {
+          "question": "Why is there an alif in يَا أَبَا بَكْرٍ?",
+          "options": [
+            {
+              "text": "It makes the call louder",
+              "feedback": "The alif is a sign of iʿrāb here."
+            },
+            {
+              "text": "It is in iḍāfah, so manṣūb, and the five nouns show that with alif",
+              "feedback": "Right. Three lessons came together in one word."
+            },
+            {
+              "text": "It is a single name",
+              "feedback": "He is one person, but the name is two words joined together."
+            }
+          ],
+          "answer": "It is in iḍāfah, so manṣūb, and the five nouns show that with alif"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "يَا زَيْدُ وَيَا طَالِبَ الْعِلْمِ اِصْبِرَا",
+        "english": "O Zayd, and O student of knowledge, be patient!",
+        "parts": [
+          {
+            "question": "Is زَيْدُ joined to another word?",
+            "answer": "No, so it is \"single\"."
+          },
+          {
+            "question": "Its ending?",
+            "answer": "Fixed on ḍammah, with no tanwīn."
+          },
+          {
+            "question": "Is طَالِبَ joined to another word?",
+            "answer": "Yes, to الْعِلْمِ."
+          },
+          {
+            "question": "Its ending?",
+            "answer": "Manṣūb with fatḥah, because it is in iḍāfah."
+          },
+          {
+            "question": "Why does اِصْبِرَا end in alif?",
+            "answer": "Two people are being addressed."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Fixed on ḍammah: a single name, and a particular person you address.",
+      "Manṣūb: iḍāfah, what resembles it, and an unknown person.",
+      "يَا زَيْدُ, but يَا عَبْدَ اللَّهِ."
+    ]
+  }
+}

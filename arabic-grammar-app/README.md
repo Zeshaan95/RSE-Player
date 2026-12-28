@@ -31,6 +31,11 @@ Each file in `content/chapters` is one chapter and is loaded automatically. The 
 `src/types/content.ts`. When editing, keep existing ids: saved progress refers to them. In each lesson
 the `memorisationSections` joined together must equal `matnArabic`.
 
+`content/teaching` holds the guided teaching of each lesson: a puzzle, short steps that each end in a
+question, a worked example, and what the student should be able to say at the end. Every option of a
+question has its own feedback. `[[Double brackets]]` mark the words to notice. `LessonTeacher.tsx` adds the
+matn, line by line, after the last step.
+
 A lesson's `goingDeeper` notes hold teaching that goes beyond the matn. They are shown under their own
 heading, so they are never confused with the text or its explanation.
 

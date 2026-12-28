@@ -1,0 +1,526 @@
+{
+  "ch4-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Here are three verbs from one root."
+        ],
+        "show": [
+          {
+            "arabic": "ضَرَبَ",
+            "english": "he struck"
+          },
+          {
+            "arabic": "يَضْرِبُ",
+            "english": "he strikes"
+          },
+          {
+            "arabic": "اِضْرِبْ",
+            "english": "strike!"
+          }
+        ],
+        "ask": {
+          "question": "Put لَمْ before each of them. Which one accepts it and changes its ending?",
+          "options": [
+            {
+              "text": "اِضْرِبْ",
+              "feedback": "You cannot put لم before a command."
+            },
+            {
+              "text": "يَضْرِبُ",
+              "feedback": "Yes: لَمْ يَضْرِبْ. Only the present verb responds to words like لَمْ and لَنْ."
+            },
+            {
+              "text": "ضَرَبَ",
+              "feedback": "You cannot say لَمْ ضَرَبَ. The past verb does not respond."
+            }
+          ],
+          "answer": "يَضْرِبُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The past: a fixed fatḥah",
+        "say": [
+          "The past verb ends in fatḥah: كَتَبَ، جَلَسَ. The matn says أَبَدًا, \"always\".",
+          "But you know كَتَبْتُ and كَتَبُوا, which do not sound like fatḥah. Commentators explain that the pronoun has covered it, so there it is estimated. You met the same idea with مُوسَى."
+        ],
+        "show": [
+          {
+            "arabic": "كَتَبَ",
+            "english": "fatḥah you can hear"
+          },
+          {
+            "arabic": "كَتَبُوا",
+            "english": "fatḥah estimated, because of the wāw"
+          }
+        ],
+        "ask": {
+          "question": "Which of these is a past verb?",
+          "options": [
+            {
+              "text": "ذَهَبَتْ",
+              "feedback": "Right. The silent tāʾ goes only on the past."
+            },
+            {
+              "text": "تَذْهَبُ",
+              "feedback": "It begins with one of the four added letters and ends in ḍammah. It is present."
+            },
+            {
+              "text": "اِذْهَبْ",
+              "feedback": "It asks for something. It is a command."
+            }
+          ],
+          "answer": "ذَهَبَتْ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The present: four letters at the front",
+        "say": [
+          "The present verb begins with one of four added letters. They are gathered in the word أَنَيْتُ: hamzah for \"I\", nūn for \"we\", yāʾ for \"he\", tāʾ for \"you\" and \"she\".",
+          "The letter must be added. In نَصَرَ, \"he helped\", the nūn is part of the root, so the verb is past."
+        ],
+        "show": [
+          {
+            "arabic": "أَكْتُبُ ، نَكْتُبُ",
+            "english": "I write, we write"
+          },
+          {
+            "arabic": "يَكْتُبُ ، تَكْتُبُ",
+            "english": "he writes, you write (or she writes)"
+          }
+        ],
+        "ask": {
+          "question": "Which one is a present verb?",
+          "options": [
+            {
+              "text": "نَجَحَ",
+              "feedback": "The nūn is part of the root ن ج ح. It means \"he succeeded\", in the past."
+            },
+            {
+              "text": "أَكَلَ",
+              "feedback": "The hamzah is part of the root أ ك ل. It means \"he ate\"."
+            },
+            {
+              "text": "نَجْلِسُ",
+              "feedback": "Right. The root is ج ل س, so the nūn is added: \"we sit\"."
+            }
+          ],
+          "answer": "نَجْلِسُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Its natural state is rafʿ",
+        "say": [
+          "A present verb is marfūʿ until something enters upon it. That something is a nāṣib or a jāzim. The next two lessons are about them.",
+          "The command always ends the way the present does in jazm: لَمْ تَكْتُبْ and اُكْتُبْ. Ibn Ājurrūm says it is majzūm. Many other books say it is \"fixed\" (mabnī). Both are describing the same word."
+        ],
+        "show": [
+          {
+            "arabic": "يَكْتُبُ",
+            "english": "nothing before it: rafʿ"
+          },
+          {
+            "arabic": "لَنْ [[يَكْتُبَ]] ، لَمْ [[يَكْتُبْ]]",
+            "english": "a nāṣib, then a jāzim"
+          }
+        ],
+        "ask": {
+          "question": "In زَيْدٌ يَدْرُسُ, why is the verb marfūʿ?",
+          "options": [
+            {
+              "text": "Because it is always marfūʿ",
+              "feedback": "It changes after لَنْ and لَمْ. Notice \"until\" in the matn: حَتَّى يَدْخُلَ عَلَيْهِ."
+            },
+            {
+              "text": "No nāṣib or jāzim came before it",
+              "feedback": "Right. Rafʿ is where it stays until something moves it."
+            },
+            {
+              "text": "Because زيد is marfūʿ",
+              "feedback": "The verb does not copy the noun. Try إِنَّ زَيْدًا يَدْرُسُ: the noun changed, the verb did not."
+            }
+          ],
+          "answer": "No nāṣib or jāzim came before it"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "خَرَجَ زَيْدٌ وَلَمْ يَرْجِعْ",
+        "english": "Zayd went out and did not return.",
+        "parts": [
+          {
+            "question": "What kind of verb is خَرَجَ?",
+            "answer": "Past. It ends in fatḥah."
+          },
+          {
+            "question": "What kind is يَرْجِعْ, and how do you know?",
+            "answer": "Present. It begins with an added yāʾ, and لم comes before it."
+          },
+          {
+            "question": "Why is it not يَرْجِعُ?",
+            "answer": "A jāzim, لم, moved it from rafʿ to jazm."
+          },
+          {
+            "question": "How would you tell Zayd to return?",
+            "answer": "اِرْجِعْ. It has the same ending as يَرْجِعْ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Three kinds of verb: past, present, command.",
+      "Past ends in fatḥah. The command ends like jazm.",
+      "The present begins with a letter of أَنَيْتُ and is marfūʿ until a nāṣib or jāzim comes."
+    ]
+  },
+  "ch4-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You want to say \"I want to understand\". أُرِيدُ is \"I want\", and أَفْهَمُ is \"I understand\"."
+        ],
+        "show": [
+          {
+            "arabic": "أُرِيدُ أَنْ [[أَفْهَمَ]]",
+            "english": "I want to understand."
+          }
+        ],
+        "ask": {
+          "question": "What did أَنْ do to the verb?",
+          "options": [
+            {
+              "text": "It changed rafʿ to naṣb",
+              "feedback": "Yes: أَفْهَمُ became أَفْهَمَ. A word that does this is called a نَاصِب."
+            },
+            {
+              "text": "It made it past",
+              "feedback": "You have not understood yet, you want to. Look at the last vowel."
+            },
+            {
+              "text": "Nothing",
+              "feedback": "Compare the last vowels: أَفْهَمُ and أَفْهَمَ."
+            }
+          ],
+          "answer": "It changed rafʿ to naṣb"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Four that do it themselves",
+        "say": [
+          "أَنْ: \"to\" or \"that\". لَنْ: \"will not\". كَيْ: \"so that\". إِذَنْ: \"in that case\", when you reply to someone.",
+          "A friend says, \"I will visit you tomorrow.\" You answer: إِذَنْ أُكْرِمَكَ, \"In that case I will honour you.\" It works only if إذن comes first, the verb is about the future, and nothing comes between them."
+        ],
+        "show": [
+          {
+            "arabic": "لَنْ [[أَكْذِبَ]]",
+            "english": "I will not lie."
+          },
+          {
+            "arabic": "أَدْرُسُ كَيْ [[أَنْجَحَ]]",
+            "english": "I study so that I succeed."
+          }
+        ],
+        "ask": {
+          "question": "What does لَنْ add besides naṣb?",
+          "options": [
+            {
+              "text": "It denies the past",
+              "feedback": "That is لَمْ, which gives jazm."
+            },
+            {
+              "text": "It gives a reason",
+              "feedback": "That is كَيْ."
+            },
+            {
+              "text": "It denies the future",
+              "feedback": "Right: \"will not\"."
+            }
+          ],
+          "answer": "It denies the future"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two lāms that look the same",
+        "say": [
+          "Both are written لِـ. The first gives a reason: \"I came to learn.\" The second comes after a negated كَانَ and makes the denial stronger: \"Zayd was not one to lie.\" It is called لَامُ الْجُحُودِ, the lām of denial."
+        ],
+        "show": [
+          {
+            "arabic": "جِئْتُ [[لِأَتَعَلَّمَ]]",
+            "english": "I came to learn."
+          },
+          {
+            "arabic": "لَمْ يَكُنْ زَيْدٌ [[لِيَكْذِبَ]]",
+            "english": "Zayd was not one to lie."
+          }
+        ],
+        "ask": {
+          "question": "Which lām is in مَا كَانَ زَيْدٌ لِيَظْلِمَ?",
+          "options": [
+            {
+              "text": "A lām that gives khafḍ to the verb",
+              "feedback": "Verbs never have khafḍ."
+            },
+            {
+              "text": "The lām of denial",
+              "feedback": "Right. It comes after مَا كَانَ: \"Zayd was not one to do wrong.\""
+            },
+            {
+              "text": "The lām of reason",
+              "feedback": "Ask \"why?\". The sentence does not answer it. Look at what came first: مَا كَانَ."
+            }
+          ],
+          "answer": "The lām of denial"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The last ones",
+        "say": [
+          "حَتَّى means \"until\" or \"so that\". The fāʾ and the wāw count when they answer a request or a negative: \"Study, and so you will succeed.\" أَوْ counts when it means \"until\" or \"unless\".",
+          "The Baṣran grammarians say that in all of these six a hidden أَنْ does the work. The ending is the same either way."
+        ],
+        "show": [
+          {
+            "arabic": "اِنْتَظِرْ حَتَّى [[أَرْجِعَ]]",
+            "english": "Wait until I return."
+          },
+          {
+            "arabic": "اُدْرُسْ [[فَتَنْجَحَ]]",
+            "english": "Study, and you will succeed."
+          }
+        ],
+        "ask": {
+          "question": "In جَاءَ زَيْدٌ وَخَالِدٌ, is the wāw one of the nawāṣib?",
+          "options": [
+            {
+              "text": "No, it only joins two nouns",
+              "feedback": "Right. The nāṣib wāw comes before a present verb, as an answer to a request or a negative."
+            },
+            {
+              "text": "Yes, every wāw is",
+              "feedback": "Look at خَالِدٌ. It is marfūʿ, so nothing gave it naṣb."
+            },
+            {
+              "text": "Yes, because it comes after a verb",
+              "feedback": "What matters is what comes after the wāw. Here it is a noun."
+            }
+          ],
+          "answer": "No, it only joins two nouns"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "جِئْتُ لِأَتَعَلَّمَ وَلَنْ أَرْجِعَ حَتَّى أَفْهَمَ",
+        "english": "I came to learn, and I will not go back until I understand.",
+        "parts": [
+          {
+            "question": "How many present verbs are there?",
+            "answer": "Three: أَتَعَلَّمَ، أَرْجِعَ، أَفْهَمَ."
+          },
+          {
+            "question": "What is the nāṣib of the first?",
+            "answer": "The lām of reason: \"to learn\"."
+          },
+          {
+            "question": "And of the second?",
+            "answer": "لَنْ, which denies the future."
+          },
+          {
+            "question": "And of the third?",
+            "answer": "حَتَّى, \"until\"."
+          },
+          {
+            "question": "How would أَفْهَمَ end if حَتَّى were not there?",
+            "answer": "أَفْهَمُ, back in its natural state, rafʿ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A nāṣib moves the present verb from rafʿ to naṣb.",
+      "أَنْ، لَنْ، إِذَنْ، كَيْ act by themselves.",
+      "The rest are two lāms, حَتَّى, the answering fāʾ and wāw, and أَوْ."
+    ]
+  },
+  "ch4-l3": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Someone asks about Khālid, who is on his way. You could answer with either of these."
+        ],
+        "show": [
+          {
+            "arabic": "لَمْ يَصِلْ",
+            "english": "He did not arrive."
+          },
+          {
+            "arabic": "لَمَّا يَصِلْ",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "لَمَّا is a longer sister of لَمْ. What might it add?",
+          "options": [
+            {
+              "text": "He will never arrive",
+              "feedback": "That would be لَنْ. لَمَّا leaves the door open."
+            },
+            {
+              "text": "He arrived",
+              "feedback": "Both words are negative."
+            },
+            {
+              "text": "He has not arrived yet, but I expect him to",
+              "feedback": "Yes. The denial reaches up to now, and the thing is expected."
+            }
+          ],
+          "answer": "He has not arrived yet, but I expect him to"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Six that affect one verb",
+        "say": [
+          "لَمْ and لَمَّا take a present verb and turn its meaning to the past. Put a question hamzah in front and you get أَلَمْ and أَلَمَّا.",
+          "Then come two for asking: the lām that commands, and the لَا that forbids. When you speak to Allah, they are called supplication, not command."
+        ],
+        "show": [
+          {
+            "arabic": "لَمْ [[يَكْتُبْ]]",
+            "english": "He did not write."
+          },
+          {
+            "arabic": "[[لِيَكْتُبْ]] زَيْدٌ",
+            "english": "Let Zayd write."
+          },
+          {
+            "arabic": "لَا [[تَكْتُبْ]]",
+            "english": "Do not write."
+          }
+        ],
+        "ask": {
+          "question": "Which sentence forbids something?",
+          "options": [
+            {
+              "text": "لَمْ تَكْذِبْ",
+              "feedback": "This says \"you did not lie\". It denies the past."
+            },
+            {
+              "text": "لَا تَكْذِبْ",
+              "feedback": "Right: \"Do not lie.\" The sukūn shows it."
+            },
+            {
+              "text": "لَا تَكْذِبُ",
+              "feedback": "This only says \"you do not lie\". This لا has no effect on the ending. The vowel makes all the difference."
+            }
+          ],
+          "answer": "لَا تَكْذِبْ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Twelve that affect two verbs",
+        "say": [
+          "The rest are words of condition. A condition has two halves, \"if this, then that\", and both verbs take jazm.",
+          "إِنْ is \"if\". مَنْ is \"whoever\", مَا and مَهْمَا \"whatever\", مَتَى \"whenever\", أَيْنَ \"wherever\". Learn how the pattern works, and the others will follow it."
+        ],
+        "show": [
+          {
+            "arabic": "إِنْ [[تَدْرُسْ تَنْجَحْ]]",
+            "english": "If you study, you succeed."
+          },
+          {
+            "arabic": "مَنْ [[يَصْبِرْ يَظْفَرْ]]",
+            "english": "Whoever is patient wins."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: مَنْ يَزْرَعْ …, \"Whoever sows, reaps\".",
+          "options": [
+            {
+              "text": "يَحْصُدْ",
+              "feedback": "Right. The answer takes jazm too."
+            },
+            {
+              "text": "يَحْصُدُ",
+              "feedback": "Remember that a condition reaches both verbs, not only the first."
+            },
+            {
+              "text": "يَحْصُدَ",
+              "feedback": "Fatḥah is naṣb. Words of condition give jazm."
+            }
+          ],
+          "answer": "يَحْصُدْ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Same word, different job",
+        "say": [
+          "مَنْ and مَا are not always conditions. In مَنْ جَاءَ؟, \"Who came?\", there is only a question. And إِذَا, \"when\", normally gives no jazm. The matn allows it only in poetry, and some teachers do not count it at all."
+        ],
+        "ask": {
+          "question": "In which sentence does مَنْ give jazm?",
+          "options": [
+            {
+              "text": "مَنْ يَكْتُبُ الدَّرْسَ؟",
+              "feedback": "This is a question: \"Who is writing the lesson?\" The verb stays marfūʿ."
+            },
+            {
+              "text": "رَأَيْتُ مَنْ يَكْتُبُ",
+              "feedback": "Here it means \"the one who\": \"I saw the one who writes.\" No condition, so no jazm."
+            },
+            {
+              "text": "مَنْ يَجْتَهِدْ يَنْجَحْ",
+              "feedback": "Right. \"Whoever works hard succeeds\": a condition and its answer."
+            }
+          ],
+          "answer": "مَنْ يَجْتَهِدْ يَنْجَحْ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "إِنْ لَمْ تَفْهَمْ فَاسْأَلْ وَلَا تَسْكُتْ",
+        "english": "If you do not understand, then ask, and do not stay silent.",
+        "parts": [
+          {
+            "question": "Which word stands directly before تَفْهَمْ, and what does it do?",
+            "answer": "لَمْ. It gives the verb jazm. Sign: السكون."
+          },
+          {
+            "question": "What is إِنْ doing here?",
+            "answer": "It opens a condition: \"if\". The rest is its answer."
+          },
+          {
+            "question": "What kind of verb is اسْأَلْ?",
+            "answer": "A command, not a present verb."
+          },
+          {
+            "question": "Is the لَا before تَسْكُتْ forbidding or only denying?",
+            "answer": "Forbidding. The sukūn on تَسْكُتْ shows it."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Six affect one verb: لَمْ، لَمَّا، أَلَمْ، أَلَمَّا, the commanding lām, the forbidding لَا.",
+      "Twelve are conditions and affect two verbs, as in إِنْ تَدْرُسْ تَنْجَحْ.",
+      "لَا تَكْتُبْ forbids. لَا تَكْتُبُ only denies."
+    ]
+  }
+}

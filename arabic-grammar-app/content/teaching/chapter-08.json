@@ -1,0 +1,486 @@
+{
+  "ch7-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "English needs the word \"is\". Look at the Arabic."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ قَائِمٌ",
+            "english": "Zayd is standing."
+          }
+        ],
+        "ask": {
+          "question": "Which Arabic word means \"is\"?",
+          "options": [
+            {
+              "text": "زَيْدٌ",
+              "feedback": "That is only his name."
+            },
+            {
+              "text": "None of them",
+              "feedback": "Yes. Arabic puts a person next to some news about them, and the sentence is complete."
+            },
+            {
+              "text": "قَائِمٌ",
+              "feedback": "That means \"standing\"."
+            }
+          ],
+          "answer": "None of them"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Someone, and news about them",
+        "say": [
+          "The first noun is the مُبْتَدَأ: what you begin with. The second is the خَبَر: the news.",
+          "To find the khabar, say the mubtadaʾ and ask, \"What about it?\" The answer that completes the sentence is the khabar."
+        ],
+        "show": [
+          {
+            "arabic": "[[الْعِلْمُ]] نَافِعٌ",
+            "english": "Knowledge… what about it?"
+          },
+          {
+            "arabic": "الْعِلْمُ [[نَافِعٌ]]",
+            "english": "…is beneficial."
+          }
+        ],
+        "ask": {
+          "question": "What is the khabar in الْبَيْتُ الْكَبِيرُ جَمِيلٌ, \"The big house is beautiful\"?",
+          "options": [
+            {
+              "text": "جَمِيلٌ",
+              "feedback": "Right. The sentence is only complete when you reach it."
+            },
+            {
+              "text": "الْكَبِيرُ",
+              "feedback": "\"The big house…\" You are still waiting. This word only describes the house."
+            },
+            {
+              "text": "الْبَيْتُ",
+              "feedback": "That is where the sentence begins, so it is the mubtadaʾ."
+            }
+          ],
+          "answer": "جَمِيلٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Why is it marfūʿ?",
+        "say": [
+          "So far, a word you could point to caused each ending. What comes before زَيْدٌ in زَيْدٌ قَائِمٌ? Nothing.",
+          "That is what the matn means by \"free of spoken governing factors\". Being the beginning is itself the cause of its rafʿ."
+        ],
+        "show": [
+          {
+            "arabic": "[[زَيْدٌ]] قَائِمٌ",
+            "english": "nothing before it: mubtadaʾ"
+          },
+          {
+            "arabic": "إِنَّ [[زَيْدًا]] قَائِمٌ",
+            "english": "إنّ came before it: no longer called mubtadaʾ"
+          }
+        ],
+        "ask": {
+          "question": "In which sentence is زيد a mubtadaʾ?",
+          "options": [
+            {
+              "text": "جَاءَ زَيْدٌ",
+              "feedback": "A verb came before him, so he is the doer."
+            },
+            {
+              "text": "كَانَ زَيْدٌ عَالِمًا",
+              "feedback": "كان came before him, so he is now called the noun of كان."
+            },
+            {
+              "text": "زَيْدٌ عَالِمٌ",
+              "feedback": "Right. No word came before him to act on him."
+            }
+          ],
+          "answer": "زَيْدٌ عَالِمٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "They match in number",
+        "say": [
+          "One, two or many: the khabar matches the mubtadaʾ. Each shows rafʿ with its own sign."
+        ],
+        "show": [
+          {
+            "arabic": "الزَّيْدَانِ [[قَائِمَانِ]]",
+            "english": "alif in both"
+          },
+          {
+            "arabic": "الزَّيْدُونَ [[قَائِمُونَ]]",
+            "english": "wāw in both"
+          }
+        ],
+        "ask": {
+          "question": "Complete it: الْمُسْلِمُونَ …",
+          "options": [
+            {
+              "text": "صَادِقِينَ",
+              "feedback": "The number is right, but the yāʾ is not for rafʿ."
+            },
+            {
+              "text": "صَادِقُونَ",
+              "feedback": "Right: \"The Muslims are truthful.\" Plural, with wāw."
+            },
+            {
+              "text": "صَادِقٌ",
+              "feedback": "That is for one person. The mubtadaʾ is plural."
+            }
+          ],
+          "answer": "صَادِقُونَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "الطَّالِبَانِ مُجْتَهِدَانِ وَالدَّرْسُ سَهْلٌ",
+        "english": "The two students are hard-working, and the lesson is easy.",
+        "parts": [
+          {
+            "question": "What does the first sentence begin with?",
+            "answer": "الطَّالِبَانِ. It is the mubtadaʾ."
+          },
+          {
+            "question": "What about them?",
+            "answer": "مُجْتَهِدَانِ. It is the khabar."
+          },
+          {
+            "question": "What is the sign of rafʿ in both?",
+            "answer": "The alif, because both are dual."
+          },
+          {
+            "question": "Now find the mubtadaʾ and khabar of the second sentence.",
+            "answer": "الدَّرْسُ and سَهْلٌ, both marfūʿ with ḍammah."
+          },
+          {
+            "question": "Does either sentence tell you when?",
+            "answer": "No. There is no verb, so there is no time."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The mubtadaʾ begins the sentence, and the khabar is the news that completes it.",
+      "Both are marfūʿ. The mubtadaʾ is so because nothing came before it.",
+      "The khabar matches in number."
+    ]
+  },
+  "ch7-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "In كَتَبْتُ the word \"I\" was joined to the verb. But some sentences have no verb to join it to."
+        ],
+        "ask": {
+          "question": "How would you say \"I am a Muslim\"?",
+          "options": [
+            {
+              "text": "أَنَا مُسْلِمٌ",
+              "feedback": "Yes. أَنَا stands by itself, and it is where the sentence begins."
+            },
+            {
+              "text": "مُسْلِمٌتُ",
+              "feedback": "The تُ can only be joined to a past verb. مسلم is a noun."
+            },
+            {
+              "text": "تُ مُسْلِمٌ",
+              "feedback": "تُ cannot stand alone."
+            }
+          ],
+          "answer": "أَنَا مُسْلِمٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Twelve separate pronouns",
+        "say": [
+          "These are the pronouns that stand alone. The order is one you know: the speaker, the one spoken to, the one spoken about."
+        ],
+        "show": [
+          {
+            "arabic": "أَنَا ، نَحْنُ",
+            "english": "the speaker"
+          },
+          {
+            "arabic": "أَنْتَ ، أَنْتِ ، أَنْتُمَا ، أَنْتُمْ ، أَنْتُنَّ",
+            "english": "the one spoken to"
+          },
+          {
+            "arabic": "هُوَ ، هِيَ ، هُمَا ، هُمْ ، هُنَّ",
+            "english": "the one spoken about"
+          }
+        ],
+        "ask": {
+          "question": "You are speaking about a group of women. Which one do you use?",
+          "options": [
+            {
+              "text": "أَنْتُنَّ",
+              "feedback": "That is for speaking to them. Here you are speaking about them."
+            },
+            {
+              "text": "هُمْ",
+              "feedback": "That is \"they\" for men, or for a mixed group."
+            },
+            {
+              "text": "هُنَّ",
+              "feedback": "Right: \"they\", feminine."
+            }
+          ],
+          "answer": "هُنَّ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The pronoun is fixed, the khabar shows",
+        "say": [
+          "The pronoun never changes, so it is \"in the place of rafʿ\". The khabar changes, so its rafʿ is visible. It also matches the pronoun in number and gender."
+        ],
+        "show": [
+          {
+            "arabic": "نَحْنُ [[مُسْلِمُونَ]]",
+            "english": "We are Muslims."
+          },
+          {
+            "arabic": "هِيَ [[مُسْلِمَةٌ]]",
+            "english": "She is a Muslim."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: أَنْتُمَا …",
+          "options": [
+            {
+              "text": "حَاضِرَيْنِ",
+              "feedback": "The number is right, but the yāʾ is not for rafʿ."
+            },
+            {
+              "text": "حَاضِرَانِ",
+              "feedback": "Right. Two people, so a dual with alif."
+            },
+            {
+              "text": "حَاضِرُونَ",
+              "feedback": "That is for three or more: أَنْتُمْ حَاضِرُونَ."
+            }
+          ],
+          "answer": "حَاضِرَانِ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "أَنَا طَالِبٌ وَهُمْ مُعَلِّمُونَ",
+        "english": "I am a student, and they are teachers.",
+        "parts": [
+          {
+            "question": "What is أَنَا?",
+            "answer": "The mubtadaʾ. Fixed, in the place of rafʿ."
+          },
+          {
+            "question": "What is the news about \"I\"?",
+            "answer": "طَالِبٌ, the khabar, marfūʿ with ḍammah."
+          },
+          {
+            "question": "What is the khabar of هُمْ, and its sign?",
+            "answer": "مُعَلِّمُونَ, marfūʿ with wāw."
+          },
+          {
+            "question": "How is أَنَا different from the تُ in كَتَبْتُ?",
+            "answer": "أَنَا stands alone and begins a sentence. تُ is joined to a verb as its doer."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A mubtadaʾ can be one of twelve separate pronouns.",
+      "The pronoun is fixed, in the place of rafʿ. The khabar shows its rafʿ openly."
+    ]
+  },
+  "ch7-l3": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Ask your question about the mubtadaʾ: \"What about it?\""
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ فِي الدَّارِ",
+            "english": "Zayd is in the house."
+          }
+        ],
+        "ask": {
+          "question": "What is the news about Zayd?",
+          "options": [
+            {
+              "text": "The whole phrase فِي الدَّارِ",
+              "feedback": "Yes. The khabar can be more than one word."
+            },
+            {
+              "text": "الدَّارِ only",
+              "feedback": "\"Zayd, the house\"? The news is that he is in it."
+            },
+            {
+              "text": "There is no khabar",
+              "feedback": "The sentence is complete, so there must be one."
+            }
+          ],
+          "answer": "The whole phrase فِي الدَّارِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "\"Single\" does not mean singular",
+        "say": [
+          "The matn calls the one-word khabar مُفْرَد. This can mislead you. It does not mean one person. It means \"not a phrase and not a sentence\"."
+        ],
+        "show": [
+          {
+            "arabic": "الزَّيْدَانِ [[قَائِمَانِ]]",
+            "english": "one word: mufrad"
+          },
+          {
+            "arabic": "زَيْدٌ [[فِي الدَّارِ]]",
+            "english": "a phrase: not mufrad"
+          }
+        ],
+        "ask": {
+          "question": "Is the khabar mufrad in الْمُسْلِمُونَ صَادِقُونَ?",
+          "options": [
+            {
+              "text": "No, because it is plural",
+              "feedback": "Mufrad is not about number here. Count the words."
+            },
+            {
+              "text": "No, because it is a sentence",
+              "feedback": "صَادِقُونَ alone is not a sentence."
+            },
+            {
+              "text": "Yes, it is one word",
+              "feedback": "Right. It is a plural, but still only one word."
+            }
+          ],
+          "answer": "Yes, it is one word"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The four that are not single",
+        "say": [
+          "Two are phrases: a particle with its noun (فِي الدَّارِ), and a word of place or time (عِنْدَكَ, \"with you\").",
+          "Two are complete sentences: a verb with its doer, and a second mubtadaʾ with its own khabar."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ [[عِنْدَكَ]]",
+            "english": "Zayd is with you."
+          },
+          {
+            "arabic": "زَيْدٌ [[قَامَ أَبُوهُ]]",
+            "english": "Zayd, his father stood."
+          },
+          {
+            "arabic": "زَيْدٌ [[أَبُوهُ عَالِمٌ]]",
+            "english": "Zayd, his father is a scholar."
+          }
+        ],
+        "ask": {
+          "question": "What kind of khabar is in الْقَلَمُ تَحْتَ الْكِتَابِ, \"The pen is under the book\"?",
+          "options": [
+            {
+              "text": "Mufrad",
+              "feedback": "It is not one word. The news is the whole phrase that begins with تَحْتَ."
+            },
+            {
+              "text": "ظرف, a word of place",
+              "feedback": "Right. تَحْتَ means \"under\"."
+            },
+            {
+              "text": "A verb with its doer",
+              "feedback": "There is no verb here. تَحْتَ is a noun of place."
+            }
+          ],
+          "answer": "ظرف, a word of place"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The rope that ties it back",
+        "say": [
+          "When the khabar is a sentence, something must tie it to the mubtadaʾ. Usually it is a pronoun. Take it away, and the two halves fall apart."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ قَامَ [[أَبُوهُ]]",
+            "english": "the ـهُ goes back to Zayd"
+          },
+          {
+            "arabic": "زَيْدٌ قَامَ خَالِدٌ",
+            "english": "nothing ties them together: not correct"
+          }
+        ],
+        "ask": {
+          "question": "Which one is correct?",
+          "options": [
+            {
+              "text": "هِنْدٌ نَجَحَ أَخُوهَا",
+              "feedback": "Right: \"Hind, her brother passed.\" The هَا ties it back to Hind."
+            },
+            {
+              "text": "هِنْدٌ نَجَحَ أَخُوهُ",
+              "feedback": "\"His brother\"? Hind is a woman, so nothing refers back to her."
+            },
+            {
+              "text": "هِنْدٌ نَجَحَ خَالِدٌ",
+              "feedback": "What has Khālid to do with Hind here? Nothing ties them."
+            }
+          ],
+          "answer": "هِنْدٌ نَجَحَ أَخُوهَا"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "الْعِلْمُ نُورٌ وَالْكِتَابُ عِنْدِي وَزَيْدٌ خُلُقُهُ حَسَنٌ",
+        "english": "Knowledge is light, the book is with me, and Zayd, his character is good.",
+        "parts": [
+          {
+            "question": "What is the first khabar, and its kind?",
+            "answer": "نُورٌ. Mufrad, one word."
+          },
+          {
+            "question": "The second?",
+            "answer": "عِنْدِي. A word of place."
+          },
+          {
+            "question": "In the third, what is the news about Zayd?",
+            "answer": "The whole sentence خُلُقُهُ حَسَنٌ."
+          },
+          {
+            "question": "What does that small sentence consist of?",
+            "answer": "A mubtadaʾ, خُلُقُ, and its khabar, حَسَنٌ."
+          },
+          {
+            "question": "What ties it to Zayd?",
+            "answer": "The ـهُ, \"his\"."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The khabar may be one word, a phrase or a whole sentence.",
+      "\"Mufrad\" here means one word, not singular.",
+      "A khabar that is a sentence needs something to tie it back, usually a pronoun."
+    ]
+  }
+}
