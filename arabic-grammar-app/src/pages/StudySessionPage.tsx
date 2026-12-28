@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ArabicInline } from '@/components/ArabicText'
-import { LessonContent } from '@/components/LessonContent'
+import { LessonTeacher } from '@/components/LessonTeacher'
 import { StudyRunner } from '@/components/StudyRunner'
 import { Message, PageHeader } from '@/components/ui'
 import { irabCards, memorisationCards, recallCards, type StudyCardData } from '@/lib/cards'
@@ -62,6 +62,7 @@ export function StudySessionPage() {
 
 function ActiveSession({ session, onFinish }: { session: StudySession; onFinish: () => void }) {
   const goTo = useSessionStore((s) => s.goTo)
+  const goToTeachingStep = useSessionStore((s) => s.goToTeachingStep)
   const recordResult = useSessionStore((s) => s.recordResult)
   const completeLesson = useProgressStore((s) => s.completeLesson)
   const lesson = getLesson(session.lessonId)
@@ -104,13 +105,7 @@ function ActiveSession({ session, onFinish }: { session: StudySession; onFinish:
 
       {session.step === 'review' && cardStep('First, what you have already learned.')}
       {session.step === 'new_lesson' && lesson && (
-        <>
-          <p className="text-sm text-soft">Read this until it makes sense. You will then recall it without looking.</p>
-          <LessonContent lesson={lesson} />
-          <button type="button" onClick={next} className="btn-primary self-start">
-            I understand it, test me
-          </button>
-        </>
+        <LessonTeacher lesson={lesson} step={session.teachingStep ?? 0} onStep={goToTeachingStep} onDone={next} doneLabel="Now memorise it" />
       )}
       {session.step === 'memorisation' && cardStep('Memorise the passage you just studied, one part at a time.', true)}
       {session.step === 'grammar_recall' && cardStep('Now the rule itself, from memory.')}

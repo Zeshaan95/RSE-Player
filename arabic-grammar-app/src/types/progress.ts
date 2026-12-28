@@ -37,6 +37,8 @@ export interface StudySession {
   /** The lesson being taught. Fixed at the start so every step is about the same lesson. */
   lessonId: string | null
   step: StudySessionStep
+  /** How far the student has come in the teaching of the new lesson. */
+  teachingStep?: number
   itemsReviewed: number
   itemsCorrect: number
 }

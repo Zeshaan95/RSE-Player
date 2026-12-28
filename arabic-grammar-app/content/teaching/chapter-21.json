@@ -1,0 +1,167 @@
+{
+  "la-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You say this sentence every day."
+        ],
+        "show": [
+          {
+            "arabic": "[[لَا إِلَهَ]] إِلَّا اللَّهُ",
+            "english": "There is no god but Allah."
+          }
+        ],
+        "ask": {
+          "question": "How much does لَا deny in لَا إِلَهَ?",
+          "options": [
+            {
+              "text": "One particular god",
+              "feedback": "If it were one in particular, the word would be definite. It is indefinite, so it covers them all."
+            },
+            {
+              "text": "Nothing, it only asks",
+              "feedback": "لا denies. It does not ask."
+            },
+            {
+              "text": "Every god, of any kind, without exception",
+              "feedback": "Yes. This لا denies the whole kind. Then إلا affirms Allah alone."
+            }
+          ],
+          "answer": "Every god, of any kind, without exception"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "What it does to the word",
+        "say": [
+          "It gives naṣb, as إِنَّ does. But there are two differences: the word is indefinite, and it has no tanwīn."
+        ],
+        "show": [
+          {
+            "arabic": "لَا [[رَجُلَ]] فِي الدَّارِ",
+            "english": "There is no man in the house."
+          },
+          {
+            "arabic": "لَا [[شَكَّ]] فِي ذَلِكَ",
+            "english": "There is no doubt about that."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"There is no book on the table\"?",
+          "options": [
+            {
+              "text": "لَا الْكِتَابَ عَلَى الطَّاوِلَةِ",
+              "feedback": "This لا does not act on a definite word."
+            },
+            {
+              "text": "لَا كِتَابَ عَلَى الطَّاوِلَةِ",
+              "feedback": "Right. Fatḥah without tanwīn."
+            },
+            {
+              "text": "لَا كِتَابًا عَلَى الطَّاوِلَةِ",
+              "feedback": "The naṣb is right, but there is no tanwīn after this لا."
+            }
+          ],
+          "answer": "لَا كِتَابَ عَلَى الطَّاوِلَةِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "If something comes between",
+        "say": [
+          "لا must touch its word. If anything separates them, its power is gone: the word is marfūʿ, and لا must be repeated."
+        ],
+        "show": [
+          {
+            "arabic": "لَا فِي الدَّارِ [[رَجُلٌ]] وَلَا [[امْرَأَةٌ]]",
+            "english": "There is neither man nor woman in the house."
+          }
+        ],
+        "ask": {
+          "question": "Which is correct?",
+          "options": [
+            {
+              "text": "لَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ",
+              "feedback": "Right. Separated, so rafʿ, and لا is repeated."
+            },
+            {
+              "text": "لَا عِنْدِي قَلَمَ",
+              "feedback": "عِنْدِي stands between them, so لا no longer gives naṣb."
+            },
+            {
+              "text": "لَا عِنْدِي قَلَمٌ",
+              "feedback": "The rafʿ is right. But then لا must be repeated."
+            }
+          ],
+          "answer": "لَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "If you repeat it anyway",
+        "say": [
+          "What if لا touches its word and you also repeat it? Then you may choose: let it act, or cancel it."
+        ],
+        "show": [
+          {
+            "arabic": "لَا [[رَجُلَ]] فِي الدَّارِ وَلَا [[امْرَأَةَ]]",
+            "english": "acting"
+          },
+          {
+            "arabic": "لَا [[رَجُلٌ]] فِي الدَّارِ وَلَا [[امْرَأَةٌ]]",
+            "english": "cancelled"
+          }
+        ],
+        "ask": {
+          "question": "Why may you say لَا رَجُلٌ here, but not when لا is not repeated?",
+          "options": [
+            {
+              "text": "Because رَجُل is masculine",
+              "feedback": "Gender plays no part here."
+            },
+            {
+              "text": "Because it is separated",
+              "feedback": "It is not separated: لا stands directly before رجل."
+            },
+            {
+              "text": "Repeating لا opens the choice",
+              "feedback": "Right. Touching and alone: only naṣb. Touching and repeated: both."
+            }
+          ],
+          "answer": "Repeating لا opens the choice"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "لَا شَكَّ فِي ذَلِكَ ، لَا فِي الْبَيْتِ كِتَابٌ وَلَا قَلَمٌ",
+        "english": "There is no doubt about that. In the house there is neither book nor pen.",
+        "parts": [
+          {
+            "question": "In the first sentence, does لا touch its word?",
+            "answer": "Yes: لَا شَكَّ. And it is not repeated."
+          },
+          {
+            "question": "So what is its ending?",
+            "answer": "Fatḥah with no tanwīn."
+          },
+          {
+            "question": "In the second sentence, does لا touch كِتَابٌ?",
+            "answer": "No, فِي الْبَيْتِ stands between them."
+          },
+          {
+            "question": "What are the two results?",
+            "answer": "كِتَابٌ is marfūʿ, and لا is repeated before قَلَمٌ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "This لا denies a whole kind, and gives an indefinite noun naṣb without tanwīn.",
+      "Separated: rafʿ, and repeat لا.",
+      "Touching and repeated: you may choose."
+    ]
+  }
+}

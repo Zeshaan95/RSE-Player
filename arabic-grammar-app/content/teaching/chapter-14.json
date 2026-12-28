@@ -1,0 +1,151 @@
+{
+  "mansubat-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You have finished the pillars of the sentence. Now look at what is added around them."
+        ],
+        "show": [
+          {
+            "arabic": "كَتَبَ زَيْدٌ",
+            "english": "Zayd wrote."
+          },
+          {
+            "arabic": "كَتَبَ زَيْدٌ [[الدَّرْسَ]] [[صَبَاحًا]]",
+            "english": "Zayd wrote the lesson in the morning."
+          }
+        ],
+        "ask": {
+          "question": "Could the sentence live without the two marked words?",
+          "options": [
+            {
+              "text": "No, it would collapse",
+              "feedback": "Read كَتَبَ زَيْدٌ alone: \"Zayd wrote.\" It has a verb and a doer."
+            },
+            {
+              "text": "They are the doer",
+              "feedback": "Zayd is the doer. These two have a fatḥah."
+            },
+            {
+              "text": "Yes, it would still be complete",
+              "feedback": "Yes. Most manṣūb nouns are additions. They answer further questions about what happened."
+            }
+          ],
+          "answer": "Yes, it would still be complete"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Each one answers a question",
+        "say": [
+          "You do not need to master the list today. Think of it as a set of questions about an action. Each will get its own lesson."
+        ],
+        "show": [
+          {
+            "arabic": "شَرِبْتُ [[الْمَاءَ]]",
+            "english": "What was drunk? the object"
+          },
+          {
+            "arabic": "سَافَرْتُ [[لَيْلًا]]",
+            "english": "When? time"
+          },
+          {
+            "arabic": "جَاءَ [[مُسْرِعًا]]",
+            "english": "In what state? the ḥāl"
+          },
+          {
+            "arabic": "سَكَتَ [[خَوْفًا]]",
+            "english": "Why? the reason"
+          }
+        ],
+        "ask": {
+          "question": "In وَقَفْتُ أَمَامَ الْبَيْتِ, \"I stood in front of the house\", which question does أَمَامَ answer?",
+          "options": [
+            {
+              "text": "Why?",
+              "feedback": "It gives no reason for standing."
+            },
+            {
+              "text": "Where?",
+              "feedback": "Right. It is a word of place."
+            },
+            {
+              "text": "When?",
+              "feedback": "\"In front of\" is a place, not a time."
+            }
+          ],
+          "answer": "Where?"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Some you already know",
+        "say": [
+          "The khabar of كان, the noun of إنّ, and the four followers when they follow something manṣūb. You learned these alongside the marfūʿ nouns."
+        ],
+        "show": [
+          {
+            "arabic": "كَانَ زَيْدٌ [[عَالِمًا]]",
+            "english": "khabar of كان"
+          },
+          {
+            "arabic": "إِنَّ [[زَيْدًا]] عَالِمٌ",
+            "english": "noun of إنّ"
+          }
+        ],
+        "ask": {
+          "question": "Why is الْكَرِيمَ manṣūb in رَأَيْتُ الرَّجُلَ الْكَرِيمَ?",
+          "options": [
+            {
+              "text": "It follows a manṣūb noun",
+              "feedback": "Right. It is a description of الرَّجُلَ."
+            },
+            {
+              "text": "It is the khabar of كان",
+              "feedback": "There is no كان here."
+            },
+            {
+              "text": "It is the object",
+              "feedback": "The object is الرَّجُلَ. What is الْكَرِيمَ doing to it?"
+            }
+          ],
+          "answer": "It follows a manṣūb noun"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "خَرَجَ زَيْدٌ مُسْرِعًا صَبَاحًا طَلَبًا لِلْعِلْمِ",
+        "english": "Zayd went out quickly in the morning, seeking knowledge.",
+        "parts": [
+          {
+            "question": "What are the two pillars?",
+            "answer": "خَرَجَ and زَيْدٌ, the verb and its doer."
+          },
+          {
+            "question": "Which word tells you in what state he went out?",
+            "answer": "مُسْرِعًا."
+          },
+          {
+            "question": "Which tells you when?",
+            "answer": "صَبَاحًا."
+          },
+          {
+            "question": "Which tells you why?",
+            "answer": "طَلَبًا."
+          },
+          {
+            "question": "What do all three share?",
+            "answer": "Naṣb. You can remove any of them, and a sentence is left."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Most manṣūb nouns are additions that answer questions: what, when, where, how, why, with whom.",
+      "Some you know already: khabar of كان, noun of إنّ, and the followers."
+    ]
+  }
+}

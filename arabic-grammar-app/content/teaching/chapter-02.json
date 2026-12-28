@@ -1,0 +1,301 @@
+{
+  "ch2-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Look at the same name in three sentences."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[زَيْدٌ]]",
+            "english": "Zayd came."
+          },
+          {
+            "arabic": "رَأَيْتُ [[زَيْدًا]]",
+            "english": "I saw Zayd."
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِزَيْدٍ]]",
+            "english": "I passed by Zayd."
+          }
+        ],
+        "ask": {
+          "question": "What changed in the name زيد?",
+          "options": [
+            {
+              "text": "Only its ending",
+              "feedback": "Yes: ـٌ ، ـًا ، ـٍ. It is the same man and the same word, with a different ending. That change is iʿrāb."
+            },
+            {
+              "text": "Its meaning",
+              "feedback": "He is the same person in all three. Look at the last letter."
+            },
+            {
+              "text": "Its first letter",
+              "feedback": "The word still begins with زَ. In the third, بِـ is a separate word joined to it. Look at the end."
+            }
+          ],
+          "answer": "Only its ending"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Something causes the change",
+        "say": [
+          "The ending does not change by chance. In the first sentence Zayd did something. In the second something was done to him. In the third a particle came before him.",
+          "Whatever causes the ending is called the عَامِل, \"the one that acts\". So whenever you see an ending, ask: what made it so?"
+        ],
+        "ask": {
+          "question": "In مَرَرْتُ بِزَيْدٍ, what is the عامل that gave زيد its kasrah?",
+          "options": [
+            {
+              "text": "مَرَرْتُ",
+              "feedback": "The verb is there, but look at what stands directly before زيد."
+            },
+            {
+              "text": "زَيْدٍ itself",
+              "feedback": "A word does not give itself iʿrāb here. Something enters upon it."
+            },
+            {
+              "text": "بِـ",
+              "feedback": "Right. It is a particle of khafḍ."
+            }
+          ],
+          "answer": "بِـ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Heard, or only estimated",
+        "say": [
+          "Now try the same three sentences with مُوسَى. The name ends in a long \"a\", and that sound cannot carry a vowel.",
+          "The ʿāmil still does its work, but you cannot hear it. We say the ending is estimated: تَقْدِيرًا. When you can hear it, it is لَفْظًا."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[مُوسَى]]",
+            "english": "Mūsā came."
+          },
+          {
+            "arabic": "رَأَيْتُ [[مُوسَى]]",
+            "english": "I saw Mūsā."
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِمُوسَى]]",
+            "english": "I passed by Mūsā."
+          }
+        ],
+        "ask": {
+          "question": "Does مُوسَى have iʿrāb in جَاءَ مُوسَى?",
+          "options": [
+            {
+              "text": "Only if we add tanwīn",
+              "feedback": "Adding a sound is not what gives iʿrāb. The position in the sentence does."
+            },
+            {
+              "text": "Yes, but it is estimated",
+              "feedback": "Right. Put زيد in its place and you hear it: جَاءَ زَيْدٌ."
+            },
+            {
+              "text": "No, because nothing changed",
+              "feedback": "Nothing changed that you can hear. But he is still the one who came, just as زَيْدٌ was."
+            }
+          ],
+          "answer": "Yes, but it is estimated"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Four kinds of iʿrāb",
+        "say": [
+          "There are only four. For now, link each one with its basic vowel. The next chapters will add more signs."
+        ],
+        "show": [
+          {
+            "arabic": "رَفْعٌ",
+            "english": "basic sign: ḍammah ـُ"
+          },
+          {
+            "arabic": "نَصْبٌ",
+            "english": "basic sign: fatḥah ـَ"
+          },
+          {
+            "arabic": "خَفْضٌ",
+            "english": "basic sign: kasrah ـِ"
+          },
+          {
+            "arabic": "جَزْمٌ",
+            "english": "basic sign: sukūn ـْ"
+          }
+        ],
+        "ask": {
+          "question": "In رَأَيْتُ زَيْدًا, which iʿrāb does زيد have?",
+          "options": [
+            {
+              "text": "نصب",
+              "feedback": "Right. The fatḥah shows it."
+            },
+            {
+              "text": "رفع",
+              "feedback": "For that you would hear ḍammah: زَيْدٌ."
+            },
+            {
+              "text": "خفض",
+              "feedback": "For that you would hear kasrah: زَيْدٍ."
+            }
+          ],
+          "answer": "نصب"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "إِنَّ زَيْدًا فِي الْبَيْتِ",
+        "english": "Indeed, Zayd is in the house.",
+        "parts": [
+          {
+            "question": "What is the ending of زَيْدًا?",
+            "answer": "Fatḥah, so naṣb."
+          },
+          {
+            "question": "What came before it and caused that?",
+            "answer": "إِنَّ. It is the عامل."
+          },
+          {
+            "question": "What is the ending of الْبَيْتِ?",
+            "answer": "Kasrah, so khafḍ."
+          },
+          {
+            "question": "And its عامل?",
+            "answer": "فِي."
+          },
+          {
+            "question": "If the name were مُوسَى, would إِنَّ still act on it?",
+            "answer": "Yes. إِنَّ مُوسَى فِي الْبَيْتِ: naṣb, but estimated."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Iʿrāb is the change at the end of a word, caused by an ʿāmil.",
+      "You may hear it (لفظًا) or it may be estimated (تقديرًا).",
+      "Its four kinds are rafʿ, naṣb, khafḍ and jazm."
+    ]
+  },
+  "ch2-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You know the four kinds of iʿrāb. You also know that a noun can come after مِنْ, and that a verb cannot."
+        ],
+        "ask": {
+          "question": "مِنْ gives khafḍ. So can a verb ever have khafḍ?",
+          "options": [
+            {
+              "text": "Yes, in the past tense",
+              "feedback": "Try it: \"from he wrote\". It does not work in any tense."
+            },
+            {
+              "text": "Yes, if it has a kasrah",
+              "feedback": "A verb can carry a kasrah for other reasons, but it is never khafḍ, because no عامل of khafḍ enters upon it."
+            },
+            {
+              "text": "No",
+              "feedback": "Right. What gives khafḍ never comes before a verb. You worked out half of this lesson yourself."
+            }
+          ],
+          "answer": "No"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "What each one refuses",
+        "say": [
+          "Nouns and verbs share two kinds: rafʿ and naṣb. Each then has one of its own. Khafḍ belongs to nouns, and jazm belongs to verbs.",
+          "Here \"verb\" means the present tense, because it is the verb whose ending changes."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ ، زَيْدًا ، زَيْدٍ",
+            "english": "the noun: rafʿ, naṣb, khafḍ"
+          },
+          {
+            "arabic": "يَكْتُبُ ، لَنْ يَكْتُبَ ، لَمْ يَكْتُبْ",
+            "english": "the verb: rafʿ, naṣb, jazm"
+          }
+        ],
+        "ask": {
+          "question": "Which kind of iʿrāb can زَيْد never have?",
+          "options": [
+            {
+              "text": "خفض",
+              "feedback": "It can: بِزَيْدٍ. Khafḍ belongs to nouns."
+            },
+            {
+              "text": "جزم",
+              "feedback": "Right. There is no jazm in nouns."
+            },
+            {
+              "text": "نصب",
+              "feedback": "It can: رَأَيْتُ زَيْدًا."
+            }
+          ],
+          "answer": "جزم"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Use it as a detective",
+        "say": [
+          "This turns one clue into two. If someone tells you a word is majzūm, you already know it is a verb. If it is majrūr, you know it is a noun."
+        ],
+        "ask": {
+          "question": "Your teacher says a word is marfūʿ. What can you conclude?",
+          "options": [
+            {
+              "text": "It could be a noun or a verb",
+              "feedback": "Right. Rafʿ is shared, so you need another clue."
+            },
+            {
+              "text": "It must be a noun",
+              "feedback": "A present verb can be marfūʿ too: يَكْتُبُ."
+            },
+            {
+              "text": "It must be a verb",
+              "feedback": "A noun can be marfūʿ too: زَيْدٌ."
+            }
+          ],
+          "answer": "It could be a noun or a verb"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "لَمْ يَجْلِسْ زَيْدٌ فِي الْبَيْتِ",
+        "english": "Zayd did not sit in the house.",
+        "parts": [
+          {
+            "question": "Which word is majzūm?",
+            "answer": "يَجْلِسْ. So it must be a verb."
+          },
+          {
+            "question": "Which word has khafḍ?",
+            "answer": "الْبَيْتِ. So it must be a noun."
+          },
+          {
+            "question": "Which word has rafʿ, and does that alone tell you its type?",
+            "answer": "زَيْدٌ. Rafʿ alone does not tell you. The tanwīn does: it is a noun."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Nouns: rafʿ, naṣb, khafḍ. Never jazm.",
+      "Verbs: rafʿ, naṣb, jazm. Never khafḍ."
+    ]
+  }
+}

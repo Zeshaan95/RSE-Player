@@ -1,0 +1,1002 @@
+{
+  "ch3-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "In each of these sentences someone came, so each doer is marfūʿ. Look at how each one shows it."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[الْمُعَلِّمُ]]",
+            "english": "The teacher came."
+          },
+          {
+            "arabic": "جَاءَ [[الْمُعَلِّمُونَ]]",
+            "english": "The teachers came."
+          },
+          {
+            "arabic": "جَاءَ [[الْمُعَلِّمَانِ]]",
+            "english": "The two teachers came."
+          }
+        ],
+        "ask": {
+          "question": "Do all three show rafʿ with a ḍammah on the last letter?",
+          "options": [
+            {
+              "text": "Yes, all three",
+              "feedback": "Look at the last letter of the second and third: it is a nūn with fatḥah or kasrah."
+            },
+            {
+              "text": "No, so only the first is marfūʿ",
+              "feedback": "All three came, so all three are marfūʿ. Only the sign is different."
+            },
+            {
+              "text": "No, the second and third use a letter",
+              "feedback": "Yes. A wāw in one and an alif in the other. A sign of iʿrāb can be a letter."
+            }
+          ],
+          "answer": "No, the second and third use a letter"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The ordinary sign: ḍammah",
+        "say": [
+          "Begin with the ḍammah. It is used in four places: a singular noun, a broken plural (one whose inside changes, as رَجُل becomes رِجَال), a sound feminine plural in ـَات, and a present verb with nothing added to its end."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[الرَّجُلُ]]",
+            "english": "singular"
+          },
+          {
+            "arabic": "جَاءَ [[الرِّجَالُ]]",
+            "english": "broken plural"
+          },
+          {
+            "arabic": "جَاءَتِ [[الْمُسْلِمَاتُ]]",
+            "english": "sound feminine plural"
+          },
+          {
+            "arabic": "[[يَكْتُبُ]] زَيْدٌ",
+            "english": "present verb"
+          }
+        ],
+        "ask": {
+          "question": "Which word shows rafʿ with a ḍammah?",
+          "options": [
+            {
+              "text": "الْكِتَابَانِ",
+              "feedback": "This is a dual, so its sign is the alif."
+            },
+            {
+              "text": "الْكُتُبُ",
+              "feedback": "Right. كُتُب is a broken plural of كِتَاب."
+            },
+            {
+              "text": "الْمُسْلِمُونَ",
+              "feedback": "Its last vowel is a fatḥah on the nūn. This is a sound masculine plural, and its sign is the wāw."
+            }
+          ],
+          "answer": "الْكُتُبُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Wāw and alif",
+        "say": [
+          "The wāw is the sign in the sound masculine plural and in the five nouns: أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ. The alif is the sign in the dual.",
+          "Notice that \"your father\", أَبُوكَ, is one person. The wāw there does not mean \"many\"."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[أَبُوكَ]]",
+            "english": "Your father came."
+          },
+          {
+            "arabic": "جَاءَ [[الطَّالِبَانِ]]",
+            "english": "The two students came."
+          }
+        ],
+        "ask": {
+          "question": "What is the sign of rafʿ in جَاءَ أَخُوكَ?",
+          "options": [
+            {
+              "text": "الواو",
+              "feedback": "Right. أخ is one of the five nouns."
+            },
+            {
+              "text": "الفتحة",
+              "feedback": "That fatḥah is on the ك, which means \"your\". The word itself is أَخُو."
+            },
+            {
+              "text": "الضمة",
+              "feedback": "The ḍammah on the خ only leads into the wāw. In the five nouns the wāw is the sign."
+            }
+          ],
+          "answer": "الواو"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The nūn, for verbs only",
+        "say": [
+          "Now compare مُسْلِمُونَ with يَكْتُبُونَ. They sound alike, but one is a noun and the other a verb.",
+          "In five forms of the present verb the sign of rafʿ is the nūn: يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ. How do we know it is the nūn? Because it is the part that disappears when rafʿ goes: لَنْ يَكْتُبُوا."
+        ],
+        "show": [
+          {
+            "arabic": "الْمُسْلِمُونَ [[يَكْتُبُونَ]]",
+            "english": "The Muslims are writing."
+          }
+        ],
+        "ask": {
+          "question": "What is the sign of rafʿ in يَكْتُبُونَ?",
+          "options": [
+            {
+              "text": "الواو",
+              "feedback": "That is the answer for the noun مُسْلِمُونَ. In the verb, the wāw is the doer, \"they\"."
+            },
+            {
+              "text": "الضمة",
+              "feedback": "The ḍammah on the ب is only there because of the wāw after it."
+            },
+            {
+              "text": "النون",
+              "feedback": "Right. The wāw is \"they\", the doer. The nūn is the sign."
+            }
+          ],
+          "answer": "النون"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "أَبُوكَ وَالْمُسْلِمُونَ يَذْهَبُونَ",
+        "english": "Your father and the Muslims are going.",
+        "parts": [
+          {
+            "question": "What kind of word is أَبُو?",
+            "answer": "One of the five nouns. Sign of rafʿ: الواو."
+          },
+          {
+            "question": "What kind of word is الْمُسْلِمُونَ?",
+            "answer": "A sound masculine plural. Sign of rafʿ: الواو."
+          },
+          {
+            "question": "What kind of word is يَذْهَبُونَ?",
+            "answer": "A verb, one of the five verbs. Sign of rafʿ: النون."
+          },
+          {
+            "question": "Two words end in ـُونَ. What did you ask first to tell them apart?",
+            "answer": "Is it a noun or a verb?"
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Four signs show rafʿ: ḍammah, wāw, alif, nūn.",
+      "Wāw: sound masculine plural and the five nouns. Alif: the dual. Nūn: the five verbs.",
+      "Ask first: noun or verb? Then: which kind?"
+    ]
+  },
+  "ch3-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You know that naṣb usually shows as a fatḥah, as in رَأَيْتُ زَيْدًا. Now look at this sentence."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ [[الْمُسْلِمَاتِ]]",
+            "english": "I saw the Muslim women."
+          }
+        ],
+        "ask": {
+          "question": "The women were seen, so the word is manṣūb. What is its sign?",
+          "options": [
+            {
+              "text": "It is not manṣūb, it is majrūr",
+              "feedback": "No particle of khafḍ came before it, and it is what was seen. So it is naṣb with an unusual sign."
+            },
+            {
+              "text": "A kasrah",
+              "feedback": "Yes, surprisingly. In the sound feminine plural, kasrah stands in for fatḥah. This is the place people most often go wrong."
+            },
+            {
+              "text": "A fatḥah",
+              "feedback": "That is what you would expect, but read the last vowel: ـَاتِ."
+            }
+          ],
+          "answer": "A kasrah"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The ordinary sign: fatḥah",
+        "say": [
+          "The fatḥah is used in three places: the singular noun, the broken plural, and the present verb with nothing added to its end, after a word such as لَنْ.",
+          "Compare that with rafʿ. The ḍammah had four places. The one missing here is the sound feminine plural, which you have just met."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ [[الرَّجُلَ]]",
+            "english": "I saw the man."
+          },
+          {
+            "arabic": "رَأَيْتُ [[الرِّجَالَ]]",
+            "english": "I saw the men."
+          },
+          {
+            "arabic": "لَنْ [[يَكْتُبَ]]",
+            "english": "He will not write."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"I read the books\"?",
+          "options": [
+            {
+              "text": "قَرَأْتُ الْكُتُبَ",
+              "feedback": "Right. A broken plural takes a fatḥah in naṣb."
+            },
+            {
+              "text": "قَرَأْتُ الْكُتُبِ",
+              "feedback": "Kasrah for naṣb is only for the plural in ـَات. كُتُب is a broken plural."
+            },
+            {
+              "text": "قَرَأْتُ الْكُتُبُ",
+              "feedback": "Ḍammah is rafʿ. The books did not do anything. They were read."
+            }
+          ],
+          "answer": "قَرَأْتُ الْكُتُبَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Alif and yāʾ",
+        "say": [
+          "The five nouns change their wāw into an alif: أَبُوكَ becomes أَبَاكَ. Wāw belongs with ḍammah, and alif belongs with fatḥah.",
+          "The dual and the sound masculine plural both take a yāʾ. Listen to the vowels around it: ـَيْنِ is two, ـِينَ is many."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ [[أَبَاكَ]]",
+            "english": "I saw your father."
+          },
+          {
+            "arabic": "رَأَيْتُ [[الطَّالِبَيْنِ]]",
+            "english": "I saw the two students."
+          },
+          {
+            "arabic": "رَأَيْتُ [[الْمُعَلِّمِينَ]]",
+            "english": "I saw the teachers."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"I saw your brother\"?",
+          "options": [
+            {
+              "text": "رَأَيْتُ أَخُوكَ",
+              "feedback": "The wāw is for rafʿ, as in جَاءَ أَخُوكَ."
+            },
+            {
+              "text": "رَأَيْتُ أَخِيكَ",
+              "feedback": "The yāʾ is for khafḍ in the five nouns: بِأَخِيكَ."
+            },
+            {
+              "text": "رَأَيْتُ أَخَاكَ",
+              "feedback": "Right. One of the five nouns, with alif for naṣb."
+            }
+          ],
+          "answer": "رَأَيْتُ أَخَاكَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "When something disappears",
+        "say": [
+          "In the five verbs, the nūn was the sign of rafʿ. In naṣb it is dropped, and the dropping is the sign: حَذْفُ النُّونِ.",
+          "The alif you then see after the wāw is only a spelling rule. It is not pronounced and is not a sign."
+        ],
+        "show": [
+          {
+            "arabic": "يَذْهَبُونَ",
+            "english": "they go"
+          },
+          {
+            "arabic": "لَنْ [[يَذْهَبُوا]]",
+            "english": "they will not go"
+          }
+        ],
+        "ask": {
+          "question": "What is the sign of naṣb in لَنْ تَكْتُبِي, \"you (f.) will not write\"?",
+          "options": [
+            {
+              "text": "الكسرة",
+              "feedback": "The kasrah is only there because of the yāʾ. Compare it with تَكْتُبِينَ."
+            },
+            {
+              "text": "حذف النون",
+              "feedback": "Right. It was تَكْتُبِينَ, and the nūn has gone."
+            },
+            {
+              "text": "الياء",
+              "feedback": "The yāʾ is \"you\", the doer. Compare it with تَكْتُبِينَ: what is missing?"
+            }
+          ],
+          "answer": "حذف النون"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "رَأَيْتُ أَبَاكَ وَالطَّالِبَاتِ",
+        "english": "I saw your father and the (female) students.",
+        "parts": [
+          {
+            "question": "Both were seen. So which iʿrāb do both have?",
+            "answer": "Naṣb."
+          },
+          {
+            "question": "What kind of word is أَبَا, and what is its sign?",
+            "answer": "One of the five nouns. Sign: الألف."
+          },
+          {
+            "question": "What kind of word is الطَّالِبَاتِ?",
+            "answer": "A sound feminine plural."
+          },
+          {
+            "question": "So what is its sign of naṣb?",
+            "answer": "الكسرة, in place of the fatḥah."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Five signs show naṣb: fatḥah, alif, kasrah, yāʾ, and dropping the nūn.",
+      "Remember the surprise: the plural in ـَات takes kasrah.",
+      "Alif: the five nouns. Yāʾ: the dual and sound masculine plural. Dropped nūn: the five verbs."
+    ]
+  },
+  "ch3-l3": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "مِنْ, إِلَى and فِي give khafḍ, so you expect a kasrah. Now listen to this."
+        ],
+        "show": [
+          {
+            "arabic": "سَافَرْتُ إِلَى [[مَكَّةَ]]",
+            "english": "I travelled to Makkah."
+          }
+        ],
+        "ask": {
+          "question": "Why does مَكَّةَ end in fatḥah after إِلَى?",
+          "options": [
+            {
+              "text": "It is majrūr, but it shows it with a fatḥah",
+              "feedback": "Yes. إلى always gives khafḍ. Some nouns show khafḍ with fatḥah, and today you will learn which."
+            },
+            {
+              "text": "إِلَى sometimes gives naṣb",
+              "feedback": "No, إلى always gives khafḍ. The unusual thing is the noun, not the particle."
+            },
+            {
+              "text": "It is a mistake",
+              "feedback": "It is correct, and saying مَكَّةِ would be the mistake."
+            }
+          ],
+          "answer": "It is majrūr, but it shows it with a fatḥah"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Kasrah and yāʾ",
+        "say": [
+          "The ordinary sign is the kasrah: in the singular, the broken plural, and the plural in ـَات.",
+          "Yāʾ is the sign in three kinds you already know: the five nouns, the dual and the sound masculine plural."
+        ],
+        "show": [
+          {
+            "arabic": "مَرَرْتُ [[بِالرِّجَالِ]]",
+            "english": "I passed by the men."
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِأَبِيكَ]]",
+            "english": "I passed by your father."
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِالْمُعَلِّمِينَ]]",
+            "english": "I passed by the teachers."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: سَلَّمْتُ عَلَى …, \"I greeted your brother\".",
+          "options": [
+            {
+              "text": "أَخَاكَ",
+              "feedback": "That is naṣb, as in رَأَيْتُ أَخَاكَ. Here على comes before it."
+            },
+            {
+              "text": "أَخُوكَ",
+              "feedback": "That is rafʿ, as in جَاءَ أَخُوكَ."
+            },
+            {
+              "text": "أَخِيكَ",
+              "feedback": "Right. After على the five nouns take yāʾ."
+            }
+          ],
+          "answer": "أَخِيكَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The noun that does not take kasrah",
+        "say": [
+          "Back to مَكَّةَ. A noun like this is called الِاسْمُ الَّذِي لَا يَنْصَرِفُ. It takes no tanwīn, and it shows khafḍ with a fatḥah.",
+          "A name is like this when it is also feminine (مَكَّة، زَيْنَب), foreign (إِبْرَاهِيم), shaped like a verb (أَحْمَد), ends in an added ـَان (عُثْمَان), is a compound (حَضْرَمَوْت), or is altered from another form (عُمَر)."
+        ],
+        "show": [
+          {
+            "arabic": "مَرَرْتُ [[بِإِبْرَاهِيمَ]]",
+            "english": "I passed by Ibrāhīm."
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِمُحَمَّدٍ]]",
+            "english": "I passed by Muḥammad."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"I passed by Aḥmad\"?",
+          "options": [
+            {
+              "text": "مَرَرْتُ بِأَحْمَدُ",
+              "feedback": "Ḍammah is rafʿ. After بِـ it must be khafḍ."
+            },
+            {
+              "text": "مَرَرْتُ بِأَحْمَدَ",
+              "feedback": "Right. أحمد has the shape of a verb, like أَكْتُبُ, so: no tanwīn and no kasrah."
+            },
+            {
+              "text": "مَرَرْتُ بِأَحْمَدٍ",
+              "feedback": "That works for مُحَمَّد. But أحمد is a name shaped like a verb, so it takes neither tanwīn nor kasrah."
+            }
+          ],
+          "answer": "مَرَرْتُ بِأَحْمَدَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "When the kasrah returns",
+        "say": [
+          "Some plurals behave like this too, such as مَسَاجِد. But give them الـ, or put them first in an iḍāfah, and the kasrah comes back."
+        ],
+        "show": [
+          {
+            "arabic": "فِي [[مَسَاجِدَ]]",
+            "english": "in mosques"
+          },
+          {
+            "arabic": "فِي [[الْمَسَاجِدِ]]",
+            "english": "in the mosques"
+          },
+          {
+            "arabic": "فِي [[مَسَاجِدِ]] الْمَدِينَةِ",
+            "english": "in the mosques of the city"
+          }
+        ],
+        "ask": {
+          "question": "Which is correct?",
+          "options": [
+            {
+              "text": "صَلَّيْتُ فِي الْمَسَاجِدِ",
+              "feedback": "Right. The الـ brings the kasrah back."
+            },
+            {
+              "text": "صَلَّيْتُ فِي الْمَسَاجِدَ",
+              "feedback": "Without الـ it would be مَسَاجِدَ. But with الـ the kasrah returns."
+            },
+            {
+              "text": "صَلَّيْتُ فِي مَسَاجِدٍ",
+              "feedback": "مساجد never takes tanwīn."
+            }
+          ],
+          "answer": "صَلَّيْتُ فِي الْمَسَاجِدِ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "ذَهَبْتُ مَعَ أَبِيكَ إِلَى مَكَّةَ",
+        "english": "I went with your father to Makkah.",
+        "parts": [
+          {
+            "question": "What kind of word is أَبِي, and what is its sign of khafḍ?",
+            "answer": "One of the five nouns. Sign: الياء."
+          },
+          {
+            "question": "What gave مَكَّةَ khafḍ?",
+            "answer": "إِلَى."
+          },
+          {
+            "question": "Why is its sign fatḥah?",
+            "answer": "It is a feminine name, so it does not fully decline."
+          },
+          {
+            "question": "You hear a fatḥah. How do you know it is not naṣb?",
+            "answer": "From the word before it. إلى only gives khafḍ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Three signs show khafḍ: kasrah, yāʾ, fatḥah.",
+      "Fatḥah is for nouns that do not fully decline, such as مَكَّةَ and إِبْرَاهِيمَ.",
+      "With الـ or in an iḍāfah, their kasrah returns."
+    ]
+  },
+  "ch3-l4": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Here is a verb before and after لَمْ."
+        ],
+        "show": [
+          {
+            "arabic": "يَدْعُو",
+            "english": "he calls"
+          },
+          {
+            "arabic": "لَمْ [[يَدْعُ]]",
+            "english": "he did not call"
+          }
+        ],
+        "ask": {
+          "question": "What happened to the verb?",
+          "options": [
+            {
+              "text": "It got a sukūn",
+              "feedback": "Look at the last letter now: عُ has a ḍammah. The wāw after it has gone."
+            },
+            {
+              "text": "Nothing",
+              "feedback": "Compare the two endings again. One letter is missing."
+            },
+            {
+              "text": "Its last letter was dropped",
+              "feedback": "Yes. The wāw has gone. Jazm means \"cutting\", and here it really cuts a letter off."
+            }
+          ],
+          "answer": "Its last letter was dropped"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Sukūn, for a healthy ending",
+        "say": [
+          "If the last letter of the verb is an ordinary consonant, jazm shows as a sukūn. Such a verb is called صَحِيحُ الْآخِرِ, \"sound at the end\"."
+        ],
+        "show": [
+          {
+            "arabic": "يَكْتُبُ",
+            "english": "he writes"
+          },
+          {
+            "arabic": "لَمْ [[يَكْتُبْ]]",
+            "english": "he did not write"
+          }
+        ],
+        "ask": {
+          "question": "Which verb will show jazm with a sukūn?",
+          "options": [
+            {
+              "text": "يَخْشَى",
+              "feedback": "It ends in alif, a weak letter, so the letter is dropped: لَمْ يَخْشَ."
+            },
+            {
+              "text": "يَجْلِسُ",
+              "feedback": "Right: لَمْ يَجْلِسْ. The sīn is an ordinary consonant."
+            },
+            {
+              "text": "يَرْمِي",
+              "feedback": "It ends in yāʾ, a weak letter, so the letter is dropped: لَمْ يَرْمِ."
+            }
+          ],
+          "answer": "يَجْلِسُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Dropping a weak letter",
+        "say": [
+          "و، ا and ي are the weak letters. At the end of a verb they already sound silent, so a sukūn would show nothing. Instead the letter is dropped.",
+          "The vowel before it stays, and it tells you which letter was there: ـُ for wāw, ـِ for yāʾ, ـَ for alif."
+        ],
+        "show": [
+          {
+            "arabic": "يَدْعُو ← لَمْ [[يَدْعُ]]",
+            "english": "wāw dropped"
+          },
+          {
+            "arabic": "يَرْمِي ← لَمْ [[يَرْمِ]]",
+            "english": "yāʾ dropped"
+          },
+          {
+            "arabic": "يَخْشَى ← لَمْ [[يَخْشَ]]",
+            "english": "alif dropped"
+          }
+        ],
+        "ask": {
+          "question": "You read لَمْ يَمْشِ. What was the verb before لم?",
+          "options": [
+            {
+              "text": "يَمْشِي",
+              "feedback": "Right. The kasrah left behind points to a yāʾ."
+            },
+            {
+              "text": "يَمْشُو",
+              "feedback": "Then the vowel left behind would be a ḍammah. Look at the شِ."
+            },
+            {
+              "text": "يَمْشِ",
+              "feedback": "A marfūʿ verb would not end like that. A letter has been dropped, and the kasrah tells you which."
+            }
+          ],
+          "answer": "يَمْشِي"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Dropping the nūn",
+        "say": [
+          "The five verbs drop their nūn, just as they did in naṣb. So لَنْ يَكْتُبُوا and لَمْ يَكْتُبُوا look the same at the end. Only the word before tells you which one it is."
+        ],
+        "show": [
+          {
+            "arabic": "لَمْ [[يَذْهَبُوا]]",
+            "english": "they did not go (jazm)"
+          },
+          {
+            "arabic": "لَنْ [[يَذْهَبُوا]]",
+            "english": "they will not go (naṣb)"
+          }
+        ],
+        "ask": {
+          "question": "Which iʿrāb does the verb have in لَمْ تَكْتُبَا?",
+          "options": [
+            {
+              "text": "نصب",
+              "feedback": "It would look the same, but the word before it is لَمْ, not لَنْ."
+            },
+            {
+              "text": "رفع",
+              "feedback": "In rafʿ the nūn would be there: تَكْتُبَانِ."
+            },
+            {
+              "text": "جزم",
+              "feedback": "Right. لم gives jazm, and the sign is the dropped nūn."
+            }
+          ],
+          "answer": "جزم"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "لَمْ يَأْكُلْ زَيْدٌ وَلَمْ يَشْكُ",
+        "english": "Zayd did not eat and did not complain. (from يَأْكُلُ and يَشْكُو)",
+        "parts": [
+          {
+            "question": "How does يَأْكُلُ end, with a sound letter or a weak one?",
+            "answer": "With a lām, which is sound."
+          },
+          {
+            "question": "So what is its sign of jazm?",
+            "answer": "السكون: يَأْكُلْ."
+          },
+          {
+            "question": "How does يَشْكُو end?",
+            "answer": "With a wāw, a weak letter."
+          },
+          {
+            "question": "So what is its sign of jazm?",
+            "answer": "الحذف: the wāw is dropped, and the ḍammah on the ك stays."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Two signs show jazm: sukūn and dropping.",
+      "A sound ending takes sukūn. A weak ending drops its last letter. The five verbs drop their nūn."
+    ]
+  },
+  "ch3-l5": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You have learned many signs. This lesson makes them simpler. Look at one ordinary word going through its changes."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[الرَّجُلُ]]",
+            "english": "rafʿ"
+          },
+          {
+            "arabic": "رَأَيْتُ [[الرَّجُلَ]]",
+            "english": "naṣb"
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِالرَّجُلِ]]",
+            "english": "khafḍ"
+          }
+        ],
+        "ask": {
+          "question": "What pattern do you see?",
+          "options": [
+            {
+              "text": "There is no pattern",
+              "feedback": "Read the three last vowels one after another: ـُ ، ـَ ، ـِ."
+            },
+            {
+              "text": "ḍammah, fatḥah, kasrah",
+              "feedback": "Yes, each iʿrāb with its own vowel. Add sukūn for jazm, and you have the basic rule for half of all the words that change."
+            },
+            {
+              "text": "The letters of the word change",
+              "feedback": "The letters stay the same. Only the last vowel changes."
+            }
+          ],
+          "answer": "ḍammah, fatḥah, kasrah"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Four kinds that use vowels",
+        "say": [
+          "Four kinds of word show iʿrāb with vowels: the singular noun, the broken plural, the plural in ـَات, and the present verb with nothing attached.",
+          "The basic rule for all of them: ḍammah for rafʿ, fatḥah for naṣb, kasrah for khafḍ, sukūn for jazm."
+        ],
+        "ask": {
+          "question": "Which of these shows its iʿrāb with a vowel?",
+          "options": [
+            {
+              "text": "الْأَوْلَادُ",
+              "feedback": "Right. It is a broken plural of وَلَد."
+            },
+            {
+              "text": "الْمُؤْمِنُونَ",
+              "feedback": "A sound masculine plural uses letters: ـُونَ and ـِينَ."
+            },
+            {
+              "text": "الْوَلَدَانِ",
+              "feedback": "A dual uses letters: ـَانِ and ـَيْنِ."
+            }
+          ],
+          "answer": "الْأَوْلَادُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Exactly three exceptions",
+        "say": [
+          "Only three things break the rule, and you have met all of them. The plural in ـَات takes kasrah in naṣb. The noun that does not fully decline takes fatḥah in khafḍ. The verb with a weak ending drops its last letter in jazm."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ [[الْمُسْلِمَاتِ]]",
+            "english": "naṣb with kasrah"
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِأَحْمَدَ]]",
+            "english": "khafḍ with fatḥah"
+          },
+          {
+            "arabic": "لَمْ [[يَدْعُ]]",
+            "english": "jazm by dropping"
+          }
+        ],
+        "ask": {
+          "question": "Which sentence contains an exception?",
+          "options": [
+            {
+              "text": "رَأَيْتُ الرِّجَالَ",
+              "feedback": "Naṣb with fatḥah is the ordinary rule."
+            },
+            {
+              "text": "لَمْ يَكْتُبْ زَيْدٌ",
+              "feedback": "Jazm with sukūn is the ordinary rule."
+            },
+            {
+              "text": "سَافَرْتُ إِلَى مِصْرَ",
+              "feedback": "Right. مِصْرَ, \"Egypt\", is a feminine name, so it shows khafḍ with fatḥah."
+            }
+          ],
+          "answer": "سَافَرْتُ إِلَى مِصْرَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَتَبَتْ زَيْنَبُ الْكَلِمَاتِ فِي الدَّفْتَرِ",
+        "english": "Zaynab wrote the words in the notebook.",
+        "parts": [
+          {
+            "question": "زَيْنَبُ is the doer. Is its sign ordinary?",
+            "answer": "Yes. Rafʿ with ḍammah. (It has no tanwīn because it does not fully decline.)"
+          },
+          {
+            "question": "الْكَلِمَاتِ is what she wrote, so naṣb. Is its sign ordinary?",
+            "answer": "No. It is a plural in ـَات, so naṣb shows as kasrah: the first exception."
+          },
+          {
+            "question": "And الدَّفْتَرِ after فِي?",
+            "answer": "Ordinary: khafḍ with kasrah."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Vowels are used by the singular, the broken plural, the plural in ـَات, and the present verb with nothing attached.",
+      "The rule: ḍammah, fatḥah, kasrah, sukūn.",
+      "Three exceptions: ـَات in naṣb, the non-declining noun in khafḍ, the weak verb in jazm."
+    ]
+  },
+  "ch3-l6": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "The other half of the words change by letters. Here is the clearest of them."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[أَبُوكَ]]",
+            "english": "rafʿ"
+          },
+          {
+            "arabic": "رَأَيْتُ [[أَبَاكَ]]",
+            "english": "naṣb"
+          },
+          {
+            "arabic": "مَرَرْتُ [[بِأَبِيكَ]]",
+            "english": "khafḍ"
+          }
+        ],
+        "ask": {
+          "question": "How are و ، ا ، ي connected to ḍammah, fatḥah and kasrah?",
+          "options": [
+            {
+              "text": "They are the same letter written differently",
+              "feedback": "They are three different letters. Listen to the sound each one makes."
+            },
+            {
+              "text": "Each letter is the long form of its vowel",
+              "feedback": "Yes: u–ū, a–ā, i–ī. So the five nouns follow the ordinary pattern with stretched vowels."
+            },
+            {
+              "text": "They are not connected",
+              "feedback": "Say them slowly: أَبُـ is u, أَبَا is ā, أَبِي is ī."
+            }
+          ],
+          "answer": "Each letter is the long form of its vowel"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The dual and the sound masculine plural",
+        "say": [
+          "Both have only two forms, not three. The dual has alif for rafʿ. The plural has wāw for rafʿ. Then both use yāʾ for naṣb and for khafḍ.",
+          "So a yāʾ alone does not tell you which iʿrāb it is. You must look for the عامل."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ الطَّالِبَانِ ، رَأَيْتُ الطَّالِبَيْنِ ، مَعَ الطَّالِبَيْنِ",
+            "english": "two students"
+          },
+          {
+            "arabic": "جَاءَ الْمُسْلِمُونَ ، رَأَيْتُ الْمُسْلِمِينَ ، مَعَ الْمُسْلِمِينَ",
+            "english": "Muslims"
+          }
+        ],
+        "ask": {
+          "question": "What is the iʿrāb of الْمُعَلِّمِينَ in كَتَبْتُ إِلَى الْمُعَلِّمِينَ?",
+          "options": [
+            {
+              "text": "خفض",
+              "feedback": "Right. إلى came before it."
+            },
+            {
+              "text": "نصب",
+              "feedback": "The yāʾ could mean naṣb, but the word before it is إلى, which gives khafḍ."
+            },
+            {
+              "text": "رفع",
+              "feedback": "For rafʿ it would be الْمُعَلِّمُونَ."
+            }
+          ],
+          "answer": "خفض"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The five verbs",
+        "say": [
+          "These are the present verbs that end in ـَانِ, ـُونَ or ـِينَ. They keep the nūn in rafʿ, and drop it in both naṣb and jazm.",
+          "It is the same idea again: two of the three look alike, so look at the word before."
+        ],
+        "show": [
+          {
+            "arabic": "تَكْتُبُونَ",
+            "english": "you all write"
+          },
+          {
+            "arabic": "لَنْ [[تَكْتُبُوا]]",
+            "english": "you all will not write"
+          },
+          {
+            "arabic": "لَمْ [[تَكْتُبُوا]]",
+            "english": "you all did not write"
+          }
+        ],
+        "ask": {
+          "question": "Which one is correct?",
+          "options": [
+            {
+              "text": "لَمْ يَذْهَبَانِ",
+              "feedback": "The nūn is the sign of rafʿ. After لم it must go."
+            },
+            {
+              "text": "لَمْ يَذْهَبْ هُمَا",
+              "feedback": "The alif in يَذْهَبَا already means \"they two\"."
+            },
+            {
+              "text": "لَمْ يَذْهَبَا",
+              "feedback": "Right. \"The two of them did not go\", with the nūn dropped."
+            }
+          ],
+          "answer": "لَمْ يَذْهَبَا"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "رَأَيْتُ أَخَاكَ مَعَ الْمُسَافِرِينَ",
+        "english": "I saw your brother with the travellers.",
+        "parts": [
+          {
+            "question": "Which kind is أَخَا, and what does the alif tell you?",
+            "answer": "One of the five nouns. Alif means naṣb."
+          },
+          {
+            "question": "Do you need to check the عامل for أَخَاكَ?",
+            "answer": "No. In the five nouns each letter belongs to only one iʿrāb."
+          },
+          {
+            "question": "Which kind is الْمُسَافِرِينَ, and what does the yāʾ tell you?",
+            "answer": "A sound masculine plural. Yāʾ means naṣb or khafḍ."
+          },
+          {
+            "question": "So how do you decide?",
+            "answer": "مَعَ comes before it, and the noun after مع has khafḍ."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "Four kinds change by letters: the dual, the sound masculine plural, the five nouns, the five verbs.",
+      "The five nouns: wāw, alif, yāʾ, one for each.",
+      "In the other three, two forms look alike, so look for the عامل."
+    ]
+  }
+}

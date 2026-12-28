@@ -25,3 +25,16 @@ export function ArabicInline({ children, className = '' }: { children: ReactNode
     </span>
   )
 }
+
+/** English text with Arabic words in it. The Arabic is set larger, so that its vowel marks can be read. */
+export function MixedText({ children }: { children: string }) {
+  return children.split(/([\u0600-\u06FF](?:[\u0600-\u06FF\s]*[\u0600-\u06FF])?)/).map((piece, i) =>
+    i % 2 === 1 ? (
+      <ArabicInline key={i} className="text-[1.25em] leading-none">
+        {piece}
+      </ArabicInline>
+    ) : (
+      piece
+    ),
+  )
+}

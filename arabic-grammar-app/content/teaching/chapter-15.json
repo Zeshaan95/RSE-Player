@@ -1,0 +1,172 @@
+{
+  "mafulbih-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Two names and one verb."
+        ],
+        "show": [
+          {
+            "arabic": "أَكْرَمَ [[زَيْدًا]] خَالِدٌ",
+            "english": "?"
+          }
+        ],
+        "ask": {
+          "question": "Who was honoured?",
+          "options": [
+            {
+              "text": "خَالِد",
+              "feedback": "Look at the endings. خَالِدٌ is marfūʿ, so he is the doer."
+            },
+            {
+              "text": "You cannot tell",
+              "feedback": "The order may mislead you, but the endings do not."
+            },
+            {
+              "text": "زَيْد",
+              "feedback": "Yes. The fatḥah marks him as the one who received the action, although he comes first."
+            }
+          ],
+          "answer": "زَيْد"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The one the action falls on",
+        "say": [
+          "The مَفْعُولٌ بِهِ is a manṣūb noun that the action happens to. Ask \"what?\" or \"whom?\" after the verb and its doer."
+        ],
+        "show": [
+          {
+            "arabic": "رَكِبْتُ [[الْفَرَسَ]]",
+            "english": "I rode… what? the horse."
+          },
+          {
+            "arabic": "رَأَيْتُ [[الْمُسْلِمِينَ]]",
+            "english": "I saw… whom? the Muslims."
+          }
+        ],
+        "ask": {
+          "question": "Which sentence has an object?",
+          "options": [
+            {
+              "text": "خَرَجَ زَيْدٌ مِنَ الْبَيْتِ",
+              "feedback": "الْبَيْتِ follows مِنْ and has khafḍ. It is not an object."
+            },
+            {
+              "text": "فَتَحَ زَيْدٌ الْبَابَ",
+              "feedback": "Right. Opened what? The door."
+            },
+            {
+              "text": "جَلَسَ زَيْدٌ",
+              "feedback": "You cannot ask \"sat what?\" This verb stays with its doer."
+            }
+          ],
+          "answer": "فَتَحَ زَيْدٌ الْبَابَ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "When the object is a pronoun",
+        "say": [
+          "A pronoun can be joined to the end of the verb. Compare the two carefully. In the first the تُ is the doer. In the second the ـنِي is the object."
+        ],
+        "show": [
+          {
+            "arabic": "[[ضَرَبْتُ]]",
+            "english": "I struck."
+          },
+          {
+            "arabic": "[[ضَرَبَنِي]]",
+            "english": "He struck me."
+          }
+        ],
+        "ask": {
+          "question": "What does سَأَلَكَ mean?",
+          "options": [
+            {
+              "text": "He asked you",
+              "feedback": "Right. كَ is the object, and the doer is a hidden هو."
+            },
+            {
+              "text": "You asked",
+              "feedback": "That is سَأَلْتَ, with the pronoun of the doer."
+            },
+            {
+              "text": "I asked you",
+              "feedback": "That is سَأَلْتُكَ. Here there is no تُ."
+            }
+          ],
+          "answer": "He asked you"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "When the pronoun comes first",
+        "say": [
+          "A joined pronoun cannot begin a sentence. So when the object comes before the verb, Arabic uses إِيَّا with the pronoun.",
+          "You say this in every prayer. Putting the object first gives the meaning \"only\": You alone."
+        ],
+        "show": [
+          {
+            "arabic": "نَعْبُدُكَ",
+            "english": "We worship You."
+          },
+          {
+            "arabic": "[[إِيَّاكَ]] نَعْبُدُ",
+            "english": "You alone we worship."
+          }
+        ],
+        "ask": {
+          "question": "In إِيَّاكَ نَسْتَعِينُ, what is إِيَّاكَ?",
+          "options": [
+            {
+              "text": "The doer",
+              "feedback": "The doer is \"we\", a hidden نَحْنُ in the verb."
+            },
+            {
+              "text": "The mubtadaʾ",
+              "feedback": "إيّا is a form for objects. As a mubtadaʾ you would use أَنْتَ."
+            },
+            {
+              "text": "The object, placed first",
+              "feedback": "Right: \"You alone we ask for help.\""
+            }
+          ],
+          "answer": "The object, placed first"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "عَلَّمَنِي أَبُوكَ الْقُرْآنَ",
+        "english": "Your father taught me the Qurʾān.",
+        "parts": [
+          {
+            "question": "Who did the teaching?",
+            "answer": "أَبُوكَ. It has the wāw of rafʿ, so it is the doer."
+          },
+          {
+            "question": "Who was taught?",
+            "answer": "\"Me\", the yāʾ in ـنِي. An object, in the place of naṣb."
+          },
+          {
+            "question": "Taught what?",
+            "answer": "الْقُرْآنَ, a second object, manṣūb with fatḥah."
+          },
+          {
+            "question": "The doer comes after a pronoun object here. Is that a problem?",
+            "answer": "No. The endings make the roles clear."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The object is the manṣūb noun that the action falls on. Ask \"what?\" or \"whom?\".",
+      "As a pronoun it is joined to the verb (ضَرَبَنِي) or separate (إِيَّاكَ).",
+      "إِيَّا first gives the meaning \"only\"."
+    ]
+  }
+}

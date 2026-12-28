@@ -1,0 +1,171 @@
+{
+  "atf-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "One verb, two people."
+        ],
+        "show": [
+          {
+            "arabic": "رَأَيْتُ زَيْدًا [[وَخَالِدًا]]",
+            "english": "I saw Zayd and Khālid."
+          }
+        ],
+        "ask": {
+          "question": "Why does خَالِدًا have a fatḥah?",
+          "options": [
+            {
+              "text": "Names always take fatḥah",
+              "feedback": "You have seen خَالِدٌ and خَالِدٍ too."
+            },
+            {
+              "text": "It is joined to زَيْدًا, so it takes the same iʿrāb",
+              "feedback": "Yes. The wāw passes on what the first word has."
+            },
+            {
+              "text": "The wāw gives naṣb",
+              "feedback": "Then what about جَاءَ زَيْدٌ وَخَالِدٌ? The same wāw, but now rafʿ. It only passes on."
+            }
+          ],
+          "answer": "It is joined to زَيْدًا, so it takes the same iʿrāb"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Order and time",
+        "say": [
+          "وَ joins without telling you who was first. فَـ means \"then, right away\". ثُمَّ means \"then, after a while\"."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ زَيْدٌ [[وَخَالِدٌ]]",
+            "english": "Zayd and Khālid came. (in any order)"
+          },
+          {
+            "arabic": "جَاءَ زَيْدٌ [[فَخَالِدٌ]]",
+            "english": "Zayd came, and Khālid straight after."
+          },
+          {
+            "arabic": "جَاءَ زَيْدٌ ثُمَّ [[خَالِدٌ]]",
+            "english": "Zayd came, and later Khālid."
+          }
+        ],
+        "ask": {
+          "question": "You hear جَاءَ زَيْدٌ وَخَالِدٌ. Who came first?",
+          "options": [
+            {
+              "text": "It does not say",
+              "feedback": "Right. The wāw only joins."
+            },
+            {
+              "text": "زيد",
+              "feedback": "He is mentioned first, but the wāw does not promise any order. For that you need فَـ or ثُمَّ."
+            },
+            {
+              "text": "خالد",
+              "feedback": "Nothing says so."
+            }
+          ],
+          "answer": "It does not say"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Choosing and correcting",
+        "say": [
+          "أَوْ and إِمَّا offer a choice. أَمْ is for a choice in a question. بَلْ turns away from what you just said: \"no, rather…\". لَا denies the second, and لَكِنْ affirms the second after a denial."
+        ],
+        "show": [
+          {
+            "arabic": "خُذْ كِتَابًا أَوْ [[قَلَمًا]]",
+            "english": "Take a book or a pen."
+          },
+          {
+            "arabic": "جَاءَ زَيْدٌ لَا [[خَالِدٌ]]",
+            "english": "Zayd came, not Khālid."
+          }
+        ],
+        "ask": {
+          "question": "You said the wrong name and want to correct it. Which particle?",
+          "options": [
+            {
+              "text": "أَوْ",
+              "feedback": "That means you are not sure, or are offering a choice."
+            },
+            {
+              "text": "ثُمَّ",
+              "feedback": "That means both came, one after the other."
+            },
+            {
+              "text": "بَلْ",
+              "feedback": "Right: جَاءَ زَيْدٌ بَلْ خَالِدٌ, \"Zayd came. No, Khālid.\""
+            }
+          ],
+          "answer": "بَلْ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Verbs can be joined too",
+        "say": [
+          "The rule covers all four kinds of iʿrāb, so it includes jazm. A verb joined to a majzūm verb is majzūm."
+        ],
+        "show": [
+          {
+            "arabic": "لَمْ يَأْكُلْ [[وَيَشْرَبْ]]",
+            "english": "He did not eat and drink."
+          }
+        ],
+        "ask": {
+          "question": "Complete it: مَرَرْتُ بِزَيْدٍ وَ…",
+          "options": [
+            {
+              "text": "أَخَاكَ",
+              "feedback": "That is naṣb. What does زَيْدٍ have?"
+            },
+            {
+              "text": "أَخِيكَ",
+              "feedback": "Right. زَيْدٍ has khafḍ, and the five nouns show that with yāʾ."
+            },
+            {
+              "text": "أَخُوكَ",
+              "feedback": "It must follow زَيْدٍ, which has khafḍ."
+            }
+          ],
+          "answer": "أَخِيكَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "قَرَأْتُ كِتَابًا وَرِسَالَةً ثُمَّ خَرَجَ زَيْدٌ وَالطَّالِبَانِ",
+        "english": "I read a book and a letter. Then Zayd and the two students went out.",
+        "parts": [
+          {
+            "question": "What is رِسَالَةً joined to, and what does it take from it?",
+            "answer": "To كِتَابًا. Naṣb."
+          },
+          {
+            "question": "Which came first, the reading or the going out?",
+            "answer": "The reading. ثُمَّ tells you."
+          },
+          {
+            "question": "What is الطَّالِبَانِ joined to?",
+            "answer": "زَيْدٌ, so it is marfūʿ."
+          },
+          {
+            "question": "Its sign is not the same as زَيْدٌ. Is that a problem?",
+            "answer": "No. The iʿrāb is the same. Each word shows it with its own sign."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A joined word takes the iʿrāb of the word before the particle.",
+      "The ten particles differ only in meaning.",
+      "وَ gives no order, فَـ is right after, ثُمَّ is later."
+    ]
+  }
+}

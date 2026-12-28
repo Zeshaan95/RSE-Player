@@ -1,0 +1,161 @@
+{
+  "hal-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "\"Zayd came.\" The sentence is complete. But you can still ask one more thing."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ زَيْدٌ [[رَاكِبًا]]",
+            "english": "Zayd came riding."
+          }
+        ],
+        "ask": {
+          "question": "Which question does رَاكِبًا answer?",
+          "options": [
+            {
+              "text": "Why did he come?",
+              "feedback": "It gives no reason. It shows him on his mount."
+            },
+            {
+              "text": "When did he come?",
+              "feedback": "It does not mention a time."
+            },
+            {
+              "text": "In what state was he?",
+              "feedback": "Yes. This is the حَال, \"state\". It shows the person at the moment of the action."
+            }
+          ],
+          "answer": "In what state was he?"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Who is it about?",
+        "say": [
+          "The ḥāl can show the state of the doer or of the object. The meaning tells you which."
+        ],
+        "show": [
+          {
+            "arabic": "دَخَلَ الطَّالِبُ [[مُبْتَسِمًا]]",
+            "english": "The student came in smiling. (the doer)"
+          },
+          {
+            "arabic": "شَرِبْتُ الْمَاءَ [[بَارِدًا]]",
+            "english": "I drank the water cold. (the object)"
+          }
+        ],
+        "ask": {
+          "question": "Whose state is it in رَكِبْتُ الْفَرَسَ مُسْرَجًا, \"I rode the horse saddled\"?",
+          "options": [
+            {
+              "text": "Nobody's",
+              "feedback": "It describes something that was in that state when I rode."
+            },
+            {
+              "text": "The horse's",
+              "feedback": "Right. The horse was saddled, not the rider."
+            },
+            {
+              "text": "The rider's",
+              "feedback": "A person is not saddled."
+            }
+          ],
+          "answer": "The horse's"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Not a description",
+        "say": [
+          "A naʿt matches its noun. The ḥāl does not: it is indefinite, while the person it is about is definite. That difference is how you tell them apart."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ زَيْدٌ [[الرَّاكِبُ]]",
+            "english": "Zayd the rider came. (naʿt)"
+          },
+          {
+            "arabic": "جَاءَ زَيْدٌ [[رَاكِبًا]]",
+            "english": "Zayd came riding. (ḥāl)"
+          }
+        ],
+        "ask": {
+          "question": "Which sentence has a ḥāl?",
+          "options": [
+            {
+              "text": "رَجَعَ الرَّجُلُ حَزِينًا",
+              "feedback": "Right: \"The man returned sad.\" Definite, then indefinite and manṣūb."
+            },
+            {
+              "text": "رَجَعَ الرَّجُلُ الْحَزِينُ",
+              "feedback": "\"The sad man returned.\" They match, so it is a naʿt."
+            },
+            {
+              "text": "الرَّجُلُ حَزِينٌ",
+              "feedback": "\"The man is sad.\" This is news, a khabar."
+            }
+          ],
+          "answer": "رَجَعَ الرَّجُلُ حَزِينًا"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "After the sentence is complete",
+        "say": [
+          "The matn gives three conditions: the ḥāl is indefinite, it comes after a complete sentence, and its owner is definite."
+        ],
+        "ask": {
+          "question": "Why is حَزِينًا not a ḥāl in كَانَ زَيْدٌ حَزِينًا?",
+          "options": [
+            {
+              "text": "It is definite",
+              "feedback": "It has tanwīn, so it is indefinite."
+            },
+            {
+              "text": "Zayd is indefinite",
+              "feedback": "A name is definite."
+            },
+            {
+              "text": "The sentence is not complete without it",
+              "feedback": "Right. \"Zayd was…\" needs it. It is the khabar of كان."
+            }
+          ],
+          "answer": "The sentence is not complete without it"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "رَجَعَ الْمُسْلِمُونَ مَسْرُورِينَ",
+        "english": "The Muslims returned happy.",
+        "parts": [
+          {
+            "question": "Is رَجَعَ الْمُسْلِمُونَ complete?",
+            "answer": "Yes. A verb and its doer."
+          },
+          {
+            "question": "What does مَسْرُورِينَ tell you?",
+            "answer": "The state they were in when they returned."
+          },
+          {
+            "question": "Is it definite or indefinite? And its owner?",
+            "answer": "It is indefinite, and الْمُسْلِمُونَ is definite. So it is a ḥāl."
+          },
+          {
+            "question": "What is its sign of naṣb?",
+            "answer": "The yāʾ, because it is a sound masculine plural."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The ḥāl answers \"in what state?\".",
+      "It is manṣūb and indefinite, comes after a complete sentence, and its owner is definite.",
+      "If it matches its noun in الـ, it is a naʿt, not a ḥāl."
+    ]
+  }
+}

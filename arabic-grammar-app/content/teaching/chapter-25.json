@@ -1,0 +1,345 @@
+{
+  "makhfudat-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "You are near the end of the book. Three words here have khafḍ."
+        ],
+        "show": [
+          {
+            "arabic": "مَرَرْتُ [[بِغُلَامِ زَيْدٍ الْكَرِيمِ]]",
+            "english": "I passed by the servant of Zayd the generous."
+          }
+        ],
+        "ask": {
+          "question": "Do all three have it for the same reason?",
+          "options": [
+            {
+              "text": "No, each has its own reason",
+              "feedback": "Yes. One follows a particle, one is joined to a noun, and one is a follower. These are the only three reasons in Arabic."
+            },
+            {
+              "text": "Yes, because of بِـ",
+              "feedback": "بِـ gave khafḍ to غُلَامِ. But why does زَيْدٍ have it?"
+            },
+            {
+              "text": "They have no reason",
+              "feedback": "Every ending has a reason. Look at what comes before each word."
+            }
+          ],
+          "answer": "No, each has its own reason"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The particles you know",
+        "say": [
+          "You met this list in the second lesson of the book. There you used it to recognise a noun. Here you use it to explain an ending. The oath particles belong to it too."
+        ],
+        "show": [
+          {
+            "arabic": "خَرَجْتُ مِنَ [[الْبَيْتِ]]",
+            "english": "I went out of the house."
+          },
+          {
+            "arabic": "[[وَاللَّهِ]]",
+            "english": "By Allah!"
+          }
+        ],
+        "ask": {
+          "question": "Why is زَيْدٍ majrūr in الْكِتَابُ لِزَيْدٍ, \"The book belongs to Zayd\"?",
+          "options": [
+            {
+              "text": "It is the khabar",
+              "feedback": "The khabar is the whole phrase لِزَيْدٍ. The ending of زيد itself comes from the lām."
+            },
+            {
+              "text": "It is a name",
+              "feedback": "Names take every ending. Look before it."
+            },
+            {
+              "text": "The lām before it",
+              "feedback": "Right. لِـ is a particle of khafḍ."
+            }
+          ],
+          "answer": "The lām before it"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Three new ones",
+        "say": [
+          "مُذْ and مُنْذُ mean \"since\" or \"for\", and are used with time. And there is a wāw that stands in for رُبَّ, \"many a…\". Poets love it."
+        ],
+        "show": [
+          {
+            "arabic": "مَا رَأَيْتُهُ مُنْذُ [[يَوْمَيْنِ]]",
+            "english": "I have not seen him for two days."
+          },
+          {
+            "arabic": "[[وَلَيْلٍ]] كَمَوْجِ الْبَحْرِ",
+            "english": "Many a night like the waves of the sea (Imruʾ al-Qays)"
+          }
+        ],
+        "ask": {
+          "question": "What is the sign of khafḍ in مُنْذُ يَوْمَيْنِ?",
+          "options": [
+            {
+              "text": "الفتحة",
+              "feedback": "The fatḥah is on the mīm, before the yāʾ."
+            },
+            {
+              "text": "الياء",
+              "feedback": "Right. It is a dual."
+            },
+            {
+              "text": "الكسرة",
+              "feedback": "The kasrah is on the nūn. In the dual the sign is the letter before it."
+            }
+          ],
+          "answer": "الياء"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The follower",
+        "say": [
+          "The third reason is one you know well. A description, a joined word, an emphasis or a substitute copies the word before it, and here that word has khafḍ."
+        ],
+        "show": [
+          {
+            "arabic": "مَرَرْتُ بِزَيْدٍ [[الْكَرِيمِ]]",
+            "english": "a description"
+          },
+          {
+            "arabic": "مَرَرْتُ بِزَيْدٍ [[وَخَالِدٍ]]",
+            "english": "a joined word"
+          }
+        ],
+        "ask": {
+          "question": "Why is خَالِدٍ majrūr in سَلَّمْتُ عَلَى زَيْدٍ وَخَالِدٍ?",
+          "options": [
+            {
+              "text": "It follows زَيْدٍ",
+              "feedback": "Right. It is joined to a word that has khafḍ."
+            },
+            {
+              "text": "The wāw is a particle of khafḍ here",
+              "feedback": "That is the wāw of an oath or of رُبَّ. This one only joins."
+            },
+            {
+              "text": "It is in iḍāfah",
+              "feedback": "No noun is joined to it. Look at the wāw."
+            }
+          ],
+          "answer": "It follows زَيْدٍ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَتَبْتُ بِالْقَلَمِ الْجَدِيدِ مُنْذُ سَاعَتَيْنِ",
+        "english": "I have been writing with the new pen for two hours.",
+        "parts": [
+          {
+            "question": "Which reason explains الْقَلَمِ?",
+            "answer": "A particle: بِـ."
+          },
+          {
+            "question": "Which reason explains الْجَدِيدِ?",
+            "answer": "It is a follower. It describes الْقَلَمِ."
+          },
+          {
+            "question": "Which reason explains سَاعَتَيْنِ?",
+            "answer": "A particle: مُنْذُ."
+          },
+          {
+            "question": "What is its sign?",
+            "answer": "The yāʾ, because it is dual."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "There are only three reasons for khafḍ: a particle, an iḍāfah, or following a word that has it.",
+      "The particles are those from the second lesson, with مُذْ، مُنْذُ and the wāw of رُبَّ added."
+    ]
+  },
+  "makhfudat-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Arabic has no word for \"of\" here."
+        ],
+        "show": [
+          {
+            "arabic": "غُلَامُ زَيْدٍ",
+            "english": "the servant of Zayd"
+          }
+        ],
+        "ask": {
+          "question": "What shows you that the two nouns belong together?",
+          "options": [
+            {
+              "text": "A hidden verb",
+              "feedback": "There is no action here. Look at the two endings."
+            },
+            {
+              "text": "Only the word order",
+              "feedback": "The order matters, but listen to the endings too."
+            },
+            {
+              "text": "The first lost its tanwīn, and the second has khafḍ",
+              "feedback": "Yes: غُلَامٌ became غُلَامُ, and زَيْدٍ took kasrah. This is iḍāfah."
+            }
+          ],
+          "answer": "The first lost its tanwīn, and the second has khafḍ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Two halves, two rules",
+        "say": [
+          "The first half is free: it takes whatever ending the sentence needs. The second half is always majrūr.",
+          "The first half never has tanwīn, and normally no الـ. In a dual or a sound masculine plural it loses its nūn as well."
+        ],
+        "show": [
+          {
+            "arabic": "جَاءَ [[غُلَامُ]] زَيْدٍ",
+            "english": "rafʿ"
+          },
+          {
+            "arabic": "رَأَيْتُ [[غُلَامَ]] زَيْدٍ",
+            "english": "naṣb"
+          },
+          {
+            "arabic": "[[مُسْلِمُو]] الْهِنْدِ",
+            "english": "the Muslims of India: the nūn is gone"
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"I read the teacher's book\"?",
+          "options": [
+            {
+              "text": "قَرَأْتُ كِتَابَ الْمُعَلِّمَ",
+              "feedback": "The first half is right. But the fatḥah of the object belongs to it alone. The teacher is the second half."
+            },
+            {
+              "text": "قَرَأْتُ كِتَابَ الْمُعَلِّمِ",
+              "feedback": "Right. The first is the object, and the second has khafḍ."
+            },
+            {
+              "text": "قَرَأْتُ كِتَابًا الْمُعَلِّمِ",
+              "feedback": "The first half cannot keep its tanwīn."
+            }
+          ],
+          "answer": "قَرَأْتُ كِتَابَ الْمُعَلِّمِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "\"For\" or \"of\"?",
+        "say": [
+          "Every iḍāfah hides a small word. In غُلَامُ زَيْدٍ it is لِـ: a servant belonging to Zayd. In خَاتَمُ حَدِيدٍ it is مِنْ: a ring made of iron.",
+          "A test for the second kind: can you say that the first is the second? \"The ring is iron.\" Yes. \"The servant is Zayd\"? No."
+        ],
+        "show": [
+          {
+            "arabic": "بَابُ [[الْبَيْتِ]]",
+            "english": "the door of the house (لِـ)"
+          },
+          {
+            "arabic": "ثَوْبُ [[حَرِيرٍ]]",
+            "english": "a garment of silk (مِنْ)"
+          }
+        ],
+        "ask": {
+          "question": "Which small word is hidden in كَأْسُ زُجَاجٍ, \"a cup of glass\"?",
+          "options": [
+            {
+              "text": "مِنْ",
+              "feedback": "Right. The cup is glass."
+            },
+            {
+              "text": "لِـ",
+              "feedback": "Does the cup belong to the glass, or is it made of it?"
+            },
+            {
+              "text": "فِي",
+              "feedback": "The matn mentions two. Ask what the cup is made of."
+            }
+          ],
+          "answer": "مِنْ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Recognising it quickly",
+        "say": [
+          "When you see a noun without tanwīn and without الـ, followed by a noun with khafḍ, suspect an iḍāfah. It can also run in a chain."
+        ],
+        "show": [
+          {
+            "arabic": "بَابُ [[بَيْتِ]] [[زَيْدٍ]]",
+            "english": "the door of Zayd's house"
+          }
+        ],
+        "ask": {
+          "question": "In بَابُ بَيْتِ زَيْدٍ, why does بَيْتِ have khafḍ but no tanwīn?",
+          "options": [
+            {
+              "text": "Because بَيْت does not fully decline",
+              "feedback": "You can say بَيْتٌ and فِي بَيْتٍ, so it does."
+            },
+            {
+              "text": "Because it is definite",
+              "feedback": "That is true, but the reason lies in its place between the two others."
+            },
+            {
+              "text": "It is the second half for بَاب, and the first half for زَيْد",
+              "feedback": "Right. It has both jobs, so it follows both rules."
+            }
+          ],
+          "answer": "It is the second half for بَاب, and the first half for زَيْد"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "خَاتَمُ أَبِيكَ خَاتَمُ فِضَّةٍ",
+        "english": "Your father's ring is a ring of silver.",
+        "parts": [
+          {
+            "question": "Find the first iḍāfah.",
+            "answer": "خَاتَمُ أَبِيكَ."
+          },
+          {
+            "question": "Which small word is hidden in it?",
+            "answer": "لِـ. The ring belongs to your father."
+          },
+          {
+            "question": "Why the yāʾ in أَبِي?",
+            "answer": "It is the second half, so khafḍ, and it is one of the five nouns."
+          },
+          {
+            "question": "Find the second iḍāfah and its hidden word.",
+            "answer": "خَاتَمُ فِضَّةٍ, with مِنْ. The ring is silver."
+          },
+          {
+            "question": "Why are both خَاتَمُ marfūʿ?",
+            "answer": "The first is the mubtadaʾ and the second is the khabar. You have just used most of the book in one sentence."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "In an iḍāfah the first noun loses its tanwīn, and the second always has khafḍ.",
+      "The first noun takes the ending its place in the sentence needs.",
+      "A hidden لِـ shows belonging. A hidden مِنْ shows what it is made of."
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "ch5-l1": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Who did it? Read these two sentences. Both mean that Khālid helped Zayd."
+        ],
+        "show": [
+          {
+            "arabic": "نَصَرَ خَالِدٌ زَيْدًا",
+            "english": "Khālid helped Zayd."
+          },
+          {
+            "arabic": "نَصَرَ زَيْدًا خَالِدٌ",
+            "english": "Khālid helped Zayd."
+          }
+        ],
+        "ask": {
+          "question": "The order changed. How do you still know who helped?",
+          "options": [
+            {
+              "text": "By the ḍammah on خَالِدٌ",
+              "feedback": "Yes. The doer is marfūʿ, wherever it stands after the verb. The ending tells you, not the order."
+            },
+            {
+              "text": "The first name is always the doer",
+              "feedback": "In the second sentence زيد comes first, but he is the one who was helped."
+            },
+            {
+              "text": "You cannot know",
+              "feedback": "Listen to the endings: خَالِدٌ and زَيْدًا."
+            }
+          ],
+          "answer": "By the ḍammah on خَالِدٌ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "Three things make a fāʿil",
+        "say": [
+          "It is a noun. It is marfūʿ. And its verb is mentioned before it.",
+          "The third point matters. In زَيْدٌ قَامَ the noun is first, so we no longer call زَيْدٌ the fāʿil. He is the mubtadaʾ, and the doer is a pronoun hidden in the verb."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ [[زَيْدٌ]]",
+            "english": "fāʿil"
+          },
+          {
+            "arabic": "[[زَيْدٌ]] قَامَ",
+            "english": "mubtadaʾ"
+          }
+        ],
+        "ask": {
+          "question": "In which sentence is الطَّالِبُ the fāʿil?",
+          "options": [
+            {
+              "text": "الطَّالِبُ حَضَرَ",
+              "feedback": "He did attend, but the verb comes after him. Grammatically he is the mubtadaʾ."
+            },
+            {
+              "text": "رَأَيْتُ الطَّالِبَ",
+              "feedback": "He was seen, and he has a fatḥah."
+            },
+            {
+              "text": "حَضَرَ الطَّالِبُ",
+              "feedback": "Right. Its verb comes before it."
+            }
+          ],
+          "answer": "حَضَرَ الطَّالِبُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The sign depends on the noun",
+        "say": [
+          "The many examples in the matn are a revision in disguise. Each doer shows rafʿ in its own way."
+        ],
+        "show": [
+          {
+            "arabic": "قَامَ [[الرِّجَالُ]]",
+            "english": "ḍammah"
+          },
+          {
+            "arabic": "قَامَ [[الزَّيْدَانِ]]",
+            "english": "alif"
+          },
+          {
+            "arabic": "قَامَ [[الزَّيْدُونَ]]",
+            "english": "wāw"
+          },
+          {
+            "arabic": "قَامَ [[غُلَامِي]]",
+            "english": "ḍammah, estimated"
+          }
+        ],
+        "ask": {
+          "question": "What is the sign of rafʿ in قَامَ أَخُوكَ?",
+          "options": [
+            {
+              "text": "الفتحة",
+              "feedback": "That vowel belongs to the ك, \"your\"."
+            },
+            {
+              "text": "الواو",
+              "feedback": "Right. One of the five nouns."
+            },
+            {
+              "text": "الضمة",
+              "feedback": "That is for an ordinary singular. أخوك is one of the five nouns."
+            }
+          ],
+          "answer": "الواو"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The verb does not count",
+        "say": [
+          "Look at the verb when there are two or many doers. It stays singular. But if the doer is feminine, the verb shows it with a tāʾ."
+        ],
+        "show": [
+          {
+            "arabic": "[[قَامَ]] الرِّجَالُ",
+            "english": "The men stood."
+          },
+          {
+            "arabic": "[[قَامَتْ]] هِنْدٌ",
+            "english": "Hind stood."
+          }
+        ],
+        "ask": {
+          "question": "How do you say \"The teachers came\"?",
+          "options": [
+            {
+              "text": "جَاءَ الْمُعَلِّمُونَ",
+              "feedback": "Right. A singular verb, then the plural doer."
+            },
+            {
+              "text": "جَاءُوا الْمُعَلِّمُونَ",
+              "feedback": "The wāw already means \"they\", so the verb would have two doers. Before a visible doer it stays singular."
+            },
+            {
+              "text": "جَاءَ الْمُعَلِّمِينَ",
+              "feedback": "The yāʾ is for naṣb and khafḍ. A doer needs rafʿ."
+            }
+          ],
+          "answer": "جَاءَ الْمُعَلِّمُونَ"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "كَتَبَتْ هِنْدٌ الدَّرْسَ وَحَضَرَ الْمُعَلِّمَانِ",
+        "english": "Hind wrote the lesson, and the two teachers attended.",
+        "parts": [
+          {
+            "question": "Who wrote?",
+            "answer": "هِنْدٌ. She is the fāʿil, marfūʿ with ḍammah."
+          },
+          {
+            "question": "Why is there a tāʾ on كَتَبَتْ?",
+            "answer": "Because the doer is feminine."
+          },
+          {
+            "question": "Who attended?",
+            "answer": "الْمُعَلِّمَانِ. The fāʿil again."
+          },
+          {
+            "question": "What is its sign, and why is the verb not dual?",
+            "answer": "The alif, because it is dual. The verb stays singular before a visible doer."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "The fāʿil is a marfūʿ noun whose verb comes before it.",
+      "Its sign depends on what kind of noun it is.",
+      "The verb stays singular, and takes a tāʾ for a feminine doer."
+    ]
+  },
+  "ch5-l2": {
+    "steps": [
+      {
+        "kind": "teach",
+        "title": "A puzzle to begin",
+        "say": [
+          "Every verb needs a doer. Look for it here."
+        ],
+        "show": [
+          {
+            "arabic": "كَتَبْتُ الدَّرْسَ",
+            "english": "I wrote the lesson."
+          }
+        ],
+        "ask": {
+          "question": "Where is the doer?",
+          "options": [
+            {
+              "text": "الدَّرْسَ",
+              "feedback": "The lesson was written. It did not write."
+            },
+            {
+              "text": "There is none",
+              "feedback": "Who wrote it? \"I\" did, and the \"I\" is in the word."
+            },
+            {
+              "text": "The تُ on the end of the verb",
+              "feedback": "Yes. It means \"I\". A doer can be a pronoun, joined to its verb."
+            }
+          ],
+          "answer": "The تُ on the end of the verb"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "One letter, many people",
+        "say": [
+          "Only a vowel separates \"I\" from \"you\". So with a verb like this, listen to the very end."
+        ],
+        "show": [
+          {
+            "arabic": "[[كَتَبْتُ]]",
+            "english": "I wrote."
+          },
+          {
+            "arabic": "[[كَتَبْتَ]] ، [[كَتَبْتِ]]",
+            "english": "You wrote. (to a man, to a woman)"
+          },
+          {
+            "arabic": "[[كَتَبْنَا]]",
+            "english": "We wrote."
+          },
+          {
+            "arabic": "[[كَتَبُوا]] ، [[كَتَبْنَ]]",
+            "english": "They wrote. (men, women)"
+          }
+        ],
+        "ask": {
+          "question": "Someone says to a woman, \"You wrote\". Which is it?",
+          "options": [
+            {
+              "text": "كَتَبَتْ",
+              "feedback": "That is \"she wrote\". The tāʾ is silent."
+            },
+            {
+              "text": "كَتَبْتِ",
+              "feedback": "Right. Kasrah for \"you\", feminine."
+            },
+            {
+              "text": "كَتَبْتَ",
+              "feedback": "That is said to a man."
+            }
+          ],
+          "answer": "كَتَبْتِ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "The doer you cannot see",
+        "say": [
+          "In زَيْدٌ كَتَبَ nothing is attached to the verb. The doer is hidden: هُوَ, \"he\". In هِنْدٌ كَتَبَتْ it is a hidden هِيَ, \"she\".",
+          "Be careful: the silent tāʾ is only a sign that the doer is feminine. It is not the doer. You know this because you can say كَتَبَتْ هِنْدٌ, where Hind is the doer."
+        ],
+        "show": [
+          {
+            "arabic": "زَيْدٌ [[كَتَبَ]]",
+            "english": "hidden: هو"
+          },
+          {
+            "arabic": "هِنْدٌ [[كَتَبَتْ]]",
+            "english": "hidden: هي"
+          }
+        ],
+        "ask": {
+          "question": "In which verb is the tāʾ the doer?",
+          "options": [
+            {
+              "text": "جَلَسْتُ",
+              "feedback": "Right. This tāʾ has a vowel and means \"I\"."
+            },
+            {
+              "text": "جَلَسَتْ",
+              "feedback": "This tāʾ is silent. It only marks the feminine."
+            },
+            {
+              "text": "Both",
+              "feedback": "Only the tāʾ with a vowel is a pronoun."
+            }
+          ],
+          "answer": "جَلَسْتُ"
+        }
+      },
+      {
+        "kind": "teach",
+        "title": "In the place of rafʿ",
+        "say": [
+          "A doer must be marfūʿ, but these pronouns never change. So we say the pronoun is فِي مَحَلِّ رَفْعٍ, \"in the place of rafʿ\". It sits in a seat that belongs to a marfūʿ word."
+        ],
+        "ask": {
+          "question": "Why do we not say that the تُ in كَتَبْتُ is marfūʿ with ḍammah?",
+          "options": [
+            {
+              "text": "Because it is not the doer",
+              "feedback": "It is the doer. The question is what its vowel means."
+            },
+            {
+              "text": "Because its verb is past",
+              "feedback": "The tense makes no difference. The pronoun itself is fixed."
+            },
+            {
+              "text": "The ḍammah is part of the pronoun and never changes",
+              "feedback": "Right. It means \"I\". It is not a sign of iʿrāb."
+            }
+          ],
+          "answer": "The ḍammah is part of the pronoun and never changes"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Work it out with me",
+        "arabic": "هِنْدٌ دَرَسَتْ وَنَجَحَتْ وَنَحْنُ فَرِحْنَا",
+        "english": "Hind studied and passed, and we were happy.",
+        "parts": [
+          {
+            "question": "Who is the doer of دَرَسَتْ?",
+            "answer": "A hidden هِيَ, which refers to Hind."
+          },
+          {
+            "question": "Then what is the تْ?",
+            "answer": "Only the sign of the feminine."
+          },
+          {
+            "question": "Who is the doer of فَرِحْنَا?",
+            "answer": "The attached نَا, \"we\"."
+          },
+          {
+            "question": "What is the iʿrāb of that نَا?",
+            "answer": "It is fixed, in the place of rafʿ, as fāʿil."
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A doer can be an attached pronoun, as in كَتَبْتُ, or hidden, as in زَيْدٌ كَتَبَ.",
+      "There are twelve forms: two for the speaker, five for \"you\", five for the absent.",
+      "The silent tāʾ is a sign, not the doer."
+    ]
+  }
+}

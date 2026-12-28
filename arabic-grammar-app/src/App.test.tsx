@@ -3,6 +3,7 @@ import { MemoryRouter } from 'react-router-dom'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { AppRoutes } from './App'
 import { lessons, studyLessons } from '@/lib/content'
+import { getTeachingSteps } from '@/lib/teaching'
 import { initialProgress, useProgressStore } from '@/store/progressStore'
 import { useReviewStore } from '@/store/reviewStore'
 import { useSessionStore } from '@/store/sessionStore'
@@ -29,6 +30,46 @@ function answerCard() {
   else click(/^Easy/)
 }
 
+/** Whether a text is on the page, even when its Arabic words are in elements of their own. */
+const shows = (text: string) => screen.getByRole('main').textContent!.includes(text)
+
+/** Goes through the guided teaching, getting every question wrong once before getting it right. */
+function takeLesson(id: string) {
+  const { steps, takeaways } = getTeachingSteps(id)!
+  for (const step of steps) {
+    expect(main().getByRole('heading', { name: step.title })).toBeInTheDocument()
+    if (step.kind === 'teach') {
+      const pick = (text: string) => {
+        const buttons = within(main().getByRole('group', { name: 'Options' })).getAllByRole('button')
+        fireEvent.click(buttons.find((b) => b.textContent === text)!)
+      }
+      const wrong = step.ask.options.find((o) => o.text !== step.ask.answer)!
+      const right = step.ask.options.find((o) => o.text === step.ask.answer)!
+      pick(wrong.text)
+      expect(shows(wrong.feedback)).toBe(true)
+      expect(has('Continue')).toBe(false)
+      pick(right.text)
+      expect(shows(right.feedback)).toBe(true)
+    } else {
+      for (const part of step.parts) {
+        expect(shows(part.question)).toBe(true)
+        click('Show the answer')
+        expect(shows(part.answer)).toBe(true)
+      }
+    }
+    click('Continue')
+  }
+  for (const s of lessons.find((l) => l.id === id)!.memorisationSections) {
+    expect(main().getByText(s.arabicText)).toBeInTheDocument()
+    click('Show the meaning')
+    expect(main().getByText(s.translation)).toBeInTheDocument()
+  }
+  click('Continue')
+  expect(shows(takeaways[0])).toBe(false)
+  click('I said it aloud')
+  expect(takeaways.every(shows)).toBe(true)
+}
+
 function finishCards() {
   for (let i = 0; i < 80 && !has('Continue'); i++) answerCard()
   click('Continue')
@@ -46,8 +87,8 @@ describe('daily session', () => {
     const lesson = lessons.find((l) => l.id === id)!
     open('/study')
 
-    expect(main().getByText(lesson.matnArabic)).toBeInTheDocument()
-    click('I understand it, test me')
+    takeLesson(id)
+    click('Now memorise it')
 
     expect(main().getByText(lesson.memorisationSections[0].arabicText)).toBeInTheDocument()
     finishCards()
@@ -68,7 +109,7 @@ describe('daily session', () => {
 
   it('continues where it stopped after a refresh', () => {
     const first = open('/study')
-    click('I understand it, test me')
+    fireEvent.click(main().getByRole('button', { name: /skip the teaching/ }))
     answerCard()
     first.unmount()
     open('/study')
@@ -78,7 +119,20 @@ describe('daily session', () => {
   it('is not affected by opening another lesson', () => {
     open(`/lesson/${lessons.at(-1)!.id}`).unmount()
     open('/study')
-    expect(main().getByText(lessons[0].matnArabic)).toBeInTheDocument()
+    expect(main().getByText(lessons[0].titleEnglish, { exact: false })).toBeInTheDocument()
+  })
+
+  it('continues the teaching at the same step after a refresh, and lets the student go back', () => {
+    const [first, second] = getTeachingSteps(lessons[0].id)!.steps
+    const page = open('/study')
+    if (first.kind === 'teach') fireEvent.click(main().getByText(first.ask.answer))
+    click('Continue')
+    page.unmount()
+    open('/study')
+    expect(main().getByRole('heading', { name: second.title })).toBeInTheDocument()
+    click('Go back a step')
+    expect(main().getByRole('heading', { name: first.title })).toBeInTheDocument()
+    expect(has('Continue')).toBe(true)
   })
 })
 
